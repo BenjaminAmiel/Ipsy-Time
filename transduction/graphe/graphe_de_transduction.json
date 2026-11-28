@@ -1163,7 +1163,61 @@
       "sha": "da6e8b1676aa568c703e5d62e608e796d19e2b64",
       "note": "quatorzième relecture multiculturelle — la superposition d'abord relue depuis ses cinq colonnes ; la règle testée sur elle-même dès sa première application"
     }
-  ],
+,
+{
+      "id": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 4200,
+      "sha": "fbfe5a055457ff75c9fc57b1783b15d262f0c160",
+      "note": "quinzième cycle du scribe — la première cliente selon l'ordre suggéré par la queue, le troisième degré repris au quatrième"
+    },
+{
+      "id": "English|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 4112,
+      "sha": "57ef1e46edea55adf059e6f9f4261ec8c66514b0",
+      "note": "quinzième cycle du scribe — garde GARDE_OK 26 lignes, le miroir strict mesuré au script à HEAD"
+    },
+{
+      "id": "Español|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 4148,
+      "sha": "6c44632872192ba8039fff2769a1b1fd9b578f96",
+      "note": "quinzième cycle du scribe — garde GARDE_OK 26 lignes, le miroir strict mesuré au script à HEAD"
+    },
+{
+      "id": "中文|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 3519,
+      "sha": "ca8966c1abcb510a09b1d09606610000a5ccce47",
+      "note": "quinzième cycle du scribe — garde GARDE_OK 26 lignes, le miroir strict mesuré au script à HEAD"
+    },
+{
+      "id": "संस्कृतम्|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 7529,
+      "sha": "e9dad1f8bfc1407441707ed19a436f7be407e043",
+      "note": "quinzième cycle du scribe — garde GARDE_OK 26 lignes, le miroir strict mesuré au script à HEAD"
+    },
+{
+      "id": "relecture|relecture-relecture-de-la-relecture-de-la-relecture-protocole-cinq-colonnes-2026-11-28",
+      "name": "Relecture_2026-11-28__LA_RELECTURE_DE_LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 4580,
+      "sha": "344648b6143b839e64e21888352c3b96711f6102",
+      "note": "quinzième relecture multiculturelle — le quatrième degré franchi sur la règle ; l'aveu des GARDE_OK aînés non reproductibles consigné en trace"
+    }  ],
   "links": [
     {
       "source": "fr|1 - ♾️.md",
@@ -2015,5 +2069,50 @@
       "target": "relecture|relecture-de-la-superposition-d-abord-cinq-colonnes-2026-11-28",
       "relation": "relu_par"
     }
-  ]
+,
+{
+      "source": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "English|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+{
+      "source": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "Español|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+{
+      "source": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "中文|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+{
+      "source": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "संस्कृतम्|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+{
+      "source": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "relecture|relecture-relecture-de-la-relecture-de-la-relecture-protocole-cinq-colonnes-2026-11-28",
+      "relation": "relu_par"
+    },
+{
+      "source": "English|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "relecture|relecture-relecture-de-la-relecture-de-la-relecture-protocole-cinq-colonnes-2026-11-28",
+      "relation": "relu_par"
+    },
+{
+      "source": "Español|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "relecture|relecture-relecture-de-la-relecture-de-la-relecture-protocole-cinq-colonnes-2026-11-28",
+      "relation": "relu_par"
+    },
+{
+      "source": "中文|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "relecture|relecture-relecture-de-la-relecture-de-la-relecture-protocole-cinq-colonnes-2026-11-28",
+      "relation": "relu_par"
+    },
+{
+      "source": "संस्कृतम्|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DU_PROTOCOLE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "relecture|relecture-relecture-de-la-relecture-de-la-relecture-protocole-cinq-colonnes-2026-11-28",
+      "relation": "relu_par"
+    }  ]
 }
