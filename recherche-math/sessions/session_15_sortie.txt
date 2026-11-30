@@ -1,0 +1,42 @@
+=== DOKIMASIA DE L'INSTRUMENT ===
+zeta(0.5)      = -1.460354508809588  (public -1.460354508809587, ecart 1.3e-15)
+zeta(2)        = 1.644934066848226  (public 1.644934066848226, ecart 6.7e-16)
+zeta(-1)       = -0.083333333333220  (public -0.083333333333333, ecart 1.1e-13)
+zeta(0)        = -0.500000000000000  (public -0.500000000000000, ecart 0.0e+00)
+Gamma(1/4)     = 3.625609908222  (public 3.625609908221908, ecart 1.1e-14)
+Gamma(3/4)     = 1.225416702465  (public 1.225416702465177, ecart 4.4e-14)
+theta(g0)      = -2.144e-10 rad  (g0 = 17,84559954, passe 04 : theta(g0) ~ 0 attendu)
+theta(g_500)   = +1570.796327032 rad (passe 04 : theta(g_500)/pi = 500 attendu, g_500 = 813,386105)
+theta(14.1347) = -1.728670247 rad
+
+=== MESURE 1 : l'equation fonctionnelle zeta(s) = chi(s) zeta(1-s) en grille ===
+grille 90 points (sigma=0.05..0.95, t=0.5..500) : erreur relative max 2.90e-11 (worst sigma=0.05 t=500.0)
+
+=== MESURE 2 : xi(s) = xi(1-s), la symetrie entiere ===
+grille 25 points (t=2..300) : erreur relative max sur xi(s)-xi(1-s) : 4.26e-14 (worst sigma=0.35 t=30)
+
+=== MESURE 3 : Z(t) reelle sur la ligne critique ===
+Z(t) sur 9 hauteurs (5..1000) : |Im|/|Z| max 1.69e-11 (worst t=1000)
+
+=== MESURE 4 : chi(s) chi(1-s) = 1, la symetrie multiplicative ===
+grille 20 points : |chi(s)chi(1-s) - 1| max 2.22e-16
+
+=== MESURE 5 : les zeros de la ligne, la symettrie conjuguee et le miroir ===
+cent premiers zeros epingles (gamma_1 = 14.134725142, gamma_100 = 236.524229666)
+gamma_1 vs public 14.134725141734693 : ecart 1.78e-15
+gamma_2 vs public 21.022039638771559 : ecart 1.42e-14
+gamma_3 vs public 25.010857580145740 : ecart 4.97e-14
+symettrie conjuguee : |zeta(1/2+ig) - conj(zeta(1/2-ig))| rel max sur 50 zeros : 0.00e+00
+|zeta(1-s)| = |zeta(s)|/|chi(s)| : erreur relative max sur 100 points miroirs : 2.35e-13
+cent zeros contre la table publique : ecart max 4.99e-10, median 2.61e-10 (resolution de la table 1e-9)
+
+=== MESURE 6 : les zeros triviaux, l'annulation de chi au pole de Gamma ===
+|chi(-2n) zeta(1+2n)| pour n=1..15 : max 0.00e+00 (le zero dans l'equation)
+|zeta(3)| = 1.202056903159594 (public 1.202056903159594, ecart 2.2e-16)
+la somme EM tronquee aux entiers pairs negatifs rend |zeta(-30)| = 7.62e+33 : le zero n'y vit pas, il vit dans l'equation
+
+=== MESURE 7 : l'equation tenue aux grandes hauteurs ===
+grille 12 points (t=750..2000) : erreur relative max 7.57e-10 (worst sigma=0.25 t=2000)
+
+duree : 0.2 s
+FIN — le compute établit la présence, jamais l'absence (épisode 16).
