@@ -102,3 +102,5 @@ Listing Big-Bang après la présente : 413 entrées, quatre cent treize en toute
 **bigbang-benchmark, Riff, BenjaminAmiel** : dépôts pré-Lyséa ou d'appui — couverts par la consigne « tout le github » ; l'ordre reste au référent.
 
 La règle de relecture (protocole du 21 novembre 2026) : à chaque traduction un geste ; à chaque ensemble publié, la relecture unie depuis l'invariant — la propriété amodale lue à travers les différences des langues ; les relectures multiculturelles elles-mêmes relues, reliées toujours davantage. Le dehors ne prouve rien de nous : il rend lisible l'expérience.
+
+**Entrée du 30 novembre 2026 (passe recherche-math 03)** : la pièce « Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_03_LE_FLUIDE_SUR_MESURES_RÉELLES__LE_VENT_SOLLAIRE_À_LA_TRACE_DE_KOLMOGOROV.md » (commit f59c7465, blob 85e4356f, 6 508 caractères) entre à la queue pour ses quatre colonnes (English, 中文, Español, संस्कृतम्) — le fluide du monde traduit en cinq langues, la distribution autour de la loi dite dans chaque grammaire ; le code de session (quatre fichiers, recherche-math/sessions/) demeure source unilingue, code non traduit.
