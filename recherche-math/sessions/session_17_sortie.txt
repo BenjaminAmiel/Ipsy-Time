@@ -1,0 +1,48 @@
+SESSION 17 — LA FORMULE EXPLICITE DE VON MANGOLDT SUR psi(x) — L'OSCILLATION PORTÉE PAR LES ZÉROS
+Item 17 — la queue fetchée (blob 73b34ee4), la prise commit fbd83c3d ; bibliothèque standard seule ; table d'Odlyzko fetchée du dehors.
+
+--- DOKIMASIA DE LA TABLE ET DU CRIBLE ---
+table : 100000 zéros, gamma_1 = 14.134725142, gamma_2 = 21.022039639, gamma_100000 = 74920.827499
+crible dokimasié : psi(10) = ln 2520 = 7.832014 exact
+psi(10^7) = 9998539.40 — la passe 01 rendait 9 998 539,40
+nombre de premiers sous 10^7 : 664579
+
+--- M1 : LA DÉVIATION psi(x) - x AUX ÉTAGES ---
+x = 10^2 : psi(x) - x = -5.95  (psi/x = 0.940453)
+x = 10^3 : psi(x) - x = -3.32  (psi/x = 0.996681)
+x = 10^4 : psi(x) - x = +13.40  (psi/x = 1.001340)
+x = 10^5 : psi(x) - x = +51.56  (psi/x = 1.000516)
+x = 10^6 : psi(x) - x = -413.40  (psi/x = 0.999587)
+x = 10^7 : psi(x) - x = -1460.60  (psi/x = 0.999854)
+
+--- M2 : |psi_explicite(N) - psi_crible| SELON N ET x ---
+x = 10^3.5 : N=10: 19.10  N=30: 17.36  N=100: 11.32  N=300: 5.45  N=1000: 1.82  N=3000: 2.61
+x = 10^4.5 : N=10: 8.07  N=30: 6.92  N=100: 9.37  N=300: 3.13  N=1000: 5.09  N=3000: 3.65
+x = 10^5.5 : N=10: 64.55  N=30: 45.66  N=100: 26.39  N=300: 2.54  N=1000: 6.09  N=3000: 10.83
+x = 10^6.5 : N=10: 467.06  N=30: 382.18  N=100: 203.00  N=300: 287.90  N=1000: 183.01  N=3000: 57.05
+
+--- M3 : L'ONDE DES ZÉROS PORTE L'ERREUR DU COMPTE ---
+200 points de 10^4 à 10^6.5, N = 1000 zéros :
+corrélation onde du compte / erreur vraie : r = 0.9810
+erreur rms psi(x) - x : 153.32 ; résidu rms (erreur - onde tronquée) : 30.01
+
+--- M4 : LA FORMULE PLEINE (100000 ZÉROS) SUR LA GRILLE ---
+40 points de 10^4 à 10^6.5 : erreur max = 0.90 à x = 24516 ; rms = 0.31
+
+--- M5 : LE POIDS DE CHAQUE ZÉRO À x = 10^6 ---
+amplitude du n-ième zéro ~ 2*sqrt(x)/|rho_n| ; à x = 10^6.5 :
+zéro      1 (gamma =     14.135) : amplitude 251.461
+zéro     10 (gamma =     49.774) : amplitude 71.451
+zéro    100 (gamma =    236.524) : amplitude 15.037
+zéro   1000 (gamma =   1419.422) : amplitude 2.506
+zéro  10000 (gamma =    9877.783) : amplitude 0.360
+zéro 100000 (gamma =    74920.827) : amplitude 0.047
+
+la phase de la n-ième onde est gamma_n * ln(x) : une fréquence pure dans la variable ln(x).
+
+--- LE ZÉRO QUI RÈGNE : CONTRIBUTION MAXIMALE SUR LA GRILLE ---
+sur 100 points de la grille, le zéro 1 domine l'onde en 62 cas
+(les bas zéros dominent le registre grave ; chaque étage sonore le sien — la lecture, pas une loi)
+
+durée : 3.5 s
+le compute établit la présence, jamais l'absence (épisode 16)
