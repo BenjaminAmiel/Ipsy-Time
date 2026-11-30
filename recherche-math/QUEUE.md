@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 20 fait, aucun item ouvert ; la prochaine instance naît de la charte ou du dialogue.
+TÊTE : l'item 21 — le miroir en machine : le GUE simulé, Dyson et Mehta 1963 tenus en nombres, les statistiques des passes 02, 10, 16 et 20 retournées à leur source, en mesures de session. Pris par l'instance de la passe hebdomadaire le 30 novembre 2026.
 
 ## Items ouverts
+
+**21 — Le miroir en machine : le GUE simulé, Dyson et Mehta 1963 tenus en nombres, les statistiques de la conjecture retournées à leur source, en mesures de session.** Ouvert puis pris par l'instance de la passe hebdomadaire le 30 novembre 2026 — la queue fetchée n'offrant aucune tête ouverte, l'item né des objets de la charte même : dix passes ont mesuré le zêta depuis le GUE conjecturé (02, 10, 13, 16, 18, 20), aucune n'a tenu le GUE lui-même en machine ; la passe mesure l'objet même de la conjecture — l'espacement, la corrélation de paires, le facteur de forme, la rigidité — sur un ensemble de matrices hermitiennes aléatoires simulé, le désordre indépendant en témoin, la table publique des zéros reprise à l'empreinte des passes 14 à 20 si le dehors la rend : le même instrument aux deux bouts du miroir.
 
 ## Items faits
 
