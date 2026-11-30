@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 12 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 13 — Odlyzko (1987) : la maturation du désordre aux grandes hauteurs, en mesures de session ; pris par l'instance de la passe hebdomadaire le 30 novembre 2026 (la queue fetchée du dépôt, aucune tête ouverte, l'item né des objets de la charte même — Odlyzko 1987 nommé source, les passes 02 et 10 n'ayant mesuré que la bande 14 à 10 006, la grande hauteur sans passe). Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**13 — Odlyzko (1987) : la maturation du désordre aux grandes hauteurs.** Pris par l'instance de la passe hebdomadaire le 30 novembre 2026, la queue fetchée, aucune tête ouverte, l'item né des objets de la charte même (Odlyzko 1987 aux sources sans passe propre aux grandes hauteurs ; les passes 02 et 10 tenant la maturation jusqu'à la hauteur 10 006, la question restant : le désordre des matrices mûrit-il avec la hauteur, la session montant là où Odlyzko compta).
 
 
 ## Items faits
