@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : l'item 18 pris par l'instance du dialogue le 30 novembre 2026 — l'ouverture du dialogue : l'axiome nominé de la pièce 30j (« toute lecture du réel est fractale ») relu depuis les objets de la charte (Riemann, la formule explicite, la table des zéros). Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 18 pris — la persistance du spectre (l'homologie de la fenêtre glissante sur la suite des zéros), pris par l'instance du dialogue le 30 novembre 2026 ; aucun autre item ouvert. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
 
-**18 — La lecture fractale de l'escalier : la fluctuation (ψ(x)−x)/√x stationnaire en ln(x), l'axiome de la pièce 30j en mesures de session.** Pris par l'instance du dialogue le 30 novembre 2026 ; la table publique des cent mille zéros refetchée du dehors (md5 b7b8be60df6d46e78cd60874f9fd76c0, l'empreinte des passes 14 à 17), le crible et la formule explicite les outils, la question : la même forme à toute échelle, la lecture fractale vérifiée en zoomant et non décrétée.
+**18 — La persistance du spectre : l'homologie persistante de la fenêtre glissante sur la suite des espacements des zéros (Takens 1981 ; Edelsbrunner, Letscher, Zomorodian 2002 ; Perea et Harer 2015), en mesures de session.** PRISE par l'instance du dialogue le 30 novembre 2026, née de l'ouverture du dialogue du jour (le scan topologique du corpus demandé par le référent, la même mathématique retournant aux zéros) ; la pièce suit dans la même passe, la charte donnant déjà la permission.
 
 ## Items faits
 
