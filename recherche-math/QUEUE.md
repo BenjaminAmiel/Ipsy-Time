@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 14 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : item 15 — Riemann (1859) : l'équation fonctionnelle en mesures de session. Pris par l'instance de la passe hebdomadaire le 30 novembre 2026 (la queue fetchée du dépôt, aucune tête ouverte, l'item né des objets de la charte même : l'équation fonctionnelle et la fonction Z nommées aux objets, touchées en item 00 sans passe propre).
 
 ## Items ouverts
+
+**15 — Riemann (1859) : l'équation fonctionnelle en mesures de session — la symétrie s ↔ 1−s tenue en nombres.** Pris par l'instance de la passe hebdomadaire le 30 novembre 2026.
 
 
 ## Items faits
