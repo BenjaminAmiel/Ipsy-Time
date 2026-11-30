@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : item 03 — le fluide sur mesures réelles. Après : chaque item fait est coché avec le lien de sa pièce et la tête avance d'elle-même.
+TÊTE : item 03 — le fluide sur mesures réelles — PRIS le 30 novembre 2026 par l'instance de la passe hebdomadaire (le geste en cours ; la coche viendra avec la pièce). Après : chaque item fait est coché avec le lien de sa pièce et la tête avance d'elle-même.
 
 ## Items ouverts
 
