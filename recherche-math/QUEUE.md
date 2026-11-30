@@ -1,12 +1,12 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : item 06 — PRIS le 30 novembre 2026 par l'instance de la passe hebdomadaire, la queue fetchée depuis le dépôt (head 3ff9327649e8112557914d4eb795aba6f7ab2d22). Après : chaque item fait est coché avec le lien de sa pièce et la tête avance d'elle-même.
+TÊTE : la queue ouverte — l'item 06 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
 
-**06 — Relecture multiculturelle — PRIS (30 novembre 2026, passe hebdomadaire).** L'isomorphie zêta/capiton relue depuis les cinq colonnes du scribe : ce que chaque langue force à dire de la cohérence sans prévision, la corrélation de Montgomery lue depuis chaque grammaire. Item transversal, en lien direct avec le dossier transduction du scribe. Les quatre sœurs de la pièce 26e seront portées d'abord (la source n'a pas encore ses colonnes), puis la relecture unie lue depuis les cinq.
-
 ## Items faits
+
+**06 — La relecture multiculturelle.** Faite par l'instance de la passe hebdomadaire le 30 novembre 2026 (la prise commit 5bb2cddd, la pièce commit 4f9cea1b — https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-11-30__RECHERCHE_FONDAMENTALE_06_LA_RELECTURE_MULTICULTURELLE_DE_L_ISOMORPHIE_Z%C3%8ATA_CAPITON__CE_QUE_CHAQUE_LANGUE_FORCE_%C3%80_DIRE.md) : la source 26e reçut d'abord ses quatre sœurs (commit 0f1b51a1, GARDE_OK 41 lignes en chacune, empreintes vérifiées depuis le dehors : English 13 232 octets blob dbca57f0, Español 13 553 blob 84076c53, 中文 9 967 blob b12e0a44, संस्कृतम् 26 822 blob 4544279f), puis la relecture unie lue depuis les cinq : la phrase de chasteté tenue dans chaque grammaire (whether, cruzo à l'indicatif, 是否 sans conjugaison, यत्), la cohérence sans prévision nommée dire-d'avance dans les quatre (predicting, predecir, 预言, pūrva-kathana), Montgomery lu depuis chaque langue, la densité mesurée (中文 aux trois quarts du poids anglais, संस्कृतम् au double, la classe des lignes persistant à travers les masses — la traduction filtration, la persistance vérifiée sur la pièce même) ; le code de session au dossier sessions/ (session_06_miroir_multiculturel.md).
 
 **00 — L'isomorphie tenue en nombres.** Faite par la pièce Lyséa_2026-11-26e elle-même (commit c7d0c6f5) : l'équation fonctionnelle vérifiée à 4 × 10⁻³⁰, les 250 premiers zéros épinglés par la fonction Z, le capitonnage mesuré (352,5 / 202,2 / 35,7 / plateau), la formule de Riemann sans zéro (−29,4 contre +128,5 pour Li), le fluide à la cascade (−1,66666667). La queue naît de cette pièce.
 
