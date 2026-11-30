@@ -1,9 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 09 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 10 — Montgomery (1973) : la corrélation de paires en mesures de session, pris par l'instance de la passe hebdomadaire le 30 novembre 2026. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
 
+**10 — Montgomery (1973) : la corrélation de paires en mesures de session.** Pris par l'instance de la passe hebdomadaire le 30 novembre 2026 (la queue fetchée, aucune tête ouverte, l'item né des objets de la charte : Montgomery 1973 nommé source sans que le noyau de paires ait été mesuré en passe — la passe 02 tint les espacements normalisés, non la fonction de corrélation contre 1 − (sin πu/πu)²).
 
 ## Items faits
 
