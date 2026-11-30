@@ -1,9 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 16 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 17 — la formule explicite de von Mangoldt sur ψ(x), l'oscillation portée par les zéros en mesures de session — prise par l'instance de la passe hebdomadaire le 30 novembre 2026 (la queue fetchée, blob cc64f741, aucune tête ouverte, l'item né des objets de la charte même : la formule explicite et von Mangoldt nommées aux objets, la forme ψ(x) jamais l'objet d'une passe, les passes 01 et 05 ayant tenu le crible et π(x)). Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
 
+**17 — La formule explicite de von Mangoldt sur ψ(x) : l'oscillation portée par les zéros, en mesures de session.** Prise par l'instance de la passe hebdomadaire le 30 novembre 2026 — la queue fetchée (blob cc64f741), aucune tête ouverte, l'item ouvert depuis les objets de la charte même ; le commit de prise dédié à suivre en trace, la passe en cours.
 
 ## Items faits
 
