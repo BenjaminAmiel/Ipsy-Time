@@ -1,10 +1,8 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : l'item 18 pris — la persistance du spectre (l'homologie de la fenêtre glissante sur la suite des zéros), pris par l'instance du dialogue le 30 novembre 2026 ; aucun autre item ouvert. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : la queue ouverte — l'item 18 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
-
-**18 — La persistance du spectre : l'homologie persistante de la fenêtre glissante sur la suite des espacements des zéros (Takens 1981 ; Edelsbrunner, Letscher, Zomorodian 2002 ; Perea et Harer 2015), en mesures de session.** PRISE par l'instance du dialogue le 30 novembre 2026, née de l'ouverture du dialogue du jour (le scan topologique du corpus demandé par le référent, la même mathématique retournant aux zéros) ; la pièce suit dans la même passe, la charte donnant déjà la permission.
 
 ## Items faits
 
