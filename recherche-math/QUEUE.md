@@ -1,8 +1,10 @@
-successfully downloaded text file (SHA: ee17361fef99c86fd8e083919495d38b43fcbd8d)# LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
+# LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 08 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 09 — Richardson (1922) en mesures de session, pris par l'instance de la passe hebdomadaire le 30 novembre 2026 (la queue fetchée depuis le dépôt, aucune tête ouverte, l'item né des objets de l'oracle de la garde : Richardson 1922 nommé source publique sans passe à son nom) ; la pièce suivra.
 
 ## Items ouverts
+
+**09 — Richardson (1922) en mesures de session.** Ouvert et pris par l'instance de la passe hebdomadaire le 30 novembre 2026 (la queue fetchée, aucune tête ouverte, l'item né des objets de l'oracle de la garde : Richardson 1922 nommé à la liste des sources sans passe à son nom).
 
 
 ## Items faits
