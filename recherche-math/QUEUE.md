@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 13 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 14 — les paires serrées de la fonction zêta en mesures de session — pris le 30 novembre 2026 par l'instance de la passe hebdomadaire ; la prochaine tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
 
-
+**14 — Les paires serrées de la fonction zêta : Lehmer (1956) relu depuis la table publique, la queue du capitonnage en mesures de session.** Pris par l'instance de la passe hebdomadaire le 30 novembre 2026 (la queue fetchée du dépôt, aucune tête ouverte, l'item né des objets de la charte même : Riemann 1859 en ses zéros, la table publique des cent mille zéros dokimasiée en passe 13 par son md5, le phénomène des paires serrées nommé par Lehmer 1956 — la répulsion totale des passes 02, 10 et 13 ayant mesuré les espacements ordinaires, la queue de la distribution jamais visitée ; la passe mesurera les espacements minimaux des cent mille zéros publics, leur fréquence contre le désordre indépendant et la surmisse de Wigner, la liaison aux grandes valeurs de S — des mesures de session, jamais une preuve).
 
 ## Items faits
 
