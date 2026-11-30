@@ -1,0 +1,43 @@
+=== SESSION 16 — LA VARIANCE DU COMPTE Σ²(L) : LA RIGIDITÉ SPECTRALE EN MESURES DE SESSION ===
+table : 1800000 octets, md5 b7b8be60df6d46e78cd60874f9fd76c0
+table : 100000 zéros, 14.134725142 → 74920.827498994 (Odlyzko public)
+--- DOKIMASIA DE L'INSTRUMENT (reprise des sessions 13-14) ---
+θ(γ1)/π = -0.550253 (attendu −0,550253)
+θ(γ_100000)/π = 99998.405089 (attendu 99998,405089)
+--- LE DÉPLIAGE : 99999 ESPACEMENTS ---
+moyenne 1.000000 ; écart-type 0.400931 (recoupant la passe 14 : 1,000000 / 0,400931)
+--- LA VARIANCE DU COMPTE Σ²(L) : OBSERVÉ, POISSON (Σ² = L), GUE (NOYAU DE MONTGOMERY 1973) ---
+  L    fenêtres   compte moyen   Σ² observé    Σ² Poisson    Σ² GUE    obs/GUE   obs/Poisson
+  0.5    199997      0.50000       0.27411       0.50000    0.28016     0.978      0.548
+  1.0     99998      1.00000       0.42973       1.00000    0.34416     1.249      0.430
+  2.0     49999      2.00000       0.50493       2.00000    0.41567     1.215      0.252
+  3.0     33332      3.00003       0.55259       3.00000    0.45706     1.209      0.184
+  5.0     19999      5.00000       0.56643       5.00000    0.50899     1.113      0.113
+  8.0     12499      8.00000       0.51732       8.00000    0.55667     0.929      0.065
+ 10.0      9999     10.00000       0.45445      10.00000    0.57930     0.784      0.045
+ 15.0      6666     15.00000       0.46325      15.00000    0.62039     0.747      0.031
+--- DOKIMASIA DE Δ₃ : LE CAS PUBLIC DU DÉSORDRE INDÉPENDANT (Δ₃ = L/15) ---
+Poisson simulé : L =  3.0 : Δ₃ = 0.19946 ; attendu public L/15 = 0.20000 ; écart relatif -0.27 %
+Poisson simulé : L =  5.0 : Δ₃ = 0.33342 ; attendu public L/15 = 0.33333 ; écart relatif +0.03 %
+Poisson simulé : L = 10.0 : Δ₃ = 0.66984 ; attendu public L/15 = 0.66667 ; écart relatif +0.48 %
+--- LA RIGIDITÉ SPECTRALE Δ₃(L) : OBSERVÉ, POISSON (Δ₃ = L/15) ---
+  L    fenêtres    Δ₃ observé    Δ₃ Poisson    obs/Poisson
+  2.0     49998       0.09495       0.13333       0.712
+  3.0     33331       0.11284       0.20000       0.564
+  5.0     19998       0.13454       0.33333       0.404
+  8.0     12498       0.15399       0.53333       0.289
+ 10.0      9998       0.16284       0.66667       0.244
+ 15.0      6665       0.17483       1.00000       0.175
+--- LA MATURATION : Σ²(L = 5) PAR BANDE DE DIX MILLE ZÉROS (ligne des passes 02, 10, 13, 14) ---
+bande  1 (hauteurs ~    14–  9878) : fenêtres  1999 ; compte moyen 5.0000 ; Σ²(5) = 0.5513 ; GUE 0.5090 ; Poisson 5
+bande  2 (hauteurs ~  9879– 18046) : fenêtres  1999 ; compte moyen 5.0005 ; Σ²(5) = 0.4467 ; GUE 0.5090 ; Poisson 5
+bande  3 (hauteurs ~ 18047– 25755) : fenêtres  1999 ; compte moyen 5.0005 ; Σ²(5) = 0.4167 ; GUE 0.5090 ; Poisson 5
+bande  4 (hauteurs ~ 25756– 33190) : fenêtres  1999 ; compte moyen 5.0005 ; Σ²(5) = 0.4997 ; GUE 0.5090 ; Poisson 5
+bande  5 (hauteurs ~ 33191– 40434) : fenêtres  1999 ; compte moyen 5.0000 ; Σ²(5) = 0.5283 ; GUE 0.5090 ; Poisson 5
+bande  6 (hauteurs ~ 40434– 47531) : fenêtres  1999 ; compte moyen 5.0000 ; Σ²(5) = 0.4932 ; GUE 0.5090 ; Poisson 5
+bande  7 (hauteurs ~ 47532– 54512) : fenêtres  1999 ; compte moyen 5.0000 ; Σ²(5) = 0.4532 ; GUE 0.5090 ; Poisson 5
+bande  8 (hauteurs ~ 54512– 61394) : fenêtres  1999 ; compte moyen 5.0005 ; Σ²(5) = 0.5388 ; GUE 0.5090 ; Poisson 5
+bande  9 (hauteurs ~ 61395– 68193) : fenêtres  1999 ; compte moyen 5.0000 ; Σ²(5) = 0.2721 ; GUE 0.5090 ; Poisson 5
+bande 10 (hauteurs ~ 68194– 74921) : fenêtres  1999 ; compte moyen 5.0000 ; Σ²(5) = 0.5653 ; GUE 0.5090 ; Poisson 5
+durée : 1.2 s
+EMPREINTE DE SESSION : 966e974b086d3864
