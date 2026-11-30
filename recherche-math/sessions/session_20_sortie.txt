@@ -1,0 +1,49 @@
+table : md5 b7b8be60df6d46e78cd60874f9fd76c0, 1800000 octets, 100000 zéros
+gamma_1 = 14.134725142   gamma_100000 = 74920.827499
+dokimasia : theta(gamma_1)/pi = -0.550253 (public -0.550253)
+dokimasia : theta(gamma_100000)/pi = 99998.405089 (public 99998.405089)
+dokimasia : espacements dépliés n=99999 moyenne=1.000000 écart-type=0.400931 (passes 14/16 : 1.000000 / 0.400931)
+dokimasia : P(delta<0.1) = 0.00079 (passe 18 : 0.00079)
+--- ARTEFACT (première version, le raté en trace) : estimateur direct |S|²/L ---
+K_direct(0.02) = 0.0000
+K_direct(0.05) = 0.0000
+K_direct(0.10) = 0.0290
+K_direct(0.50) = 0.8641
+K_direct(0.90) = 1.3906
+K_direct(1.00) = 71.9033
+K_direct(1.25) = 1.0015
+K_direct(2.00) = 1.3607
+--- la corrélation de paires mesurée (bins de 0.005, fenêtre 20) ---
+rms de R2 mesuré au noyau de Montgomery sur la fenêtre : 0.0503
+creux [0.1,0.6] : R2 mesuré 0.3186, noyau 0.3586 (passe 10 : 0.2967 contre 0.3580)
+plateau [1.5,3.0] : R2 mesuré 0.9916, noyau 0.9882 (passe 10 : 0.9748 contre 0.9882)
+--- la transformée dokimasiée ---
+le noyau par la même fenêtre : biais maximal de troncature |K_noyau − GUE| = 0.0042 (queue 2/(pi²U) = 0.010)
+dokimasia Poisson : K moyen = 1.0006, rms de l'écart à 1 = 0.0253 (graine 29072025)
+--- mesures : facteur de forme des zéros (R2 mesurée sur 20 bandes de 5000, transformée en 100 tau) ---
+K(0.02) = 0.0154   GUE 0.02   Poisson 1.00
+K(0.05) = -0.0075   GUE 0.05   Poisson 1.00
+K(0.10) = 0.0549   GUE 0.10   Poisson 1.00
+K(0.20) = 0.1911   GUE 0.20   Poisson 1.00
+K(0.30) = 0.2497   GUE 0.30   Poisson 1.00
+K(0.40) = 0.3585   GUE 0.40   Poisson 1.00
+K(0.50) = 0.4689   GUE 0.50   Poisson 1.00
+K(0.60) = 0.5540   GUE 0.60   Poisson 1.00
+K(0.70) = 0.6763   GUE 0.70   Poisson 1.00
+K(0.80) = 0.7755   GUE 0.80   Poisson 1.00
+K(0.90) = 0.8779   GUE 0.90   Poisson 1.00
+K(1.00) = 1.1527   GUE 1.00   Poisson 1.00
+K(1.10) = 1.1078   GUE 1.00   Poisson 1.00
+K(1.25) = 1.0714   GUE 1.00   Poisson 1.00
+K(1.50) = 0.9924   GUE 1.00   Poisson 1.00
+K(2.00) = 1.0032   GUE 1.00   Poisson 1.00
+rampe : pente mesurée = 1.0301 (GUE : 1), ordonnée à l'origine -0.0393
+plateau : K moyen au-delà de 1.1 = 1.0076 (GUE : 1)
+rms à la rampe-plateau GUE = 0.0810 ; au noyau tronqué = 0.0810 ; au désordre indépendant = 0.4286
+le désordre s'écartant du GUE 5.3 fois plus que les zéros
+tremblé : K(0.5) par bande : min 0.318, max 0.560, moyenne 0.4689, écart-type 0.061
+maturation : K(0.5) des dix premières bandes 0.4753, des dix dernières 0.4625
+tremblé : K(0.25) par bande : min 0.003, max 0.347, moyenne 0.1726
+tremblé : K(0.75) par bande : min 0.613, max 0.799, moyenne 0.7358
+tremblé : K(1.00) par bande : min 0.957, max 1.687, moyenne 1.1527
+durée : 6.4 s
