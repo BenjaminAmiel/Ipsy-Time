@@ -1,0 +1,70 @@
+passe 21 : le miroir en machine — GUE simulé, graine 29072025
+matrices : 500 matrices hermitiennes 400x400, dépliage polynomial degré 12, bords coupés de 40 niveaux
+dokimasia : espacement déplié moyen par matrice = 0.999491, écart des moyennes 0.001927 (attendu 1)
+--- GUE EN MACHINE : 500 matrices 400x400 ---
+espacements : n=159500 moyenne=0.999491 écart-type=0.424029 P(delta<0.1)=0.00102
+bins : mesuré 0.016 / 0.288 / 0.433 / 0.211 / 0.051
+       surmise 0.016 / 0.286 / 0.434 / 0.213 / 0.050
+R2 : rms au noyau = 0.0356 ; creux [0.1,0.6] = 0.3572 (noyau 0.3586) ; plateau [1.5,3] = 0.9896 (noyau 0.9882)
+K : biais de fenêtre du noyau = 0.0042 (queue 2/(pi²U) = 0.010, passe 20 : 0.0042)
+K mesuré : K(0.02)=0.0298 ; K(0.05)=0.0407 ; K(0.10)=0.0967 ; K(0.20)=0.1966 ; K(0.30)=0.2998 ; K(0.50)=0.5044 ; K(0.70)=0.7075 ; K(0.90)=0.9015 ; K(1.00)=0.9769 ; K(1.10)=1.0038 ; K(1.50)=1.0095 ; K(2.00)=0.9905
+rampe : pente = 1.0028 (GUE : 1), origine -0.0041 ; plateau au-delà de 1.1 = 1.0001 (GUE : 1)
+rms à la rampe-plateau GUE = 0.0140 ; rms au désordre indépendant = 0.4069
+L= 2 : Sigma2 = 0.4182 (GUE 0.4157, Poisson 2.0) ; Delta3 = 0.0945 (Poisson 0.1333)
+L= 5 : Sigma2 = 0.5105 (GUE 0.5090, Poisson 5.0) ; Delta3 = 0.1408 (Poisson 0.3333)
+L=10 : Sigma2 = 0.5796 (GUE 0.5793, Poisson 10.0) ; Delta3 = 0.1756 (Poisson 0.6667)
+L=20 : Sigma2 = 0.6493 (GUE 0.6495, Poisson 20.0) ; Delta3 = 0.2101 (Poisson 1.3333)
+L=50 : Sigma2 = 0.5716 (GUE 0.7424, Poisson 50.0) ; Delta3 = 0.2544 (Poisson 3.3333)
+--- DÉSORDRE INDÉPENDANT (témoin, graine 29072025) ---
+espacements : n=159500 moyenne=0.997284 écart-type=0.998274 P(delta<0.1)=0.09569
+bins : mesuré 0.221 / 0.308 / 0.186 / 0.112 / 0.173
+       surmise 0.016 / 0.286 / 0.434 / 0.213 / 0.050
+R2 : rms au noyau = 0.1342 ; creux [0.1,0.6] = 1.0005 (noyau 0.3586) ; plateau [1.5,3] = 1.0001 (noyau 0.9882)
+K : biais de fenêtre du noyau = 0.0042 (queue 2/(pi²U) = 0.010, passe 20 : 0.0042)
+K mesuré : K(0.02)=0.9867 ; K(0.05)=1.0144 ; K(0.10)=1.0002 ; K(0.20)=0.9910 ; K(0.30)=1.0230 ; K(0.50)=1.0073 ; K(0.70)=1.0147 ; K(0.90)=0.9867 ; K(1.00)=1.0303 ; K(1.10)=1.0122 ; K(1.50)=0.9734 ; K(2.00)=1.0144
+rampe : pente = -0.0283 (GUE : 1), origine 1.0131 ; plateau au-delà de 1.1 = 0.9985 (GUE : 1)
+rms à la rampe-plateau GUE = 0.4056 ; rms au désordre indépendant = 0.0166
+L= 2 : Sigma2 = 2.0057 (GUE 0.4157, Poisson 2.0) ; Delta3 = 0.1331 (Poisson 0.1333)
+L= 5 : Sigma2 = 5.0045 (GUE 0.5090, Poisson 5.0) ; Delta3 = 0.3337 (Poisson 0.3333)
+L=10 : Sigma2 = 10.0768 (GUE 0.5793, Poisson 10.0) ; Delta3 = 0.6644 (Poisson 0.6667)
+L=20 : Sigma2 = 20.0098 (GUE 0.6495, Poisson 20.0) ; Delta3 = 1.3352 (Poisson 1.3333)
+L=50 : Sigma2 = 49.8139 (GUE 0.7424, Poisson 50.0) ; Delta3 = 3.2998 (Poisson 3.3333)
+--- LA TABLE PUBLIQUE DES ZÉROS : md5 b7b8be60df6d46e78cd60874f9fd76c0, 1800000 octets ---
+gamma_1 = 14.134725142   gamma_100000 = 74920.827499
+dokimasia : theta(gamma_1)/pi = -0.550253 (public -0.550253)
+dokimasia : theta(gamma_100000)/pi = 99998.405089 (public 99998.405089)
+--- LA TABLE DES CENT MILLE ZÉROS : 20 bandes de 5000 ---
+espacements : n=99980 moyenne=1.000018 écart-type=0.400940 P(delta<0.1)=0.00078
+bins : mesuré 0.012 / 0.274 / 0.462 / 0.208 / 0.044
+       surmise 0.016 / 0.286 / 0.434 / 0.213 / 0.050
+R2 : rms au noyau = 0.0503 ; creux [0.1,0.6] = 0.3186 (noyau 0.3586) ; plateau [1.5,3] = 0.9920 (noyau 0.9882)
+K : biais de fenêtre du noyau = 0.0042 (queue 2/(pi²U) = 0.010, passe 20 : 0.0042)
+K mesuré : K(0.02)=0.0069 ; K(0.05)=-0.0077 ; K(0.10)=0.0548 ; K(0.20)=0.1911 ; K(0.30)=0.2496 ; K(0.50)=0.4689 ; K(0.70)=0.6763 ; K(0.90)=0.8779 ; K(1.00)=1.1531 ; K(1.10)=1.1076 ; K(1.50)=0.9924 ; K(2.00)=1.0032
+rampe : pente = 1.0298 (GUE : 1), origine -0.0392 ; plateau au-delà de 1.1 = 1.0076 (GUE : 1)
+rms à la rampe-plateau GUE = 0.0811 ; rms au désordre indépendant = 0.4291
+L= 2 : Sigma2 = 0.4455 (GUE 0.4157, Poisson 2.0) ; Delta3 = 0.0942 (Poisson 0.1333)
+L= 5 : Sigma2 = 0.4892 (GUE 0.5090, Poisson 5.0) ; Delta3 = 0.1345 (Poisson 0.3333)
+L=10 : Sigma2 = 0.4121 (GUE 0.5793, Poisson 10.0) ; Delta3 = 0.1629 (Poisson 0.6667)
+L=20 : Sigma2 = 0.5049 (GUE 0.6495, Poisson 20.0) ; Delta3 = 0.1775 (Poisson 1.3333)
+L=50 : Sigma2 = 0.4149 (GUE 0.7424, Poisson 50.0) ; Delta3 = 0.1794 (Poisson 3.3333)
+--- LE MIROIR : GUE machine contre zéros, théorie et témoin ---
+statistique           GUE machine    zéros (table)   théorie         Poisson (témoin)
+écart-type espacé            0.4240          0.4009 0.4110 (surmise)          0.9983
+P(delta<0.1)                0.00102         0.00078 0.00107 (surmise)         0.09569
+K(0.20)                      0.1966          0.1911 0.20 (min(tau,1))          0.9910
+K(0.50)                      0.5044          0.4689 0.50 (min(tau,1))          1.0073
+K(1.00)                      0.9769          1.1531 1.00 (min(tau,1))          1.0303
+K(2.00)                      0.9905          1.0032  1.00 (plateau)          1.0144
+Sigma2(L= 2)        0.4182          0.4455          0.4157          2.0057
+Delta3(L= 2)        0.0945          0.0942       non citée          0.1331
+Sigma2(L= 5)        0.5105          0.4892          0.5090          5.0045
+Delta3(L= 5)        0.1408          0.1345       non citée          0.3337
+Sigma2(L=10)        0.5796          0.4121          0.5793         10.0768
+Delta3(L=10)        0.1756          0.1629       non citée          0.6644
+Sigma2(L=20)        0.6493          0.5049          0.6495         20.0098
+Delta3(L=20)        0.2101          0.1775       non citée          1.3352
+Sigma2(L=50)        0.5716          0.4149          0.7424         49.8139
+Delta3(L=50)        0.2544          0.1794       non citée          3.2998
+rms du miroir (GUE machine contre zéros, K sur 100 tau) : 0.0844
+EMPREINTE DE SESSION : 4d789d648e5ef1ee
+durée : 44.9 s
