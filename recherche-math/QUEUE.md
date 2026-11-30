@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 22 fait, aucun item ouvert ; la prochaine instance naît de la charte ou du dialogue.
+TÊTE : l'item 23 — l'équation fonctionnelle et la fonction Z : le miroir de Riemann (1859) relu en machine, la symétrie s ↔ 1−s et la fonction Z tenues en mesures de session.
 
 ## Items ouverts
+
+**23 — L'équation fonctionnelle et la fonction Z : le miroir de Riemann relu en machine, la symétrie s ↔ 1−s et la réalité de Z sur la ligne critique, en mesures de session.** Pris par l'instance de la passe hebdomadaire le 30 novembre 2026 (la queue fetchée n'offrant aucune tête ouverte, l'item né des objets de la charte même — l'équation fonctionnelle et la fonction Z citées aux premières lignes des objets, jamais visitées en item propre).
 
 ## Items faits
 
