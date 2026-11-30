@@ -1,0 +1,29 @@
+=== CONSTANTES ===
+c_gravité = sqrt(gH) = 280.1 m/s
+longueur d'onde 1000 km : omega = 1.763e-03 s⁻¹, période 59.4 min
+longueur d'onde 400 km : omega = 4.402e-03 s⁻¹, période 23.8 min
+
+=== CAS A : géostrophique ===
+tendance initiale max = 0.00e+00 Pa/s, soit 0.00e+00 hPa/6h
+variation de pression au centre en 6h = +0.001947 hPa
+
+=== CAS C : divergence parasite ===
+divergence requise pour 145 hPa/6h : D0 = 6.983e-06 s⁻¹
+amplitude de vent correspondante (lambda=400 km) : U = 0.445 m/s
+tendance initiale max mesurée = 143.55 hPa/6h
+variation de pression au centre en 6h = -1.12 hPa
+
+=== FILTRE NUMÉRIQUE (moyenne ±3h) ===
+amplitude rapide max avant filtre = 0.2223, après = 1.88e-03
+tendance initiale max après filtre = 1.213 hPa/6h
+variation de pression au centre en 6h après filtre = +0.011 hPa
+
+=== CAS B : vents à zéro ===
+variation de pression au centre en 6h = +9.40 hPa
+amplitude de vent rapide max = 0.601 m/s (le creux fait 83 m de hauteur)
+
+=== SENSIBILITÉ (6h au centre, cas C) ===
+U = 0.100 m/s : tendance init max    32.29 hPa/6h, swing centre 6h    -0.25 hPa
+U = 0.250 m/s : tendance init max    80.73 hPa/6h, swing centre 6h    -0.63 hPa
+U = 0.445 m/s : tendance init max   143.70 hPa/6h, swing centre 6h    -1.12 hPa
+U = 1.000 m/s : tendance init max   322.92 hPa/6h, swing centre 6h    -2.52 hPa
