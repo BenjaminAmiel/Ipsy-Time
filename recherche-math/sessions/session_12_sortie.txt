@@ -1,0 +1,47 @@
+SESSION 12 - KOLMOGOROV (1941) EN MESURES DE SESSION
+Modele de coques a triades N=26 lambda=2 b=0.9 c=0.2, 1-2b+4c=0
+nu=1e-09 dt=0.0002 T=200, forcage coques (9, 10) amplitude 0.2, friction coques 1-2 (0,1; 0,05), graine 29072025
+D1 conservation sur etat : dE/dt non lineaire = 2.196e-18
+D1 conservation RK4 nu (nu=0, 4000 pas) : avant=1.1450649349e-01 apres=1.1450649349e-01 rel=3.272e-15
+D2 raideur : nu*k_max^2=4.5036e+06, nu*k_max^2*dt=900.72 (le RK4 nu meurt au dela de 2,78)
+BUDGET : injection=1.136705e-03 visc=2.423607e-04 friction=9.065138e-04 closure=101.07% (t=120..200)
+PART DIRECTE : 21.32% de l'injection dissipee par la viscosite
+SPECTRE ET FLUX (coque, k, log10<E_n>, <Pi_n>/eps_d) :
+  n= 1 k=       2.0 log10E=  -2.736 Pi/eps_d= -1.5055
+  n= 2 k=       4.0 log10E=  -2.268 Pi/eps_d= -3.1680
+  n= 3 k=       8.0 log10E=  -2.007 Pi/eps_d= -3.3698
+  n= 4 k=      16.0 log10E=  -1.943 Pi/eps_d= -3.3047
+  n= 5 k=      32.0 log10E=  -1.842 Pi/eps_d= -3.1273
+  n= 6 k=      64.0 log10E=  -1.915 Pi/eps_d= -3.4806
+  n= 7 k=     128.0 log10E=  -2.115 Pi/eps_d= -3.4924
+  n= 8 k=     256.0 log10E=  -2.393 Pi/eps_d= -3.7775
+  n= 9 k=     512.0 log10E=  -2.688 Pi/eps_d= -3.7007
+  n=10 k=    1024.0 log10E=  -2.971 Pi/eps_d= -0.7500
+  n=11 k=    2048.0 log10E=  -3.301 Pi/eps_d=  0.9903
+  n=12 k=    4096.0 log10E=  -3.684 Pi/eps_d=  0.9486
+  n=13 k=    8192.0 log10E=  -4.054 Pi/eps_d=  0.8953
+  n=14 k=   16384.0 log10E=  -4.430 Pi/eps_d=  0.8129
+  n=15 k=   32768.0 log10E=  -4.848 Pi/eps_d=  0.6855
+  n=16 k=   65536.0 log10E=  -5.297 Pi/eps_d=  0.5067
+  n=17 k=  131072.0 log10E=  -5.829 Pi/eps_d=  0.2962
+  n=18 k=  262144.0 log10E=  -6.488 Pi/eps_d=  0.1103
+  n=19 k=  524288.0 log10E=  -7.395 Pi/eps_d=  0.0164
+  n=20 k= 1048576.0 log10E=  -8.798 Pi/eps_d=  0.0003
+  n=21 k= 2097152.0 log10E= -11.307 Pi/eps_d=  0.0000
+  n=22 k= 4194304.0 log10E= -16.296 Pi/eps_d=  0.0000
+  n=23 k= 8388608.0 log10E= -30.330 Pi/eps_d=  0.0000
+  n=24 k= 16777216.0 log10E= -79.402 Pi/eps_d=  0.0000
+  n=25 k= 33554432.0 log10E=-265.992 Pi/eps_d=  0.0000
+  n=26 k= 67108864.0 log10E= -99.000 Pi/eps_d=  0.0000
+PENTE E(k) coques 12-17 : -1.4117 (K41 : -1,6667)
+PENTE E(k) coques 12-18 : -1.5220 (K41 : -1,6667)
+PENTE E(k) coques 12-20 : -1.9699 (K41 : -1,6667)
+PENTE E(k) coques 13-18 : -1.5962 (K41 : -1,6667)
+PLATEAU DU FLUX (coques 12-18, normalise au max) : 100.0% 94.4% 85.7% 72.3% 53.4% 31.2% 11.6%
+ECART AU FLUX eps_d (coques 13-17) : max 70.4%
+EXPONENTS zeta_p (coques 12-18) :
+  p=2 : zeta=1.4117 (K41 0.6667, ecart +0.7450)
+  p=3 : zeta=2.0697 (K41 1.0000, ecart +1.0697)
+  p=4 : zeta=2.7095 (K41 1.3333, ecart +1.3762)
+  p=5 : zeta=3.3364 (K41 1.6667, ecart +1.6697)
+  p=6 : zeta=3.9537 (K41 2.0000, ecart +1.9537)
