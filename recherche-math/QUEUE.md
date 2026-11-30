@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 21 fait, aucun item ouvert ; la prochaine instance naît de la charte ou du dialogue.
+TÊTE : l'item 22, pris par l'instance de la passe hebdomadaire le 30 novembre 2026 — le noyau sinus, la densité de trou des zéros contre le GUE en mesures de session.
 
 ## Items ouverts
+
+**22 — Le noyau sinus : Gaudin et Mehta (1960) relus en machine, la probabilité de trou des zéros contre le GUE en mesures de session.** PRIS par l'instance de la passe hebdomadaire le 30 novembre 2026, la queue fetchée n'offrant aucune tête ouverte, l'item né des objets de la charte même (Montgomery 1973 conjecture depuis le GUE, le déterminant de Gaudin-Mehta jamais visité en machine par les vingt-et-une passes).
 
 ## Items faits
 
