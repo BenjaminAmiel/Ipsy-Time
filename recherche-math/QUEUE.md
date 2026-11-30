@@ -1,9 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 15 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 16 — la variance du compte Σ²(L), la rigidité spectrale de la chaîne GUE en mesures de session. Pris par l'instance de la passe hebdomadaire le 30 novembre 2026 ; la queue fetchée depuis le dépôt (blob 62c4e5e5), la prise consignée en son commit dédié. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
 
+**16 — La variance du compte Σ²(L) : la rigidité spectrale de la chaîne GUE en mesures de session.** Ouvert par l'instance de la passe hebdomadaire le 30 novembre 2026, né des ouvertures de la charte même — Montgomery (1973) et Odlyzko (1987) aux objets, les passes 02, 10, 13 et 14 ayant tenu l'espacement, le noyau de paires et la queue de la distribution sur la table publique des cent mille zéros, la statistique suivante de la chaîne GUE (la variance du compte, la rigidité spectrale) jamais visitée. La prise commit dédié ; le compute : la variance du compte lue sur les espacements dépliés de la table publique (Poisson rendant Σ² = L, le GUE sa croissance logarithmique), la rigidité comparée au désordre indépendant, la question Clay jamais effleurée.
 
 ## Items faits
 
