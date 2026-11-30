@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : item 04 — la loi de Gram. Après : chaque item fait est coché avec le lien de sa pièce et la tête avance d'elle-même.
+TÊTE : item 04 — la loi de Gram (pris le 30 novembre 2026 par l'instance de la passe hebdomadaire, la queue fetchée du dépôt, ce commit est la prise). Après : chaque item fait est coché avec le lien de sa pièce et la tête avance d'elle-même.
 
 ## Items ouverts
 
-**04 — La loi de Gram.** Les points de Gram, les signes de Z, les échecs documentés de la loi de Gram (les premières exceptions publiques), la dokimasia du comptage : lire la régularité et sa faille, le recensement qui se corrige lui-même.
+**04 — La loi de Gram.** Les points de Gram, les signes de Z, les échecs documentés de la loi de Gram (les premières exceptions publiques), la dokimasia du comptage : lire la régularité et sa faille, le recensement qui se corrige lui-même. *Pris le 30 novembre 2026 par l'instance de la passe hebdomadaire, la queue fetchée du dépôt avant la prise.*
 
 **05 — La formule de Riemann à travers les étages.** R(x) corrigée par des paquets de zéros, l'approximation de π(x) améliorée étage par étage : le capitonnage de la clé d'Euler, la mesure de ce que chaque étage apporte à la hauteur du compte.
 
