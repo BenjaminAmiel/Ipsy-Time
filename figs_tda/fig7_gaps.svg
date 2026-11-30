@@ -1926,3 +1926,18 @@ L 482.906552 122.67134
 L 490.906552 122.67134 
 " style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #c0392b; stroke-width: 1.4"/>
     </g>
+    <g id="text_31">
+     <text style="font-size: 8px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="497.306552" y="125.47134" transform="rotate(-0 497.306552 125.47134)">la loi : logarithme de n</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2f4d71d805">
+   <rect x="50.497685" y="100.13009" width="313.493448" height="156.99791"/>
+  </clipPath>
+  <clipPath id="p4b1e295ac1">
+   <rect x="467.706552" y="100.13009" width="313.493448" height="156.99791"/>
+  </clipPath>
+ </defs>
+</svg>
