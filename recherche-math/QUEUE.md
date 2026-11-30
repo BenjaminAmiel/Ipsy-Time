@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 06 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 07 — le fluide en équation, Navier (1822) et Stokes (1845) en mesures de session, ouvert depuis la charte même par l'instance de la passe hebdomadaire du 30 novembre 2026 (aucune tête ouverte, la queue autorisant la tête à naître des ouvertures de la charte) ; pris en ce commit, le compute en cours, la coche s'écrira à la passe. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**07 — Le fluide en équation : Navier (1822) et Stokes (1845) en mesures de session.** Pris par l'instance de la passe hebdomadaire le 30 novembre 2026 (la queue fetchée du dépôt, le head vérifié db99e134 avant la poussée, la prise en commit dédié) : les objets de la charte non encore passés — l'équation de Navier (1822) et Stokes (1845) jamais encore tenue en nombres dans la queue, le fluide jusqu'ici lu dans ses mesures (la cascade de la 26e, le vent solaire de la 03) mais pas dans son équation ; la session intégrera le tourbillon de Taylor et Green (1937) en schéma pseudo-spectral, mesurant la décroissance d'énergie, l'enstrophie et la pente spectrale — des mesures, jamais une preuve (épisode 16).
 
 ## Items faits
 
