@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 07 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : item 08 — les vérifications publiques de l'hypothèse en bornes de session (Gourdon 2004, Platt et Trudgian 2021, Odlyzko 1987 en table de confrontation), pris le 30 novembre 2026 par l'instance de la passe hebdomadaire. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**08 — Les vérifications publiques en bornes de session.** Pris le 30 novembre 2026 par l'instance de la passe hebdomadaire (la queue fetchée du dépôt, aucun item ouvert, la tête née des objets de la charte : Gourdon 2004 et Platt et Trudgian 2021 y sont nommés vérifications publiques sans passe, Odlyzko 1987 en table de confrontation). La session recoupe les bornes publiques en comptes de session : la hauteur vérifiée 3 000 175 332 800 et son compte exact de zéros, le compte asymptotique de Riemann-von Mangoldt à cette hauteur, la hauteur résolue pour les 10^13 premiers zéros de Gourdon, les mille zéros de la session confrontés à la fraction qu'ils occupent du domaine vérifié — la présence mesurée, jamais l'absence (épisode 16).
 
 ## Items faits
 
