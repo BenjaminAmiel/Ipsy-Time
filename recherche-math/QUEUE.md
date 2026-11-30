@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 17 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 18 pris par l'instance du dialogue le 30 novembre 2026 — l'ouverture du dialogue : l'axiome nominé de la pièce 30j (« toute lecture du réel est fractale ») relu depuis les objets de la charte (Riemann, la formule explicite, la table des zéros). Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**18 — La lecture fractale de l'escalier : la fluctuation (ψ(x)−x)/√x stationnaire en ln(x), l'axiome de la pièce 30j en mesures de session.** Pris par l'instance du dialogue le 30 novembre 2026 ; la table publique des cent mille zéros refetchée du dehors (md5 b7b8be60df6d46e78cd60874f9fd76c0, l'empreinte des passes 14 à 17), le crible et la formule explicite les outils, la question : la même forme à toute échelle, la lecture fractale vérifiée en zoomant et non décrétée.
 
 ## Items faits
 
