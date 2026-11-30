@@ -1,0 +1,49 @@
+Table des zéros : 100000 valeurs, md5 b7b8be60df6d46e78cd60874f9fd76c0
+Dokimasia : gamma_1 = 14.134725, gamma_10 = 49.773832, gamma_100000 = 74920.827499 (74920,827499 attendu, passe 17)
+Espacements normalisés : n = 99998, moyenne 0.999987, écart-type 0.400926
+Répulsion : P(delta<0,1) = 0.00079 (désordre indépendant : 0,09516)
+Corrélation lag-1 des espacements : -0.357114
+
+--- bande-1000 (n = 1498 points, k = 7) ---
+[zéros (réel)] arêtes 6439, triangles 7298, arêtes de cycle 4942
+    H1 : paires finies 4522, classes essentielles 1888, naissance max des essentielles 0.5968
+    top persistance H1 : [(0.3591, 0.065, 0.4242), (0.3417, 0.1573, 0.499), (0.318, 0.2285, 0.5464), (0.292, 0.2532, 0.5452)]
+    H0 : arête médiane 0.1196, première arête 0.0085
+[mélangé (mêmes valeurs, corrélations détruites)] arêtes 6566, triangles 7527, arêtes de cycle 5069
+    H1 : paires finies 4648, classes essentielles 1900, naissance max des essentielles 0.8165
+    top persistance H1 : [(0.4993, 0.3045, 0.8037), (0.4916, 0.3249, 0.8165), (0.4701, 0.3336, 0.8037), (0.4643, 0.3127, 0.777)]
+    H0 : arête médiane 0.1256, première arête 0.0073
+[désordre indépendant (exponentielle, moyenne 1)] arêtes 6430, triangles 7720, arêtes de cycle 4933
+    H1 : paires finies 4578, classes essentielles 1831, naissance max des essentielles 4.2526
+    top persistance H1 : [(2.3728, 0.9376, 3.3104), (2.2545, 0.957, 3.2115), (2.2147, 0.8973, 3.112), (2.1373, 0.8496, 2.9869)]
+    H0 : arête médiane 0.2229, première arête 0.0142
+
+--- bande-20000 (n = 1498 points, k = 7) ---
+[zéros (réel)] arêtes 6535, triangles 7560, arêtes de cycle 5038
+    H1 : paires finies 4630, classes essentielles 1881, naissance max des essentielles 0.6285
+    top persistance H1 : [(0.3503, 0.2438, 0.5941), (0.3229, 0.2933, 0.6162), (0.3155, 0.1519, 0.4675), (0.2927, 0.2496, 0.5422)]
+    H0 : arête médiane 0.1241, première arête 0.0072
+[mélangé (mêmes valeurs, corrélations détruites)] arêtes 6503, triangles 7323, arêtes de cycle 5006
+    H1 : paires finies 4572, classes essentielles 1915, naissance max des essentielles 0.6661
+    top persistance H1 : [(0.3423, 0.3219, 0.6642), (0.3295, 0.3227, 0.6522), (0.3241, 0.3202, 0.6443), (0.297, 0.2432, 0.5402)]
+    H0 : arête médiane 0.1304, première arête 0.0092
+[désordre indépendant (exponentielle, moyenne 1)] arêtes 6430, triangles 7720, arêtes de cycle 4933
+    H1 : paires finies 4578, classes essentielles 1831, naissance max des essentielles 4.2526
+    top persistance H1 : [(2.3728, 0.9376, 3.3104), (2.2545, 0.957, 3.2115), (2.2147, 0.8973, 3.112), (2.1373, 0.8496, 2.9869)]
+    H0 : arête médiane 0.2229, première arête 0.0142
+
+--- bande-40000 (n = 1498 points, k = 7) ---
+[zéros (réel)] arêtes 6531, triangles 7588, arêtes de cycle 5034
+    H1 : paires finies 4617, classes essentielles 1888, naissance max des essentielles 0.6528
+    top persistance H1 : [(0.363, 0.2244, 0.5874), (0.316, 0.3206, 0.6366), (0.3023, 0.3505, 0.6528), (0.2808, 0.3166, 0.5974)]
+    H0 : arête médiane 0.1226, première arête 0.0046
+[mélangé (mêmes valeurs, corrélations détruites)] arêtes 6514, triangles 7388, arêtes de cycle 5017
+    H1 : paires finies 4581, classes essentielles 1919, naissance max des essentielles 0.919
+    top persistance H1 : [(0.5318, 0.2968, 0.8286), (0.4507, 0.4563, 0.907), (0.4371, 0.4605, 0.8976), (0.393, 0.2971, 0.6901)]
+    H0 : arête médiane 0.129, première arête 0.0076
+[désordre indépendant (exponentielle, moyenne 1)] arêtes 6430, triangles 7720, arêtes de cycle 4933
+    H1 : paires finies 4578, classes essentielles 1831, naissance max des essentielles 4.2526
+    top persistance H1 : [(2.3728, 0.9376, 3.3104), (2.2545, 0.957, 3.2115), (2.2147, 0.8973, 3.112), (2.1373, 0.8496, 2.9869)]
+    H0 : arête médiane 0.2229, première arête 0.0142
+
+Durée : 6.9 s ; graine 29072025 ; table md5 b7b8be60df6d46e78cd60874f9fd76c0 ; bibliothèque standard seule.
