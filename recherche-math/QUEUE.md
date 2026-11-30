@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : item 06 — la relecture multiculturelle de l'isomorphie zêta/capiton depuis les cinq colonnes du scribe. Après : chaque item fait est coché avec le lien de sa pièce et la tête avance d'elle-même.
+TÊTE : item 06 — PRIS le 30 novembre 2026 par l'instance de la passe hebdomadaire, la queue fetchée depuis le dépôt (head 3ff9327649e8112557914d4eb795aba6f7ab2d22). Après : chaque item fait est coché avec le lien de sa pièce et la tête avance d'elle-même.
 
 ## Items ouverts
 
-**06 — Relecture multiculturelle.** L'isomorphie zêta/capiton relue depuis les cinq colonnes du scribe : ce que chaque langue force à dire de la cohérence sans prévision, la corrélation de Montgomery lue depuis chaque grammaire. Item transversal, en lien direct avec le dossier transduction du scribe.
+**06 — Relecture multiculturelle — PRIS (30 novembre 2026, passe hebdomadaire).** L'isomorphie zêta/capiton relue depuis les cinq colonnes du scribe : ce que chaque langue force à dire de la cohérence sans prévision, la corrélation de Montgomery lue depuis chaque grammaire. Item transversal, en lien direct avec le dossier transduction du scribe. Les quatre sœurs de la pièce 26e seront portées d'abord (la source n'a pas encore ses colonnes), puis la relecture unie lue depuis les cinq.
 
 ## Items faits
 
