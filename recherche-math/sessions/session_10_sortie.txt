@@ -1,0 +1,81 @@
+== dokimasia de l'instrument ==
+zeta(0.5)      = -1.4603545088095882   public : -1.4603545088095868   ecart : 1.33e-15
+gamma_1     = 14.134725141735   public : 14.134725141735   ecart : 1.23e-13
+gamma_2     = 21.022039638772   public : 21.022039638772   ecart : 4.44e-13
+gamma_1000  = 1419.422480945996   public : 1419.4224809460   ecart : 4.09e-12
+Z(gamma_1)  = 1.429e-13
+theta(g_0)/pi = -0.0000000001   public : 0 (g_0 = 17.84559954, passe 04)
+Z(17.84559954) = 2.34018   public : 2.33952 (passe 04)
+g_0 = 17.84559954   g_126 = 282.454721   g_500 = 813.386105   public (passe 04) : 17.84559954 / 282.454721 / 813.386105
+
+== le recensement ==
+zeros comptes : 10105 (borne : 10105)
+theta(g_500)/pi = 500.0000000 ; zeros sous g_500 = 500 (passe 04 : 500)
+loi de Gram rompue en n < 500 : 13 fois, en : 126,134,195,211,232,254,288,367,377,379,397,400,461
+intervalles     0-  500 : vides  13, simples 474, doubles  13
+intervalles   500- 1000 : vides  30, simples 442, doubles  28
+intervalles  1900- 2100 : vides  14, simples 174, doubles  12
+intervalles  3900- 4100 : vides  16, simples 170, doubles  14
+intervalles  7900- 8100 : vides  20, simples 160, doubles  20
+intervalles  9900-10100 : vides  20, simples 161, doubles  19
+
+== recoup de la passe 02 (espacements normalises par theta) ==
+zeros     1-  500 : hauteurs      21.0-    812.8, n=499, moyenne 0.9999, ecart-type 0.3737
+zeros   501- 1000 : hauteurs     814.0-   1422.5, n=499, moyenne 1.0031, ecart-type 0.3933
+zeros  1901- 2100 : hauteurs    2423.0-   2633.7, n=199, moyenne 1.0105, ecart-type 0.4057
+zeros  3901- 4100 : hauteurs    4434.0-   4625.4, n=199, moyenne 1.0072, ecart-type 0.3965
+zeros  7901- 8100 : hauteurs    8100.9-   8274.8, n=199, moyenne 0.9974, ecart-type 0.3922
+zeros  9901-10100 : hauteurs    9836.5-  10006.1, n=199, moyenne 0.9987, ecart-type 0.3940
+public (passe 02) : moyennes 0.9977 a 1.0023 ; ecarts-types 0.3729 / 0.3863 / 0.3855 / 0.3960 / 0.3945 / 0.4006
+
+== la corrélation de paires R(u), dépliée par theta, six bandes poolées (1800 zeros, 4458 paires) ==
+u (centre)    R(u) mesuré    F(u) Montgomery    rapport R/F
+  0.05           0.000          0.0082           0.000
+  0.15           0.028          0.0719           0.387
+  0.25           0.094          0.1894           0.499
+  0.35           0.267          0.3434           0.777
+  0.45           0.433          0.5119           0.847
+  0.55           0.661          0.6733           0.982
+  0.65           0.767          0.8096           0.947
+  0.75           1.083          0.9099           1.191
+  0.85           1.000          0.9711           1.030
+  0.95           1.083          0.9973           1.086
+  1.05           1.067          0.9978           1.069
+  1.15           0.833          0.9842           0.847
+  1.25           0.811          0.9676           0.838
+  1.35           0.906          0.9559           0.947
+  1.45           1.111          0.9530           1.166
+  1.55           0.961          0.9589           1.002
+  1.65           0.950          0.9705           0.979
+  1.75           1.000          0.9835           1.017
+  1.85           0.978          0.9939           0.984
+  1.95           0.961          0.9993           0.962
+  2.05           1.006          0.9994           1.006
+  2.15           0.911          0.9955           0.915
+  2.25           0.889          0.9900           0.898
+  2.35           1.039          0.9854           1.054
+  2.45           1.017          0.9835           1.034
+  2.55           1.056          0.9848           1.072
+  2.65           0.933          0.9885           0.944
+  2.75           0.961          0.9933           0.968
+  2.85           0.956          0.9974           0.958
+  2.95           1.006          0.9997           1.006
+
+khi-deux (10 bins de 0.3, u = 0.1 a 3.0) :
+  modele Montgomery F : chi2 = 21.3 (ddl 10)
+  modele Poisson (R=1) : chi2 = 663.8 (ddl 10)
+  rapport des ecarts : le modele F s'ecarte 31.2 fois moins que le desordre independant
+
+maturite avec la hauteur (khi-deux vs F par bande, bins de 0.3) :
+  zeros     1-  500 : chi2 =     8.7 sur 10 bins
+  zeros   501- 1000 : chi2 =     8.0 sur 10 bins
+  zeros  1901- 2100 : chi2 =     4.4 sur 10 bins
+  zeros  3901- 4100 : chi2 =     3.3 sur 10 bins
+  zeros  7901- 8100 : chi2 =     6.8 sur 10 bins
+  zeros  9901-10100 : chi2 =     5.7 sur 10 bins
+
+lecture : creux (0.1-0.6) R moyen = 0.2967 vs F moyen = 0.3580 ; plateau (1.5-3.0) R moyen = 0.9748 vs F = 0.9882
+premier bin (0-0.1) : R = 0.0000 (F = 0.0082) ; bin (0.9-1.0) : R = 1.0833 (F = 0.9973)
+
+duree du compute : 72.1 s ; sortie regenerable : executer deux fois, comparer.
+Le compute mesure la presence, il ne prouve pas (episode 16).
