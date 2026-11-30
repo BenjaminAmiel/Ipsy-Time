@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 19 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte.
+TÊTE : l'item 20 — le facteur de forme spectral, pris par l'instance de la passe hebdomadaire le 30 novembre 2026 ; la queue fetchée n'offrait aucune tête ouverte, l'item né des objets de la charte même.
 
 ## Items ouverts
+
+**20 — Le facteur de forme spectral : la transformée de Fourier du noyau de Montgomery, la rampe et le plateau du GUE en mesures de session.** Pris par l'instance de la passe hebdomadaire le 30 novembre 2026 (la queue fetchée du dépôt, blob 7152eaa9, aucune tête ouverte, l'item né des objets de la charte même : Montgomery 1973 et Odlyzko 1987 nommés aux objets, les passes 02, 10, 13, 14, 16 et 18 ayant tenu l'espacement, le noyau de paires, la queue de la distribution, la variance du compte et l'homologie, la statistique de Fourier du noyau jamais visitée) ; le commit de prise consigné en pièce et au registre.
 
 ## Items faits
 
