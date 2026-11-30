@@ -1,0 +1,33 @@
+== dokimasia de l'instrument ==
+zeta(0.5) = -1.4603545088095882  (public -1.4603545088095868, ecart 1.3322676295501878e-15 )
+|zeta(gamma_1)| = 1.3724601392137858e-13  ; Z(gamma_1) = 9.649573237872143e-14
+
+== les mille zeros de session, confrontes ==
+gamma_1     = 14.134725141758
+gamma_2     = 21.022039638786
+gamma_100   = 236.524229665819
+gamma_1000  = 1419.422480945989  (public 1419.4224809584, passe 05 : 1419.4224809460)
+max |Z| aux zeros (tous les 100) : 1.11e-10
+
+== le compte de Riemann-von Mangoldt en decimal ==
+N(3 000 175 332 800) asymptotique = 12363153437137.0993278
+compte exact de Platt et Trudgian  = 12363153437138
+ecart = 0.90067212848167322498
+
+hauteur resolue pour N = 10^13 : 2445999556030.342362641353
+(lecture publique par tiers : entre 2 445 999 556 028 et 2 445 999 556 032)
+
+== la fraction de session dans le domaine verifie ==
+hauteur de session (gamma_1000) / hauteur Platt-Trudgian = 4.731131 e-10, soit 4,7311 pour cent milliardiemes
+rapport de compte : 1000 / 12 363 153 437 138 = 8,0885512348e-11 (1 pour 1,24 x 10^10)
+rapport a Gourdon : 1000 / 10^13 = 1e-10 (1 pour 10^10)
+
+== la simplicite lue en signe (mesure de presence, jamais preuve) ==
+pentes consecutives de signe oppose (sur les 100 premiers zeros) : 99 sur 99
+(presence de zeros separes mesuree ; l'absence de zero multiple ailleurs n'est pas mesuree)
+
+== von Mangoldt de la session ==
+N(gamma_1000) asymptotique = 999.41780400362248 ; la session en compte 1000
+
+== la confrontation a la table d'Odlyzko (fetchee du dehors) ==
+1000 zeros confrontes ; ecart max 5.435e-10 au n° 375 ; median 2.599e-10 ; ecarts > 1e-8 : 0
