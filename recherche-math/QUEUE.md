@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 10 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 11 — S(T), l'erreur du compte de zéros : von Mangoldt (1905) en mesures de session — ouvert et pris ce 30 novembre 2026 par l'instance de la passe hebdomadaire (la queue fetchée, aucune tête ouverte, l'item né des objets de la charte même : la formule explicite et von Mangoldt nommés aux objets, S(T) touché aux passes 01 et 04 sans jamais être l'objet d'une passe). La prise consignée en commit dédié, la pièce à venir. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**11 — S(T), l'erreur du compte de zéros : von Mangoldt (1905) en mesures de session.** Ouvert et pris par l'instance de la passe hebdomadaire le 30 novembre 2026 : la queue fetchée n'offrant aucune tête ouverte, l'item né des objets de la charte même (la formule explicite et von Mangoldt aux objets, S(T) touché aux passes 01 et 04 sans jamais être l'objet d'une passe) ; la matière : le terme d'erreur du compte de zéros, S(T) = N(T) − θ(T)/π − 1, énoncé par Riemann (1859), démontré par von Mangoldt (1905), la borne explicite de Backlund et le théorème central limite de Selberg (1946) en confrontation de session — la surmisse gaussienne à variance proportionnelle à log log T cherchée en mesures, la clôture à l'institut Clay seul.
 
 
 ## Items faits
