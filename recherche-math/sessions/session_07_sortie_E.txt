@@ -1,0 +1,32 @@
+CAS C : E0=0.077382  Z0=8.481689  Re_carre~1.0
+nu=0.005, dt=0.004, KMAX=21, t_end=8.0
+    pente t=0.5 sur k=2..5 : 0.890
+    pente t=0.5 sur k=3..8 : 26.110
+    pente t=0.5 sur k=5..12 : 10.760
+    pente t=1 sur k=2..5 : 0.775
+    pente t=1 sur k=3..8 : 24.364
+    pente t=1 sur k=5..12 : 9.235
+    pente t=2 sur k=2..5 : 0.546
+    pente t=2 sur k=3..8 : 22.614
+    pente t=2 sur k=5..12 : 7.213
+    pente t=3 sur k=2..5 : 0.320
+    pente t=3 sur k=3..8 : 21.548
+    pente t=3 sur k=5..12 : 5.598
+    pente t=4 sur k=2..5 : 0.096
+    pente t=4 sur k=3..8 : 20.734
+    pente t=4 sur k=5..12 : 4.135
+integration: 28.4 s, 2000 pas
+t, E, Z, k_centroid(E), dissipation cumulee :
+  t= 0.50  E=0.059171  Z=6.224068  k_E=7.067  nu.int(Z)=0.018234  budget(E0-E-D)=-2.26e-05
+  t= 1.00  E=0.045705  Z=4.639397  k_E=6.950  nu.int(Z)=0.031716  budget(E0-E-D)=-3.84e-05
+  t= 2.00  E=0.027927  Z=2.677306  k_E=6.766  nu.int(Z)=0.049513  budget(E0-E-D)=-5.81e-05
+  t= 3.00  E=0.017476  Z=1.605315  k_E=6.631  nu.int(Z)=0.059975  budget(E0-E-D)=-6.88e-05
+  t= 4.00  E=0.011125  Z=0.989260  k_E=6.530  nu.int(Z)=0.066332  budget(E0-E-D)=-7.50e-05
+E(8)-E(0)=-0.066257  -nu int Z dt=-0.066332  ecart relatif=1.13e-03
+Spectre t=0 (k: E) : {}
+Spectre t=8 (k: E) : {}
+pente spectrale t=8 sur k=3..10 : 15.248
+pente spectrale t=8 sur k=4..12 : 9.402
+pente spectrale t=8 sur k=8..16 : -38.022
+pente spectrale t=8 sur k=10..18 : -42.181
+k_E(t) (centroide energetique) : ['0.5:7.07', '1.0:6.95', '2.0:6.77', '3.0:6.63', '4.0:6.53']
