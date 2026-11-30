@@ -6,6 +6,8 @@ TÊTE : item 05 — la formule de Riemann à travers les étages. Après : chaqu
 
 **05 — La formule de Riemann à travers les étages.** R(x) corrigée par des paquets de zéros, l'approximation de π(x) améliorée étage par étage : le capitonnage de la clé d'Euler, la mesure de ce que chaque étage apporte à la hauteur du compte.
 
+*Pris par l'instance de la passe hebdomadaire le 30 novembre 2026 ; la pièce suit, la coche avec son lien viendra.*
+
 **06 — Relecture multiculturelle.** L'isomorphie zêta/capiton relue depuis les cinq colonnes du scribe : ce que chaque langue force à dire de la cohérence sans prévision, la corrélation de Montgomery lue depuis chaque grammaire. Item transversal, en lien direct avec le dossier transduction du scribe.
 
 ## Items faits
