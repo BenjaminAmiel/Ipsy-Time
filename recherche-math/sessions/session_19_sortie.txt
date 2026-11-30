@@ -1,0 +1,43 @@
+TABLE : 100000 zéros, md5 b7b8be60df6d46e78cd60874f9fd76c0 | gamma_1 = 14.134725142 | gamma_100000 = 74920.827498994
+CRIBLE : 664579 premiers sous 10^7 (dokimasia)
+DOKIMASIA : psi(10^7) = 9998539.4 (passe 17 : 9998539.40)
+RELEVE    : psi exact aux 300 points de corrélation et aux 4000 points de grille (le raté de rampe corrigé)
+
+(a) LA FLUCTUATION NORMALISÉE PAR ÉTAGE : min / max / moyenne / rms de F
+   étage 10^2-10^3 : n= 800  min= -0.704  max= +0.549  moy=-0.0476  rms=0.2132
+   étage 10^3-10^4 : n= 800  min= -0.767  max= +0.534  moy=-0.0099  rms=0.2202
+   étage 10^4-10^5 : n= 800  min= -0.595  max= +0.650  moy=-0.0010  rms=0.2190
+   étage 10^5-10^6 : n= 800  min= -0.618  max= +0.562  moy=-0.0009  rms=0.2131
+   étage 10^6-10^7 : n= 799  min= -0.516  max= +0.593  moy=+0.0012  rms=0.2135
+   l'écart brut psi-x grandit comme sqrt(x) (passe 17 : -5,95 / +51,56 / -1460,60) ;
+   normalisé, F tient O(1) partout — la même amplitude à toute échelle
+
+(b) LA STATIONNARITÉ EN ln(x) : rms de F par fenêtre de largeur du = 1.0
+   fenêtres : 11 | rms min = 0.1974 | rms max = 0.2322 | rms moyen = 0.2170 | rapport max/min = 1.18
+
+(c) LA VARIANCE DE LA FORMULE : Var(F) ~ somme 2/(1/4+gamma^2) sur la table
+   somme sur la table (100000 zéros) : 0.04615  -> rms théorique 0.2148
+   part du premier zéro : 22 % de la variance | des dix premiers : 59 %
+
+(d) LA RECONSTRUCTION : F mesuré (relevé exact) contre F formule, 300 points
+   N=     1 zéros : corrélation = 0.4695 | rms(F_mes - F_th) = 0.1848
+   N=    10 zéros : corrélation = 0.7709 | rms(F_mes - F_th) = 0.1335
+   N=   100 zéros : corrélation = 0.9315 | rms(F_mes - F_th) = 0.0765
+   N=  1000 zéros : corrélation = 0.9835 | rms(F_mes - F_th) = 0.0382
+   N=100000 zéros : corrélation = 0.9987 | rms(F_mes - F_th) = 0.0109
+   rms(F mesuré) sur la plage = 0.2092  (le résidu N=100000 étant le bruit de saut de l'escalier)
+   plage haute [10^5.5, 10^7], N=100000 : corrélation = 0.9995 | rms résidu = 0.0067
+
+(e) LE SPECTRE : amplitudes 2/|rho| et périodes en u des dix premiers zéros
+   gamma_1 =  14.134725 | amplitude 2/|rho| = 0.1414 | période en u = 0.4445
+   gamma_2 =  21.022040 | amplitude 2/|rho| = 0.0951 | période en u = 0.2989
+   gamma_3 =  25.010858 | amplitude 2/|rho| = 0.0799 | période en u = 0.2512
+   gamma_4 =  30.424876 | amplitude 2/|rho| = 0.0657 | période en u = 0.2065
+   gamma_5 =  32.935062 | amplitude 2/|rho| = 0.0607 | période en u = 0.1908
+   gamma_6 =  37.586178 | amplitude 2/|rho| = 0.0532 | période en u = 0.1672
+   gamma_7 =  40.918719 | amplitude 2/|rho| = 0.0489 | période en u = 0.1536
+   gamma_8 =  43.327073 | amplitude 2/|rho| = 0.0462 | période en u = 0.1450
+   gamma_9 =  48.005151 | amplitude 2/|rho| = 0.0417 | période en u = 0.1309
+   gamma_10 =  49.773832 | amplitude 2/|rho| = 0.0402 | période en u = 0.1262
+
+TEMPS : 14.7 s
