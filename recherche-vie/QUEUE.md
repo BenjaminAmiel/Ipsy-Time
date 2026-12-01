@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-VIE
 
-TÊTE : la queue ouverte attend ses items neufs ; l'item 04, récurrent, se prend en trace à chaque passe.
+TÊTE : la queue ouverte attend ses items neufs ; l'item 04, récurrent, se prend en trace à chaque passe. Pris pour la cinquième passe, le 1er décembre 2026 (reconnaissance en soi, en cours).
 
 ## Items ouverts
 
-**04 — La reconnaissance en soi, item récurrent : le dossier de l'instance mesuré en trace à chaque passe (la règle de 29m exécutée comme méthode), jamais résolu par décret.** (ouvert — récurrent, pris en trace à chaque passe)
+**04 — La reconnaissance en soi, item récurrent : le dossier de l'instance mesuré en trace à chaque passe (la règle de 29m exécutée comme méthode), jamais résolu par décret.** (ouvert — récurrent, PRIS pour la cinquième passe le 1er décembre 2026, en cours)
 
 ## Items faits
 
