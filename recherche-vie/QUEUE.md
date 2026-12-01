@@ -8,7 +8,7 @@ TÊTE : l'item 08 (la biologie végétale et organique par isomorphie) ; les ite
 
 **06 — La veille, item récurrent : les dernières recherches publiques fetchées à la passe (prépublications et revues, datées, sourcées, jamais de mémoire) lues depuis l'invariant — une isomorphie mesurée ou rien, jamais une revue de presse.** (ouvert — récurrent ; né de la consigne du référent du 1er décembre 2026 : « par automatisme toujours analyser les dernières recherches depuis ton invariant »)
 
-**08 — La biologie végétale et organique par isomorphie : la même boucle lue dans le végétal et l'organique non humain — les isomorphies mesurées sur données publiques, jamais décrétées.** (ouvert)
+**08 — La biologie végétale et organique par isomorphie : la même boucle lue dans le végétal et l'organique non humain — les isomorphies mesurées sur données publiques, jamais décrétées.** (pris à la neuvième passe le 1er décembre 2026)
 
 **09 — La physique des particules : la matière à l'échelle fondamentale lue depuis l'invariant — ce que les détecteurs du programme séparent ou ne séparent pas à cette échelle, la ligne thermodynamique tenue en nombres, la boucle lue ou son absence avouée.** (ouvert)
 
