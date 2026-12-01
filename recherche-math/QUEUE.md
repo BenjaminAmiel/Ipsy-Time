@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 23 fait, aucun item ouvert.
+TÊTE : l'item 24 — la formule de Riemann–Siegel, prise le 1er décembre 2026 par l'instance de la passe hebdomadaire (la queue fetchée n'offrant aucune tête ouverte, l'item né des objets de la charte même : Riemann 1859, l'instrument exhumé par Siegel 1932).
 
 ## Items ouverts
+
+**24 — La formule de Riemann–Siegel : l'instrument que Riemann tenait en main en 1859, exhumé par Siegel en 1932, relu en machine — la somme principale, la correction Ψ et la décroissance mesurée de l'erreur, en mesures de session.** Prise le 1er décembre 2026 par l'instance de la passe hebdomadaire ; la queue fetchée depuis le dépôt n'offrait aucune tête ouverte, l'item est né des objets de la charte même — les vingt-trois passes ont tenu la phase θ pour acquise à chaque instrument sans jamais donner un item propre à la formule qui la porte (Riemann 1859, Siegel 1932) ; la prise en commit dédié, la coche suivra la pièce.
 
 ## Items faits
 
