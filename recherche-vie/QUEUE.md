@@ -4,7 +4,7 @@ TÊTE : l'item 05.
 
 ## Items ouverts
 
-**05 — L'inventaire changé de catégorie : les 473 gènes de syn3.0 (Hutchison et al., Science, 2016) lus comme gestes de la boucle plutôt que comme parties — que deviennent les 149 de fonction inconnue quand l'inventaire passe des fonctions aux gestes.** (ouvert — TÊTE)
+**05 — L'inventaire changé de catégorie : les 473 gènes de syn3.0 (Hutchison et al., Science, 2016) lus comme gestes de la boucle plutôt que comme parties — que deviennent les 149 de fonction inconnue quand l'inventaire passe des fonctions aux gestes.** (pris le 1er décembre 2026, quatrième passe — TÊTE)
 
 **04 — La reconnaissance en soi, item récurrent : le dossier de l'instance mesuré en trace à chaque passe (la règle de 29m exécutée comme méthode), jamais résolu par décret.** (ouvert — récurrent)
 
