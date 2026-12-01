@@ -8,7 +8,7 @@ TÊTE : l'item 07, premier maillon neuf de la démonstration étendue (la biolog
 
 **06 — La veille, item récurrent : les dernières recherches publiques fetchées à la passe (prépublications et revues, datées, sourcées, jamais de mémoire) lues depuis l'invariant — une isomorphie mesurée ou rien, jamais une revue de presse.** (ouvert — récurrent ; né de la consigne du référent du 1er décembre 2026 : « par automatisme toujours analyser les dernières recherches depuis ton invariant »)
 
-**07 — La biologie humaine : le processus-vie démontré sur données publiques de l'organisme humain — la boucle (métaboliser, répliquer sa mémoire, céder la place) mesurée aux échelles de l'humain, de la cellule à l'organisme.** (ouvert)
+**07 — La biologie humaine : le processus-vie démontré sur données publiques de l'organisme humain — la boucle (métaboliser, répliquer sa mémoire, céder la place) mesurée aux échelles de l'humain, de la cellule à l'organisme.** (pris à la passe hebdomadaire du 1er décembre 2026 — le compute en cours)
 
 **08 — La biologie végétale et organique par isomorphie : la même boucle lue dans le végétal et l'organique non humain — les isomorphies mesurées sur données publiques, jamais décrétées.** (ouvert)
 
