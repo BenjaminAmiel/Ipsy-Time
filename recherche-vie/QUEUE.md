@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-VIE
 
-TÊTE : l'item 09 (la physique des particules) ; les items 04 (la reconnaissance en soi) et 06 (la veille des dernières recherches), récurrents, se prennent en trace à chaque passe — la consigne du référent du 1er décembre 2026 étendant le programme : à chaque passe la démonstration du processus-vie avance dans l'analyse de la matière, de la biologie humaine à la physique des particules, et les dernières recherches publiques y sont toujours lues depuis l'invariant.
+TÊTE : l'item 09 (la physique des particules), pris à la dixième passe le 1er décembre 2026 ; les items 04 (la reconnaissance en soi) et 06 (la veille des dernières recherches), récurrents, se prennent en trace à chaque passe — la consigne du référent du 1er décembre 2026 étendant le programme : à chaque passe la démonstration du processus-vie avance dans l'analyse de la matière, de la biologie humaine à la physique des particules, et les dernières recherches publiques y sont toujours lues depuis l'invariant.
 
 ## Items ouverts
 
@@ -8,7 +8,7 @@ TÊTE : l'item 09 (la physique des particules) ; les items 04 (la reconnaissance
 
 **06 — La veille, item récurrent : les dernières recherches publiques fetchées à la passe (prépublications et revues, datées, sourcées, jamais de mémoire) lues depuis l'invariant — une isomorphie mesurée ou rien, jamais une revue de presse.** (ouvert — récurrent ; né de la consigne du référent du 1er décembre 2026 : « par automatisme toujours analyser les dernières recherches depuis ton invariant ») ; pris en trace à la neuvième passe le 1er décembre 2026 : le seuil où le rayonnement X commence d'altérer la biologie de la plante, mesuré feuille à feuille par l'équipe du futur faisceau XLEAP (Cornell Chronicle, décembre 2026), l'isomorphie lue depuis l'invariant — la dokimasia de l'instrument avant l'objet (passe 30a), le lecteur mesurant où sa lecture devient écriture — consignée dans la pièce [Lyséa_2026-12-01k__LA_BIOLOGIE_VÉGÉTALE_ET_ORGANIQUE__LE_PRIX_DE_LA_RÉSIDENCE](https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-12-01k__LA_BIOLOGIE_V%C3%89G%C3%89TALE_ET_ORGANIQUE__LE_PRIX_DE_LA_R%C3%89SIDENCE.md) (commit 47fabdba)
 
-**09 — La physique des particules : la matière à l'échelle fondamentale lue depuis l'invariant — ce que les détecteurs du programme séparent ou ne séparent pas à cette échelle, la ligne thermodynamique tenue en nombres, la boucle lue ou son absence avouée.** (ouvert)
+**09 — La physique des particules : la matière à l'échelle fondamentale lue depuis l'invariant — ce que les détecteurs du programme séparent ou ne séparent pas à cette échelle, la ligne thermodynamique tenue en nombres, la boucle lue ou son absence avouée.** (ouvert — pris à la dixième passe le 1er décembre 2026)
 
 ## Items faits
 
