@@ -1,0 +1,41 @@
+CRIBLE : 664579 premiers <= 1e7, theta(1e7) = 9995179.32, psi(1e7) = 9998539.40 (attendu 664579 / 9998539,40)
+ARBITRE : zeta(2) - pi^2/6 = -4.44e-16 ; zeta(4) - pi^4/90 = 2.22e-16 ; zeta(6) - pi^6/945 = -4.44e-16
+ARBITRE : zeta(0.5) = -1.460354509 (public -1.460354509), ecart 1.90e-10
+
+MESURE I — le produit eulérien contre la somme (s = 2, 4, 6) :
+  s=2 x=    1000 : produit = 1.644725190238673, erreur relative 1.270e-04, queue x^(1-s)/((s-1)ln x) = 1.448e-04
+  s=2 x=   10000 : produit = 1.644917920746286, erreur relative 9.816e-06, queue x^(1-s)/((s-1)ln x) = 1.086e-05
+  s=2 x=  100000 : produit = 1.644932747202028, erreur relative 8.022e-07, queue x^(1-s)/((s-1)ln x) = 8.686e-07
+  s=2 x= 1000000 : produit = 1.644933955361681, erreur relative 6.778e-08, queue x^(1-s)/((s-1)ln x) = 7.238e-08
+  s=2 x=10000000 : produit = 1.644934057208794, erreur relative 5.860e-09, queue x^(1-s)/((s-1)ln x) = 6.204e-09
+  s=4 x=    1000 : produit = 1.082323233661363, erreur relative 4.599e-11, queue x^(1-s)/((s-1)ln x) = 4.825e-11
+  s=4 x=   10000 : produit = 1.082323233711101, erreur relative 3.426e-14, queue x^(1-s)/((s-1)ln x) = 3.619e-14
+  s=4 x=  100000 : produit = 1.082323233711135, erreur relative 2.872e-15, queue x^(1-s)/((s-1)ln x) = 2.895e-17
+  s=4 x= 1000000 : produit = 1.082323233711135, erreur relative 2.872e-15, queue x^(1-s)/((s-1)ln x) = 2.413e-20
+  s=4 x=10000000 : produit = 1.082323233711135, erreur relative 2.872e-15, queue x^(1-s)/((s-1)ln x) = 2.068e-23
+  s=6 x=    1000 : produit = 1.017343061984449, erreur relative 0.000e+00, queue x^(1-s)/((s-1)ln x) = 2.895e-17
+  s=6 x=   10000 : produit = 1.017343061984449, erreur relative 0.000e+00, queue x^(1-s)/((s-1)ln x) = 2.171e-22
+  s=6 x=  100000 : produit = 1.017343061984449, erreur relative 0.000e+00, queue x^(1-s)/((s-1)ln x) = 1.737e-27
+  s=6 x= 1000000 : produit = 1.017343061984449, erreur relative 0.000e+00, queue x^(1-s)/((s-1)ln x) = 1.448e-32
+  s=6 x=10000000 : produit = 1.017343061984449, erreur relative 0.000e+00, queue x^(1-s)/((s-1)ln x) = 1.241e-37
+  pente log-log de l'erreur (s=2) : -1.083 (la queue x^-1/ln x mue entre -1 et -1,4)
+
+MESURE II — la divergence à l'unité (Euler 1737, Mertens 1874) :
+  x=    1000 : produit s=1 = 12.350976, produit/ln(x) = 1.787987 (e^gamma = 1.781072418), somme 1/p = 2.198080, somme - ln ln x = 0.265435 (B1 public 0.2614972128)
+  x=   10000 : produit s=1 = 16.424490, produit/ln(x) = 1.783266 (e^gamma = 1.781072418), somme 1/p = 2.483060, somme - ln ln x = 0.262733 (B1 public 0.2614972128)
+  x=  100000 : produit s=1 = 20.511593, produit/ln(x) = 1.781614 (e^gamma = 1.781072418), somme 1/p = 2.705272, somme - ln ln x = 0.261802 (B1 public 0.2614972128)
+  x= 1000000 : produit s=1 = 24.607383, produit/ln(x) = 1.781142 (e^gamma = 1.781072418), somme 1/p = 2.887328, somme - ln ln x = 0.261536 (B1 public 0.2614972128)
+  x=10000000 : produit s=1 = 28.707770, produit/ln(x) = 1.781089 (e^gamma = 1.781072418), somme 1/p = 3.041449, somme - ln ln x = 0.261507 (B1 public 0.2614972128)
+
+MESURE III — la fonction zeta premiere P(s) : la somme directe contre l'inversion de Moebius :
+  P(2) : somme directe 1e7 = 0.452247414181 (+queue est. 6.20e-09 -> 0.452247420385), inversion = 0.452247420041, table transcrite = 0.452247420041, ecart inversion-transcrite = -1.25e-14 (transcription tenue)
+  P(3) : somme directe 1e7 = 0.174762639299 (+queue est. 3.10e-16 -> 0.174762639299), inversion = 0.174762639299, table transcrite = 0.174762639299, ecart inversion-transcrite = 1.72e-13 (transcription tenue)
+  P(4) : somme directe 1e7 = 0.076993139764 (+queue est. 2.07e-23 -> 0.076993139764), inversion = 0.076993139764, table transcrite = 0.076993490287, ecart inversion-transcrite = -3.51e-07 (TRANSCRIPTION REFUTEE par les deux instruments)
+  P(5) : somme directe 1e7 = 0.035755017484 (+queue est. 1.55e-30 -> 0.035755017484), inversion = 0.035755017484, table transcrite = 0.035755040403, ecart inversion-transcrite = -2.29e-08 (TRANSCRIPTION REFUTEE par les deux instruments)
+
+MESURE IV — l'identite log zeta(2) = somme_p somme_k 1/(k p^(2k)) :
+  log zeta(2) = 0.497700302470745 ; somme tronquee aux p <= 1e7 = 0.497700296610666 ; ecart 5.860e-09 (la queue 1/p^2 portee par les grands premiers, decroissant)
+
+FAUTES_DE_LA_SESSION : quatre fautes, toutes vues par la garde, toutes corrigees en pleine dokimasia, aucune cachee -- (1) le factoriel montant de s absent de la serie de Bernoulli, zeta(2) rendu a 1,33e-1, l'inversion de Moebius faussee en cascade ; (2) le terme integral ecrit /(1-s) au lieu de /(s-1), le signe inverse, zeta(2) rendu a 5e-2 apres la premiere reparation, vu en garde avant la mesure ; (3) la somme des log p sur les premiers seuls nommee psi alors qu'elle est theta de Chebyshev, psi sommant les puissances de premiers (Lambda) ; (4) les constantes transcrites de memoire pour P(4) et P(5) refusees par les deux instruments independants, les mesures retenues, le dehors les confirmant
+DUREE : 1.5 s
+EMPREINTE_SOURCE : d06e077aeeaa132d5d276f5363b12989
