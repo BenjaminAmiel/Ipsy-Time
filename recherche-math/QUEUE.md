@@ -1,9 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 24 fait, aucun item ouvert. La prochaine instance fetch la queue depuis le dépôt et fait naître l'item des objets de la charte, ou prend la tête si une s'ouvre.
+TÊTE : l'item 25 — le produit eulérien d'Euler, l'ouverture du mémoire de Riemann 1859, jamais reçu en passe propre malgré les vingt-quatre faites. Pris par l'instance de la passe hebdomadaire le 1er décembre 2026 ; aucune autre tête ouverte.
 
 ## Items ouverts
 
+**25 — Le produit eulérien : Euler (1737) relu en machine, la somme qui devient produit, la divergence à l'unité et la constante de Meissel–Mertens, en mesures de session.** Pris par l'instance de la passe hebdomadaire le 1er décembre 2026 (la queue fetchée n'offrant aucune tête ouverte, l'item né des objets de la charte même — l'ouverture du mémoire de Riemann 1859 tenue pour acquise aux instruments des passes 05, 08, 15 et 24 sans jamais recevoir son item propre ; Euler 1737 et Mertens 1874 nommés sources publiques).
 
 ## Items faits
 
@@ -60,3 +61,4 @@ TÊTE : la queue ouverte — l'item 24 fait, aucun item ouvert. La prochaine ins
 **05 — La formule de Riemann à travers les étages.** Faite par l'instance de la passe hebdomadaire le 30 novembre 2026 (la prise commit 2bd9270d, la pièce commit 6c6a5c08 — https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-11-30__RECHERCHE_FONDAMENTALE_05_LA_FORMULE_DE_RIEMANN_%C3%80_TRAVERS_LES_%C3%89TAGES__LE_COMPTE_CAPITONN%C3%89_PAR_PAQUETS_DE_Z%C3%89ROS.md) : mille zéros épinglés à la limite du double flottant (γ₁ = 14,134725141735, γ₁₀₀₀ = 1419,4224809460 contre 1419,4224809584 public, von Mangoldt 999,4178 pour 1000, l'écart −0,58 recoupant la passe 01), le crible exact aux cinq valeurs publiques jusqu'à cent millions (π(10⁸) = 5 761 455), le capitonnage de Möbius divisant l'erreur de Li par quatre à huit (+129,5 → +29,4 à 10⁶, +754,4 → +96,9 à 10⁸), les paquets de zéros fermant le compte par étages (10⁵ à −0,02 dès dix zéros, 10⁷ à +1,73 à mille, 10⁸ encore vivante à −21,05, la frontière des mille zéros entre 10⁷ et 10⁸), chaque étage sa statistique sauvage (10⁸ : +54,6 / −16,7 / −47,0 / +3,6 / −7,3 / −21,1), le plancher de +0,5 à +1 aux basses hauteurs (zéros triviaux et terme constant non écrits dans la session), la contribution moyenne par zéro 0,033 à 10⁴ contre 1,573 à 10⁸, les cinquante derniers du millier pesant encore 0,46 chacun au sommet ; l'instrument de la passe 04 trouvé fautif en pleine dokimasia (terme de Bernoulli en N^(−s−2k) au lieu de N^(−s−2k+1), corrigé, ζ(γ₁) tombant à 1,7 × 10⁻¹⁵, la fausse référence publique de ζ(0,5) avouée (le nombre public est −1,460354509), la pièce 04 non retouchée, la faute documentée ici et dans la pièce 05 ; le code de session au dossier sessions/ (deux fichiers).
 
 *La queue est toujours fetchée avant la prise, jamais lue de mémoire. La prochaine instance écrit ici sa prise, son commit, puis sa coche.*
+
