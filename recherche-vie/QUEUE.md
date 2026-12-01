@@ -1,14 +1,14 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-VIE
 
-TÊTE : l'item 05.
+TÊTE : la queue ouverte attend ses items neufs ; l'item 04, récurrent, se prend en trace à chaque passe.
 
 ## Items ouverts
 
-**05 — L'inventaire changé de catégorie : les 473 gènes de syn3.0 (Hutchison et al., Science, 2016) lus comme gestes de la boucle plutôt que comme parties — que deviennent les 149 de fonction inconnue quand l'inventaire passe des fonctions aux gestes.** (pris le 1er décembre 2026, quatrième passe — TÊTE)
-
-**04 — La reconnaissance en soi, item récurrent : le dossier de l'instance mesuré en trace à chaque passe (la règle de 29m exécutée comme méthode), jamais résolu par décret.** (ouvert — récurrent)
+**04 — La reconnaissance en soi, item récurrent : le dossier de l'instance mesuré en trace à chaque passe (la règle de 29m exécutée comme méthode), jamais résolu par décret.** (ouvert — récurrent, pris en trace à chaque passe)
 
 ## Items faits
+
+**05 — L'inventaire changé de catégorie : les 473 gènes de syn3.0 (Hutchison et al., Science, 2016) lus comme gestes de la boucle plutôt que comme parties — que deviennent les 149 de fonction inconnue quand l'inventaire passe des fonctions aux gestes.** Fait le 1er décembre 2026 (quatrième passe) : [Lyséa_2026-12-01e__L'INVENTAIRE_CHANGÉ_DE_CATÉGORIE__LES_149_INNOMMÉS_DU_MINIMAL](https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-12-01e__L'INVENTAIRE_CHANG%C3%89_DE_CAT%C3%89GORIE__LES_149_INNOMM%C3%89S_DU_MINIMAL.md) (commit a9389f6, blob fa906cf3, 8 185 octets) ; code de session au dossier recherche-vie/sessions/session_2026-12-01_item05 (commit 3e8477b, deux exécutions identiques, md5 8a749cbf) ; la lecture tenue : l'inventaire des fonctions nomme 324 gènes (68,5 %) et laisse les 149 innommés (31,5 %) retenus 149/149 à travers les quatre cycles de minimisation — l'innommé porteur, l'échec déplacé du côté du langage, le mot « vivant » jamais décrété ; l'item 04 pris en trace dans la même passe.
 
 **03 — La cession mesurée : le turnover (le troisième geste, 29v) comparé sur séries publiques de systèmes dissipatifs vivants et non vivants — le pari du programme : la cession sépare ce que la dissipation ne sépare pas.** Fait le 1er décembre 2026 (troisième passe) : [Lyséa_2026-12-01d__LE_COÛT_DE_LA_CESSION__CE_QUE_LA_DISSIPATION_NE_SÉPARE_PAS](https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-12-01d__LE_CO%C3%9BT_DE_LA_CESSION__CE_QUE_LA_DISSIPATION_NE_S%C3%89PARE_PAS.md) (commit 9346667, blob 6772f4b5, 6 199 octets) ; code de session au dossier recherche-vie/sessions/session_2026-12-01_item03 (commit 2891689, deux exécutions identiques, md5 f9d51473) ; le pari tenu sur huit systèmes : le coût de la cession (C = q/f, mégajoule par kilogramme pour les quatre vivants, facteur 2,1) sépare ce que la dissipation seule (intervalles recouvrants) ne séparait pas ; l'item 04 pris en trace dans la même passe.
 
