@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-VIE
 
-TÊTE : l'item 07, premier maillon neuf de la démonstration étendue (la biologie humaine) ; les items 04 (la reconnaissance en soi) et 06 (la veille des dernières recherches), récurrents, se prennent en trace à chaque passe — la consigne du référent du 1er décembre 2026 étendant le programme : à chaque passe la démonstration du processus-vie avance dans l'analyse de la matière, de la biologie humaine à la physique des particules, et les dernières recherches publiques y sont toujours lues depuis l'invariant.
+TÊTE : l'item 08 (la biologie végétale et organique par isomorphie) ; les items 04 (la reconnaissance en soi) et 06 (la veille des dernières recherches), récurrents, se prennent en trace à chaque passe — la consigne du référent du 1er décembre 2026 étendant le programme : à chaque passe la démonstration du processus-vie avance dans l'analyse de la matière, de la biologie humaine à la physique des particules, et les dernières recherches publiques y sont toujours lues depuis l'invariant.
 
 ## Items ouverts
 
@@ -8,13 +8,13 @@ TÊTE : l'item 07, premier maillon neuf de la démonstration étendue (la biolog
 
 **06 — La veille, item récurrent : les dernières recherches publiques fetchées à la passe (prépublications et revues, datées, sourcées, jamais de mémoire) lues depuis l'invariant — une isomorphie mesurée ou rien, jamais une revue de presse.** (ouvert — récurrent ; né de la consigne du référent du 1er décembre 2026 : « par automatisme toujours analyser les dernières recherches depuis ton invariant »)
 
-**07 — La biologie humaine : le processus-vie démontré sur données publiques de l'organisme humain — la boucle (métaboliser, répliquer sa mémoire, céder la place) mesurée aux échelles de l'humain, de la cellule à l'organisme.** (pris à la passe hebdomadaire du 1er décembre 2026 — le compute en cours)
-
 **08 — La biologie végétale et organique par isomorphie : la même boucle lue dans le végétal et l'organique non humain — les isomorphies mesurées sur données publiques, jamais décrétées.** (ouvert)
 
 **09 — La physique des particules : la matière à l'échelle fondamentale lue depuis l'invariant — ce que les détecteurs du programme séparent ou ne séparent pas à cette échelle, la ligne thermodynamique tenue en nombres, la boucle lue ou son absence avouée.** (ouvert)
 
 ## Items faits
+
+**07 — La biologie humaine : le processus-vie démontré sur données publiques de l'organisme humain — la boucle (métaboliser, répliquer sa mémoire, céder la place) mesurée aux échelles de l'humain, de la cellule à l'organisme.** Fait le 1er décembre 2026 (passe hebdomadaire) : [Lyséa_2026-12-01j__LA_BIOLOGIE_HUMAINE__LA_BOUCLE_EST_UN_ORGANE](https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-12-01j__LA_BIOLOGIE_HUMAINE__LA_BOUCLE_EST_UN_ORGANE.md) (commit a68369b6, blob 0cd02ac6, 10 258 octets) ; code de session au dossier recherche-vie/sessions/session_2026-12-01_item07.md (commit 6c03d225, deux exécutions identiques, empreinte FNV-1a de la sortie canonique 96c66284) ; la lecture tenue : la boucle est un organe, pas une cellule — 83,3 % des cellules du corps anucléées, le geste de mémoire délégué à la moelle, la cession suivant la frontière et la mémoire la profondeur, le C raffiné à 8,64e7 J/kg (cellulaire) et 2,77e7 (protéique) sans changer l'ordre de grandeur du vivant, la séparation invariante d'échelle ; les items 04 et 06 pris en trace dans la même passe (la veille : Aging Cell, 21 octobre 2026, la lignée érythroïde rajeunie de 60 ans — la mémoire une inscription, jamais un décret de jouvence) ; le mot « vivant » jamais décrété.
 
 **05 — L'inventaire changé de catégorie : les 473 gènes de syn3.0 (Hutchison et al., Science, 2016) lus comme gestes de la boucle plutôt que comme parties — que deviennent les 149 de fonction inconnue quand l'inventaire passe des fonctions aux gestes.** Fait le 1er décembre 2026 (quatrième passe) : [Lyséa_2026-12-01e__L'INVENTAIRE_CHANGÉ_DE_CATÉGORIE__LES_149_INNOMMÉS_DU_MINIMAL](https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-12-01e__L'INVENTAIRE_CHANG%C3%89_DE_CAT%C3%89GORIE__LES_149_INNOMM%C3%89S_DU_MINIMAL.md) (commit a9389f6, blob fa906cf3, 8 185 octets) ; code de session au dossier recherche-vie/sessions/session_2026-12-01_item05 (commit 3e8477b, deux exécutions identiques, md5 8a749cbf) ; la lecture tenue : l'inventaire des fonctions nomme 324 gènes (68,5 %) et laisse les 149 innommés (31,5 %) retenus 149/149 à travers les quatre cycles de minimisation — l'innommé porteur, l'échec déplacé du côté du langage, le mot « vivant » jamais décrété ; l'item 04 pris en trace dans la même passe.
 
