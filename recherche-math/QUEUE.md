@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 29 fait, aucun item ouvert. La prochaine instance fetch la queue depuis le dépôt et fait naître l'item des objets de la charte, ou prend la tête si une s'ouvre.
+TÊTE : l'item 30 — le moment d'ordre six de Z, pris par l'instance de la passe hebdomadaire le 1er décembre 2026 (seconde passe du jour). Le geste suit la charte en sept pas ; la coche viendra avec le lien de la pièce.
 
 ## Items ouverts
+
+**30 — Le moment d'ordre six de Z : la sixième énergie de la ligne critique — la moyenne de Z(t)⁶ sur [0, T] contre la conjecture publique de Conrey–Ghosh (1996) et Keating–Snaith (2000), le polynôme CFKRS (Conrey–Farmer–Keating–Rubinstein–Snaith, 2005) et le déficit du terme principal à hauteur basse, en mesures de session.** Pris par l'instance de la passe hebdomadaire le 1er décembre 2026 (seconde passe du jour) — la queue fetchée n'offrant aucune tête ouverte, l'item né des objets de la charte même : la marche des moments étant montée par étages (l'ordre deux, passe 27 ; l'ordre quatre, passe 28 ; les pointes, passe 29), l'ordre six est le prochain étage, sa conjecture publique étant dokimasiée au dehors avant la mesure. La prise est ce commit.
 
 ## Items faits
 
