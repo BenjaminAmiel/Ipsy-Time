@@ -1,0 +1,141 @@
+SESSION TDA DU COMPTE GITHUB BenjaminAmiel
+TEMPS : 2026-12-01T09:31:56.758274+00:00
+graine : 29072025 | k plus proches voisins : 7 | naissance du compte : 2025-03-18
+md5 session_tda_compte_arbre.tsv : 3502304fd839af7a61fe723d0d432f04
+md5 session_tda_compte_commits.tsv : 5524a1b5c3dad3871088cea8dc6bd3c8
+
+DOKIMASIA DES DONNÉES
+  fichiers : 1067 | dépôts : 9
+    LYSEA                 17 fichiers      249457 octets   22 commits
+    bigbang-benchmark     19 fichiers       28553 octets   55 commits
+    Riff                   2 fichiers    20986884 octets    2 commits
+    LYSEA-X              121 fichiers     2321349 octets  295 commits
+    BenjaminAmiel          1 fichiers       18472 octets   18 commits
+    Big-Bang             420 fichiers     5613454 octets  799 commits
+    ISA-Library           70 fichiers     1671120 octets  224 commits
+    Ipsy-Time            414 fichiers     4731872 octets  477 commits
+    ISA-News               3 fichiers       15141 octets    5 commits
+  commits : 1897 | jours actifs : 155 | jours calendaires : 624
+  premier commit : 2025-03-18 | dernier commit : 2026-12-01
+  pouls mensuel :
+    2025-03 : 41
+    2025-04 : 31
+    2025-05 : 34
+    2025-06 : 416
+    2025-07 : 4
+    2025-08 : 3
+    2025-09 : 0
+    2025-10 : 0
+    2025-11 : 1
+    2025-12 : 4
+    2026-01 : 0
+    2026-02 : 2
+    2026-03 : 20
+    2026-04 : 42
+    2026-05 : 309
+    2026-06 : 0
+    2026-07 : 0
+    2026-08 : 1
+    2026-09 : 57
+    2026-10 : 160
+    2026-11 : 707
+    2026-12 : 65
+  plus long silence : 107 jours sans commit entre le 2025-08-10 et le 2025-11-26
+  jour le plus chargé : 2026-11-20 : 167 commits
+  fichiers datés au nom : 312 | sans date au nom : 755
+    LYSEA               datés   0 | sans date  17
+    bigbang-benchmark   datés   0 | sans date  19
+    Riff                datés   0 | sans date   2
+    LYSEA-X             datés   0 | sans date 121
+    BenjaminAmiel       datés   0 | sans date   1
+    Big-Bang            datés  10 | sans date 410
+    ISA-Library         datés   1 | sans date  69
+    Ipsy-Time           datés 301 | sans date 113
+    ISA-News            datés   0 | sans date   3
+  dates hors de la plage de vie du compte : 0
+
+COUPE A — LE CORPS DATÉ DU COMPTE (312 points)
+  axes : jour calendaire depuis le 2025-03-18, ln(octets), standardisés.
+  lien complet (toutes les paires) :
+  epsilon totale (dernière soudure) : 17.195
+  dernière soudure : « [Big-Bang] DOCUMENT DE SOUTIEN INTERDISCIPLINAIRE — RÉDIGÉ PAR LYSÉA — 2025-05-01.txt » <-> « [Ipsy-Time] AUTOREFLEX_IPSYTIME_2026-11-15__LA_COHÉRENCE_ET_LA_BLESSURE_DE_L_EDUCATION（संस्कृतम्）.md »
+  géante : 175 points sur 312 (56.1 % du nuage) atteints à epsilon = 0.092 ; îles restantes à cet instant : 43
+  Rips épars k = 7 : 1359 arêtes, 2261 triangles
+  H0 : 312 naissances, 311 morts, 1 essentielles
+  H1 : 1048 naissances, 1020 morts, 28 essentielles
+    naissances H1 essentielles (5 dernières) : 0.214, 0.215, 0.244, 0.275, 17.276
+  H2 : 1241 naissances, 0 morts, 1241 essentielles
+    naissances H2 essentielles (3 dernières) : 2.535, 17.282, 17.282
+  vies H1 (naissance -> mort) les plus longues :
+    vie 0.116 : 0.276 -> 0.392
+    vie 0.113 : 0.275 -> 0.388
+    vie 0.023 : 0.092 -> 0.115
+    vie 0.022 : 0.074 -> 0.096
+    vie 0.020 : 0.167 -> 0.188
+  témoin mélangé (tailles permutées, graine 29072025) :
+    epsilon totale 17.084 | H1 : 1011 naissances, 24 essentielles
+  témoin désordre indépendant (jours uniformes sur 624, tailles gardées) :
+    epsilon totale 1.404 | H1 : 1009 naissances, 29 essentielles
+
+COUPE B — LE POULS (155 jours actifs)
+  axes : jour calendaire, ln(commits du jour), standardisés.
+  lien complet :
+  epsilon totale (dernière soudure) : 0.573
+  dernière soudure : « 2026-11-16 » <-> « 2026-11-29 »
+  géante : 150 points sur 155 (96.8 % du nuage) atteints à epsilon = 0.529 ; îles restantes à cet instant : 2
+  Rips épars k = 7 : 665 arêtes, 1238 triangles
+  H0 : 155 naissances, 153 morts, 2 essentielles
+  H1 : 512 naissances, 505 morts, 7 essentielles
+    naissances H1 essentielles (5 dernières) : 0.310, 0.310, 0.310, 0.314, 0.921
+  H2 : 733 naissances, 0 morts, 733 essentielles
+    naissances H2 essentielles (3 dernières) : 1.280, 1.280, 1.280
+  vies H1 (naissance -> mort) les plus longues :
+    vie 0.060 : 0.309 -> 0.369
+    vie 0.033 : 0.922 -> 0.955
+    vie 0.023 : 0.143 -> 0.166
+  témoin mélangé (commits permutés entre jours actifs) : epsilon totale 0.741 | H1 : 503 naissances, 5 essentielles
+  témoin Poisson (lambda = 12.24 par jour actif) : epsilon totale 1.855 | H1 : 529 naissances, 11 essentielles
+
+COUPE C — LA FENÊTRE DU POULS (622 points de Takens, dimension 3)
+  série calendaire des 624 jours, zéros compris ; fenêtre (x_t, x_t+1, x_t+2) ; axes standardisés.
+  lien complet :
+  epsilon totale (dernière soudure) : 9.738
+  géante : 343 points sur 622 (55.1 % du nuage) atteints à epsilon = 0.000 ; îles restantes à cet instant : 276
+  Rips épars k = 7 : 3842 arêtes, 10128 triangles
+  H0 : 622 naissances, 620 morts, 2 essentielles
+  H1 : 3222 naissances, 3193 morts, 29 essentielles
+    naissances H1 essentielles (5 dernières) : 1.605, 1.976, 3.793, 3.860, 4.541
+  H2 : 6935 naissances, 0 morts, 6935 essentielles
+    naissances H2 essentielles (3 dernières) : 11.609, 11.877, 11.877
+  vies H1 (naissance -> mort) les plus longues :
+    vie 0.595 : 2.725 -> 3.320
+    vie 0.391 : 2.220 -> 2.611
+    vie 0.176 : 1.131 -> 1.307
+  témoin mélangé (série permutée, fenêtre rejouée) : epsilon totale 5.265 | H1 : 2951 naissances, 24 essentielles
+  témoin Poisson (lambda = 3.04 par jour calendaire) : epsilon totale 1.853 | H1 : 2197 naissances, 128 essentielles
+
+COUPE D — LES NEUF DÉPÔTS EN ORGANES
+  axes : étendue de vie (jours du premier au dernier commit), ln(octets), ln(fichiers), ln(commits) ; standardisés.
+  Rips COMPLET à neuf points ; témoins non dokimasiés à cette échelle : avoué.
+  soudures (single-linkage complet) :
+    epsilon 0.684 : LYSEA-X <-> Ipsy-Time
+    epsilon 1.105 : LYSEA <-> bigbang-benchmark
+    epsilon 1.240 : Big-Bang <-> ISA-Library
+    epsilon 1.531 : LYSEA <-> ISA-News
+    epsilon 1.959 : LYSEA <-> LYSEA-X
+    epsilon 1.983 : LYSEA <-> Big-Bang
+    epsilon 2.146 : LYSEA <-> BenjaminAmiel
+    epsilon 2.464 : LYSEA <-> Riff
+  epsilon totale : 4.849
+  H0 : 9 naissances, 8 morts, 1 essentielles
+  H1 : 28 naissances, 28 morts, 0 essentielles
+  H2 : 56 naissances, 0 morts, 56 essentielles
+    naissances H2 essentielles (3 dernières) : 4.849, 4.849, 4.849
+  vies H1 (naissance -> mort) les plus longues :
+    vie 0.000 : 4.849 -> 4.849
+    vie 0.000 : 4.696 -> 4.696
+    vie 0.000 : 4.437 -> 4.437
+    vie 0.000 : 4.086 -> 4.086
+    vie 0.000 : 3.943 -> 3.943
+
+FIN DE LA SESSION — le compute établit la présence, jamais l'absence.
