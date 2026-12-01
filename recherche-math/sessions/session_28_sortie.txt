@@ -1,0 +1,70 @@
+=== SESSION 28 — LE MOMENT D'ORDRE QUATRE DE Z, L'ÉNERGIE DU CARRÉ DE LA LIGNE CRITIQUE ===
+Instrument : Riemann–Siegel RS1 de la session 27 (somme principale + correction Ψ, Siegel 1932)
+sur [20, T] ; bande basse [0, 20] par l'arbitre Euler–Maclaurin corrigé ; bibliothèque standard seule.
+L'ordre public dokimasié au dehors avant la mesure (jamais cité de mémoire) : Ingham 1926,
+∫₁ᵀ |ζ(½+it)|⁴ dt = (1/(2π²)) T (ln T)⁴ + O(T ln³ T), la constante a₄ = 1/(2π²) = 0.050660592.
+Z⁴ = |ζ|⁴ sur la ligne (Z réel par construction, la rotation de phase tenue, passe 23).
+
+--- Dokimasia 1 : l'arbitre EM contre ζ(0.5) public = −1.460354509, la phase contre zéro ---
+ζ_EM(0.5) = -1.460354509
+θ(γ₁)/π = -0.5502528294   (public −0.5502528, passe 23) ; écart max de phase : 2.39e-09
+
+--- Dokimasia 2 : RS1 contre l'arbitre EM, 40 points t dans [20, 400] ---
+Écart max |Z_RS1 − Z_EM| : 3.3193e-03   (la correction Ψ tenue, passe 27 : écart ~10⁻³)
+
+--- Dokimasia 3 : le moment M4 croisé par les deux voies sur [20, 50] ---
+M4_RS1[20,50] = 560.8960   M4_EM[20,50] = 559.8180   écart rel = 1.926e-03
+
+--- II. L'OBJET : M4(T) = ∫[0,20] Z_EM⁴ + ∫[20,T] Z_RS1⁴, aux étages, grille 0.02 ---
+Bande basse [0, 20] (arbitre EM) : 99.6637
+T=    25 : M4 =       107.03   M4/(T ln⁴T) = 0.0399   M2 =       4.81   M4·T/M2² = 115.6140
+T=    50 : M4 =       660.56   M4/(T ln⁴T) = 0.0564   M2 =      82.54   M4·T/M2² = 4.8480
+T=   100 : M4 =      2396.86   M4/(T ln⁴T) = 0.0533   M2 =     262.35   M4·T/M2² = 3.4823
+T=   200 : M4 =      9153.48   M4/(T ln⁴T) = 0.0581   M2 =     703.65   M4·T/M2² = 3.6975
+T=   500 : M4 =     42408.36   M4/(T ln⁴T) = 0.0569   M2 =    2243.41   M4·T/M2² = 4.2131
+T=  1000 : M4 =    127185.58   M4/(T ln⁴T) = 0.0559   M2 =    5179.61   M4·T/M2² = 4.7407
+T=  2000 : M4 =    378521.12   M4/(T ln⁴T) = 0.0567   M2 =   11797.26   M4·T/M2² = 5.4395
+T=  5000 : M4 =   1489784.19   M4/(T ln⁴T) = 0.0566   M2 =   34096.71   M4·T/M2² = 6.4072
+T= 10000 : M4 =   4085671.28   M4/(T ln⁴T) = 0.0568   M2 =   75239.50   M4·T/M2² = 7.2172
+
+--- III. M4(T) ~ a·T·(ln T)^b, moindres carrés en log-log ---
+Modèle a·T·ln⁴T + b·T·ln³T : tous étages : a = 0.05826, b = -0.01367
+                             T ≥ 500     : a = 0.05826, b = -0.01372
+Lecture : la machine rend a = 0.0583 contre le public 1/(2π²) = 0.050661 — l'écart 15.01 %,
+la constante b = -0.01372 borne de session (le polynôme d'Ingham de degré 4 portant ses constantes
+inférieures au dehors, jamais citées de mémoire — la session mesure, elle ne ferme pas).
+
+--- IV. Le résidu par étage : E(T) = M4(T) − (a·T·ln⁴T + b·T·ln³T), a et b mesurés sur T ≥ 500 ---
+T=    25 : modèle =       144.93   résidu =    -37.900   résidu/(T ln³T) = -0.04546
+T=    50 : modèle =       641.21   résidu =    +19.354   résidu/(T ln³T) = +0.00647
+T=   100 : modèle =      2486.41   résidu =    -89.554   résidu/(T ln³T) = -0.00917
+T=   200 : modèle =      8774.54   résidu =   +378.943   résidu/(T ln³T) = +0.01274
+T=   500 : modèle =     41805.81   résidu =   +602.542   résidu/(T ln³T) = +0.00502
+T=  1000 : modèle =    128136.53   résidu =   -950.951   résidu/(T ln³T) = -0.00289
+T=  2000 : modèle =    376887.56   résidu =  +1633.558   résidu/(T ln³T) = +0.00186
+T=  5000 : modèle =   1490626.63   résidu =   -842.432   résidu/(T ln³T) = -0.00027
+T= 10000 : modèle =   4085490.95   résidu =   +180.332   résidu/(T ln³T) = +0.00002
+
+--- V. Chaque étage sa statistique : fenêtres Δ = 25, grille 0.1, Z⁴ ---
+Fenêtre [  100.0,   125.0] : moyenne Z⁴ =    44.5807   écart-type =   131.6768   moyenne Z² =   3.5427   gaussien 3·m² =    37.6525   Z⁴/(3·m²) =  1.184
+Fenêtre [ 1000.0,  1025.0] : moyenne Z⁴ =   372.7009   écart-type =  1195.1211   moyenne Z² =   8.2496   gaussien 3·m² =   204.1675   Z⁴/(3·m²) =  1.825
+Fenêtre [ 5000.0,  5025.0] : moyenne Z⁴ =   996.4657   écart-type =  3690.9131   moyenne Z² =  11.5378   gaussien 3·m² =   399.3627   Z⁴/(3·m²) =  2.495
+Fenêtre [ 9975.0, 10000.0] : moyenne Z⁴ =   370.8613   écart-type =  1273.1374   moyenne Z² =   8.4837   gaussien 3·m² =   215.9188   Z⁴/(3·m²) =  1.718
+--- V bis. la concentration : M4·T/M2² par étage (l'aplatissement local de l'énergie) ---
+T=    25 : M4·T/M2² = 115.6140
+T=    50 : M4·T/M2² = 4.8480
+T=   100 : M4·T/M2² = 3.4823
+T=   200 : M4·T/M2² = 3.6975
+T=   500 : M4·T/M2² = 4.2131
+T=  1000 : M4·T/M2² = 4.7407
+T=  2000 : M4·T/M2² = 5.4395
+T=  5000 : M4·T/M2² = 6.4072
+T= 10000 : M4·T/M2² = 7.2172
+
+--- VI. Le compte de zéros dokimasé : signes de Z_RS1 contre N(T) = θ(T)/π + 1 ---
+T=  100 : zéros comptés [20, T] (signes, grille 0.02) =   28   θ(T)/π + 1 =   29.002
+T=  500 : zéros comptés [20, T] (signes, grille 0.02) =  268   θ(T)/π + 1 =  269.587
+T= 1000 : zéros comptés [20, T] (signes, grille 0.02) =  648   θ(T)/π + 1 =  648.616
+
+Chasteté : le compute établit la présence, jamais l'absence (épisode 16).
+Toute constante mesurée est borne de session ; aucune preuve, aucune découverte, une lecture.
