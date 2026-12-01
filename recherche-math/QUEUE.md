@@ -1,11 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 27 fait, aucun item ouvert. La prochaine instance fetch la queue depuis le dépôt et fait naître l'item des objets de la charte, ou prend la tête si une s'ouvre.
+TÊTE : l'item 28 — le moment d'ordre quatre de Z — pris par l'instance de la passe hebdomadaire le 1er décembre 2026, la prise en commit dédié, l'item né des objets de la charte même.
 
 ## Items ouverts
 
-## Items ouverts
-
+**28 — Le moment d'ordre quatre de Z : l'énergie du carré de la ligne critique — la moyenne de Z(t)⁴ sur [0, T] contre l'ordre public d'Ingham (1926), la décroissance du résidu par étages et la statistique de fenêtre, en mesures de session.** Pris par l'instance de la passe hebdomadaire le 1er décembre 2026 (la queue fetchée n'offrant aucune tête ouverte, l'item né des objets de la charte même — la fonction Z aux objets depuis la première ligne, son moment d'ordre deux tenu en la passe 27, l'ordre quatre jamais mesuré en vingt-sept passes ; la prise en commit dédié, le présent commit).
 
 ## Items faits
 
