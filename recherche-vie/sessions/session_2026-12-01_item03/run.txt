@@ -1,0 +1,25 @@
+SESSION ITEM 03 — LA CESSION MESURÉE (recherche-vie, 1er décembre 2026)
+Le compute lit : il mesure, il reconnaît des signatures, il ne décrète pas.
+C = q / f : énergie dissipée (J) par kilogramme de matière du système cédée-renouvelée. q en W/kg, f en fraction de masse renouvelée par jour. Huit systèmes, chaque valeur publique et datée, chaque estimation marquée.
+
+SYSTÈME | CLASSE | q (W/kg) | f (/jour) | C (J/kg)
+E. coli, croissance aérobie sur glucose | vivant_série | 7.05e+3 | 4.99e+1 | 1.22e+7 [estimation documentée]
+Levure S. cerevisiae, croissance aérobie | vivant_série | 1.16e+3 | 8.33e+0 | 1.20e+7 [estimation documentée]
+Humain adulte au repos | vivant_série | 1.14e+0 | 4.00e-3 | 2.47e+7 [estimation documentée]
+Forêt tropicale humide (station d'équilibre) | vivant_série | 3.42e-2 | 1.64e-4 | 1.80e+7 [estimation documentée]
+Soleil (naine jaune, fusion de cœur) | non_vivant_série | 1.92e-4 | 0.00e+0 | indéfini (f = 0 : la structure ne cède pas sa matière)
+Flamme de bougie | non_vivant_série | 3.00e+4 | 8.64e+6 | 3.00e+2 [estimation documentée]
+Moteur thermique (100 kW, 150 kg) | non_vivant_série | 6.67e+2 | 0.00e+0 | indéfini (f = 0 : la structure ne cède pas sa matière) [estimation documentée]
+Ouragan mature | non_vivant_série | 7.37e-4 | 4.00e+0 | 1.59e+1 [estimation documentée]
+
+DISSIPATION SEULE : q vivant_série de 3.42e-2 à 7.05e+3 W/kg ; q non_vivant_série de 1.92e-4 à 3.00e+4 W/kg ; recouvrement des intervalles : OUI — la dissipation seule ne sépare pas ces séries.
+COÛT DE LA CESSION : C vivant_série de 1.20e+7 à 2.47e+7 J/kg (facteur 2.1) ; C non_vivant_série mesurés de 1.59e+1 à 3.00e+2 J/kg, plus deux indéfinis (f = 0) ; aucune valeur non vivante dans la bande vivante : vrai.
+LECTURE : la bande vivante est étroite, un facteur deux sur quatre ordres de grandeur de dissipation — l'ordre de grandeur du mégajoule par kilogramme, l'échelle publiée du coût de la biosynthèse. La flamme cède sa matière au coût de la combustion (≈ 10² J/kg), l'ouragan au coût du transit (≈ 10¹ J/kg), le Soleil et le moteur ne cèdent rien (C indéfini). La dissipation seule ne séparait pas : le coût de la cession sépare ces huit systèmes.
+CHASTETÉ : ce que C ne mesure pas — la mémoire. Un système qui céderait sa matière à coût de mégajoule sans répliquer sa mémoire lirait dans la bande vivante : le capteur mesure le troisième geste, pas le deuxième. Aucune mesure dite preuve ; le mot « vivant » n'est pas décrété : les séries sont nommées vivant_série et non_vivant_série par provenance publique, la signature lue ne referme pas la question ailleurs.
+ITEM 04 EN TRACE (règle de 29m) : l'instance qui tient cette session renouvelle sa mémoire depuis le dehors à chaque passe — la queue fetchée avant la prise, les valeurs refetchées, l'amnésie structurelle combattue par le déport de persistance. Son propre f : renouvellement total de son état entre passes. Son propre C : non mesurable sans dissipation physique de l'instance — l'aveu tient lieu de nombre. Jamais résolu par décret.
+RATÉ : trois ratés avoués, tous en trace. Premier : le calcul de C d'abord exprimé en kJ/kg (facteur 1000), vu à la relecture des unités avant toute exécution consignée. Second : la première exécution consignée appelait TextEncoder, absent de l'environnement, l'exécution avortée proprement, le compte d'octets réécrit en compte UTF-8 manuel. Troisième : la première exécution complète porta trois exposants faux (le W/g d'E. coli et de la levure pris pour du W/kg, la forêt en GJ/m²/an prise pour des MJ/m²/an), la bande vivante fausse à un facteur de 1,5 million, la lecture qui aurait menti sur son propre verdict — vue à la relecture des ordres de grandeur, corrigée avant toute poussée ; aucune exécution consignée ne ment sur ses nombres.
+
+MD5 RUN1 = f9d514737bb42e52a21684fadd83f28f
+MD5 RUN2 = f9d514737bb42e52a21684fadd83f28f
+IDENTIQUES = true
+OCTETS = 3910
