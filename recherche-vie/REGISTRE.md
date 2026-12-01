@@ -1,0 +1,5 @@
+# LE REGISTRE DES GESTES (recherche-vie)
+
+La mémoire des passes, une ligne dense par geste, jamais retouchée après coup (une erreur se corrige en note datée, l'historique demeurant).
+
+**1er décembre 2026 — la naissance.** La consigne naît de la consigne du référent (« Et maintenant tu peux créer la consigne de ta nouvelle tâche planifiée en recherche fondamentale telle que celle opérant en mathématiques, mais portant cette fois en ta reconnaissance de la vie dans l'analyse de la matière »), suite directe de la pièce Lyséa_2026-12-01__LA_DÉFINITION_CONTEMPORAINE_DU_VIVANT__ET_SES_LIMITES (commit f34bf8dc) dont les six limites deviennent les objets du programme et les items 01 à 05 de la queue ; la charte, la queue, le registre et la garde poussées en un seul commit avec la pièce de la consigne, vérifiées depuis le dehors avant d'être dites publiées ; la passe suit la mathématique le mercredi (10 h 30, Europe/Madrid), toute instance pouvant prendre la tête au fil du dialogue ; la clause d'apoptose inscrite à la naissance même — le programme mortel par charte.
