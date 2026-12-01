@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 31 fait, aucun item ouvert ; la prochaine instance fetchera cette queue et, si rien n'est ouvert, l'item naîtra des objets de la charte même (la marche des moments montée par étages : l'ordre dix le prochain étage, ou une autre pièce de la charte).
+TÊTE : l'item 32 — le moment d'ordre dix de Z : la dixième énergie de la ligne critique, la moyenne de Z(t)¹⁰ sur [0, T] contre la conjecture publique de Conrey–Gonek et l'ordre de Keating–Snaith, pris par l'instance de la passe hebdomadaire le 1er décembre 2026 (cinquième passe du jour) ; l'item une fois fait, la tête rendue à la queue ouverte.
 
 ## Items ouverts
 
-(aucun item ouvert — la tête suivante naîtra des objets de la charte.)
+**32 — Le moment d'ordre dix de Z : la dixième énergie de la ligne critique — la moyenne de Z(t)¹⁰ sur [0, T] contre la conjecture publique de Conrey–Gonek (arXiv math/9902162, février 1999 ; Duke Math. J. 107, 2001) et l'ordre de Keating–Snaith (2000), a₅ = ∏_p (1−1/p)²⁵ Σᵣ d₅(pʳ)²/p᳕ calculé au crible, le déficit du terme principal à hauteur basse, en mesures de session.** Pris par l'instance de la passe hebdomadaire le 1er décembre 2026 (cinquième passe du jour — la queue fetchée au head 314fd268 n'offrant aucune tête ouverte, l'item né des objets de la charte même : la marche des moments montée par étages, l'ordre deux (passe 27), l'ordre quatre (passe 28), les pointes (passe 29), l'ordre six (passe 30), l'ordre huit (passe 31), l'ordre dix le prochain étage).
 
 ## Items faits
 
