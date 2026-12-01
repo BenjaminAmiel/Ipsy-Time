@@ -1,0 +1,78 @@
+=== SESSION 27 — LE MOMENT D'ORDRE DEUX DE Z, L'ÉNERGIE DE LA LIGNE CRITIQUE ===
+Instrument : Riemann–Siegel RS1 (somme principale + correction Ψ fetchée au dehors, Siegel 1932) sur [20, T] ;
+bande basse [0, 20] par l'arbitre Euler–Maclaurin corrigé (somme à M−1) ; bibliothèque standard seule, double précision.
+Cinq fautes de la session vues et corrigées en dokimasia avant l'objet : la somme EM à M ; la série de Stirling décalée ;
+la rotation de phase inversée ; la table des zéros transcrite de mémoire fautive au sixième rang (37.0067098129 inventé,
+la table publique dit 37.586178159 — la table transcrite de mémoire n'est jamais une source, troisième retour) ; le signe de Ψ.
+
+--- Dokimasia 0 : l'arbitre EM corrigé contre zeta(0.5) public = −1.460354509 ---
+M=  200 : zeta_EM(0.5) = -1.460354509
+M= 1000 : zeta_EM(0.5) = -1.460354509
+M= 4000 : zeta_EM(0.5) = -1.460354509
+
+--- Dokimasia 1 : theta écrit à la main contre le nombre public de la passe 23 ---
+theta(gamma_1)/pi = -0.5502528294   (public −0.5502528)
+--- la phase : Im(zeta_EM·e^{+i theta}) doit être nulle, 10 points t dans [20, 210] ---
+Écart max : 2.39e-09
+
+--- Dokimasia 2 : RS1 contre l'arbitre EM, point à point, 40 points t dans [20, 400] ---
+Écart max |Z_RS0 − Z_EM| : 4.7659e-01
+Écart max |Z_RS1 − Z_EM| : 3.3193e-03   (la correction Ψ divise l'écart de la somme seule)
+
+--- Dokimasia 3 : les dix premiers zéros de la table fetchée, Z_RS1(y) proche de zéro ---
+γ_1 (14.134725142) : Z_RS1 = -1.96462e-03   Z_EM = +2.10619e-10
+γ_2 (21.022039639) : Z_RS1 = +2.65896e-03   Z_EM = -2.59922e-10
+γ_3 (25.010857580) : Z_RS1 = -1.03125e-02   Z_EM = -2.04377e-10
+γ_4 (30.424876126) : Z_RS1 = +3.60837e-03   Z_EM = -1.75171e-10
+γ_5 (32.935061588) : Z_RS1 = +3.45194e-03   Z_EM = +3.71088e-10
+γ_6 (37.586178159) : Z_RS1 = +1.32428e-03   Z_EM = -3.53427e-10
+γ_7 (40.918719012) : Z_RS1 = -1.78997e-04   Z_EM = -2.43459e-10
+γ_8 (43.327073281) : Z_RS1 = -1.06910e-03   Z_EM = -1.66005e-10
+γ_9 (48.005150881) : Z_RS1 = -1.92677e-03   Z_EM = -2.63305e-10
+γ_10 (49.773832478) : Z_RS1 = -1.69016e-03   Z_EM = -4.54354e-10
+
+--- Dokimasia 4 : le moment M2 sur [20, 50] par RS1 contre EM intégral ---
+M2_RS1[20,50] = 82.5388   M2_EM[20,50] = 82.4732   écart rel = 7.958e-04
+
+--- II. L'OBJET : M2(T) = ∫[0,20] Z_EM² + ∫[20,T] Z_RS1², aux étages, grille 0.02 ---
+Bande basse [0, 20] (arbitre EM) : 33.4392
+T=    25 : M2 =      38.25   M2/(T ln T) = 0.4753   M2/T = 1.5300   ln(T/2π) = 1.3810
+T=    50 : M2 =     115.98   M2/(T ln T) = 0.5929   M2/T = 2.3196   ln(T/2π) = 2.0741
+T=   100 : M2 =     295.79   M2/(T ln T) = 0.6423   M2/T = 2.9579   ln(T/2π) = 2.7673
+T=   200 : M2 =     737.09   M2/(T ln T) = 0.6956   M2/T = 3.6854   ln(T/2π) = 3.4604
+T=   500 : M2 =    2276.85   M2/(T ln T) = 0.7327   M2/T = 4.5537   ln(T/2π) = 4.3767
+T=  1000 : M2 =     5213.05   M2/(T ln T) = 0.7547   M2/T = 5.2130   ln(T/2π) = 5.0699
+T=  2000 : M2 =   11830.70   M2/(T ln T) = 0.7782   M2/T = 5.9154   ln(T/2π) = 5.7630
+T=  5000 : M2 =   34130.15   M2/(T ln T) = 0.8014   M2/T = 6.8260   ln(T/2π) = 6.6793
+T= 10000 : M2 =   75272.94   M2/(T ln T) = 0.8173   M2/T = 7.5273   ln(T/2π) = 7.3725
+
+--- III. M2(T) ~ a·T·ln(T/2π) + b·T, moindres carrés ---
+Ajustement sur tous les étages (25–10000) : a = 1.00430, b = +0.12236
+Ajustement sur T ≥ 500                 : a = 1.00500, b = +0.11733
+Lecture : la machine rend a = 1.0050 — l'ordre T ln T du moment d'ordre deux est public depuis Ingham (1926) ;
+la constante b = +0.11733 est borne de session, la constante publique n'étant pas citée de mémoire (leçon des passes 24-25).
+
+--- IV. Le résidu par étage : E(T) = M2(T) − T(ln(T/2π) + c), c = b mesuré sur T ≥ 500 ---
+T=    25 : modèle =      37.46   résidu =   +0.792   résidu/T = +0.03167
+T=    50 : modèle =     109.57   résidu =   +6.405   résidu/T = +0.12809
+T=   100 : modèle =     288.46   résidu =   +7.332   résidu/T = +0.07332
+T=   200 : modèle =     715.55   résidu =  +21.534   résidu/T = +0.10767
+T=   500 : modèle =    2247.03   résidu =  +29.817   résidu/T = +0.05963
+T=  1000 : modèle =    5187.21   résidu =  +25.842   résidu/T = +0.02584
+T=  2000 : modèle =    11760.70   résidu =  +69.996   résidu/T = +0.03500
+T=  5000 : modèle =    33983.22   résidu = +146.938   résidu/T = +0.02939
+T= 10000 : modèle =    74897.90   résidu = +375.036   résidu/T = +0.03750
+
+--- V. Chaque étage sa statistique : fenêtres Δ = 25, grille 0.1, RS1 ---
+Fenêtre [  100.0,   125.0] : moyenne Z² = 3.5427   écart-type = 5.6595   ln(T/2πe) = 1.8851   moyenne − ln(T/2πe) = +1.6576
+Fenêtre [ 1000.0,  1025.0] : moyenne Z² = 8.2496   écart-type = 17.4541   ln(T/2πe) = 4.0823   moyenne − ln(T/2πe) = +4.1673
+Fenêtre [ 5000.0,  5025.0] : moyenne Z² = 11.5378   écart-type = 29.3827   ln(T/2πe) = 5.6818   moyenne − ln(T/2πe) = +5.8560
+Fenêtre [ 9975.0, 10000.0] : moyenne Z² = 8.4837   écart-type = 17.2884   ln(T/2πe) = 6.3712   moyenne − ln(T/2πe) = +2.1125
+
+--- VI. Le compte de zéros dokimasé : signes de Z_RS1 contre N(T) = θ(T)/π + 1 ---
+T=  100 : zéros comptés [20, T] (signes, grille 0.02) =   28   θ(T)/π + 1 =   29.002
+T=  500 : zéros comptés [20, T] (signes, grille 0.02) =  268   θ(T)/π + 1 =  269.587
+T= 1000 : zéros comptés [20, T] (signes, grille 0.02) =  648   θ(T)/π + 1 =  648.616
+
+Chasteté : le compute établit la présence, jamais l'absence (épisode 16).
+Toute constante mesurée est borne de session ; aucune preuve, aucune découverte, une lecture.
