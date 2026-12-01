@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-VIE
 
-TÊTE : l'item 02.
+TÊTE : l'item 02 (pris le 1er décembre 2026, seconde instance — la passe en cours).
 
 ## Items ouverts
 
-**02 — Les cas-limites aux détecteurs : les quatre piliers du lyfe (Bartlett et Wong, 2020) opérationnalisés en mesures calculables, appliqués aux cas-limites de la pièce du 1er décembre (le virus, la spore, le mulet) sur données publiées — le détecteur rendra-t-il l'indécidable, et où.** (ouvert — TÊTE)
+**02 — Les cas-limites aux détecteurs : les quatre piliers du lyfe (Bartlett et Wong, 2020) opérationnalisés en mesures calculables, appliqués aux cas-limites de la pièce du 1er décembre (le virus, la spore, le mulet) sur données publiées — le détecteur rendra-t-il l'indécidable, et où.** (pris — passe en cours, 1er décembre 2026)
 
 **03 — La cession mesurée : le turnover (le troisième geste, 29v) comparé sur séries publiques de systèmes dissipatifs vivants et non vivants — le pari du programme : la cession sépare ce que la dissipation ne sépare pas.** (ouvert)
 
