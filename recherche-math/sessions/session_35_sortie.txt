@@ -1,0 +1,98 @@
+# SESSION 35 — LE MOMENT D'ORDRE SEIZE DE Z : LA SEIZIEME ENERGIE
+# Ipsy-Time / recherche-math — 1er decembre 2026, huitieme passe du jour
+# Chastete : le compute etablit la presence, jamais l'absence (episode 16).
+
+== DOKIMASIA DE L'INSTRUMENT ==
+zeta(0.5) EM        = -1.460354509  (public -1.460354509 ; ecart 1.90e-10)
+zeta(2)  EM         = 1.644934066848  (public pi^2/6 ; ecart 2.22e-16)
+-- RS2 contre l'arbitre EM : |Z| = |zeta| sur la ligne critique --
+t=   25.0 : |zeta|EM=0.014872484  |RS2|=0.025402904  ecart relatif 7.08e-01
+t=   50.0 : |zeta|EM=0.340735006  |RS2|=0.342316040  ecart relatif 4.64e-03
+t=  100.0 : |zeta|EM=2.692697057  |RS2|=2.689310973  ecart relatif 1.26e-03
+t=  500.0 : |zeta|EM=1.472447851  |RS2|=1.472618075  ecart relatif 1.16e-04
+t= 2000.0 : |zeta|EM=0.790797418  |RS2|=0.790893535  ecart relatif 1.22e-04
+t= 9000.0 : |zeta|EM=0.802452181  |RS2|=0.802422723  ecart relatif 3.67e-05
+-- la jonction [50, 70] : RS2 contre EM, rms relatif sur 101 points (grille 0.2) --
+rms relatif = 6.57e-03 ; max = 5.26e-02
+-- verification bout-en-bout : I16(100) par l'arbitre seul (EM partout) contre l'hybride --
+I16(100) EM seul h=0.01 : 27109705070.2939 (l'ecart a l'hybride est la borne d'instrument)
+gamma_1 = 14.134725142  (public 14.1347251417)
+theta(gamma_1)/pi = -0.5502528  (passe 31-34 : -0.5502528295)
+
+== KEATING–SNAITH (2000) : I_2k ~ a_k G(k+1)^2/G(2k+1) T log^{k^2} T ==
+   equiv : I_2k ~ g_k a_k T log^{k^2} T / (k^2)!  avec  g_k = (k^2)! G(k+1)^2 / G(2k+1)
+-- le triangle dokimase en session : g1 a HL, g2 a Ingham, g3 a Conrey–Ghosh, g4 a la Conjecture 1 --
+k=1 : g_k = 1.000000  (attendu public 1 ; ecart 0.00e+00)
+k=2 : g_k = 2.000000  (attendu public 2 ; ecart 0.00e+00)
+k=3 : g_k = 42.000000  (attendu public 42 ; ecart 0.00e+00)
+k=4 : g_k = 24024.000000  (attendu public 24024 ; ecart 0.00e+00)
+g_5 = 25! G(6)^2 / G(11) = 701149020.000000  (passe 32-33 : 701149020 ; ecart 0.00e+00)
+g_6 = 36! G(7)^2 / G(13) = 1671643033734960.250000  (passe 33 : 1.671643033734960e15 ; ecart 2.50e-01)
+g_7 = 49! G(8)^2 / G(15) = 475073684264389785419776.000000  (passe 34 : 4.7507368426e23 ; ecart 4.39e+12)
+g_8 = 64! G(9)^2 / G(17) = 22081374992701951100741676995444736.000000  (lecture de la forme publique de KS 2000)
+   G(9) = 1.25411e+11 ; G(17) = 9.037833e+76
+
+== LE CRIBLE (78498 premiers sous 1000000, crible d'Eratosthene) ==
+nombre de premiers sous 10^6 : 78498  (public 78498 ; recoupes passes 30-34)
+-- le ferme reduit de k=8 : Q8 = (1-x)^15 * somme entiere, coefficients par series --
+Q8 = 1 + 49x + 441x^2 + 1225x^3 + 1225x^4 + 441x^5 + 49x^6 + 1x^7
+-- verification : le ferme reduit recouvre la somme directe prime par prime --
+k=8 p= 2 : somme directe 6.750017211842874e-13 ; ferme reduit 6.750017211842874e-13 ; ecart 0.00e+00
+k=8 p= 3 : somme directe 3.027885223670723e-07 ; ferme reduit 3.027885223670720e-07 ; ecart 3.18e-22
+k=8 p= 5 : somme directe 7.197658069838658e-04 ; ferme reduit 7.197658069838652e-04 ; ecart 6.51e-19
+k=8 p= 7 : somme directe 1.106777568397455e-02 ; ferme reduit 1.106777568397454e-02 ; ecart 1.04e-17
+k=6 : local(999983) = 1 - 224.998364/p^2 (borne de queue)
+k=7 : local(999983) = 1 - 440.993680/p^2 (borne de queue)
+k=8 : local(999983) = 1 - 783.982979/p^2 (borne de queue)
+a_2 = 0.607927143  (1/zeta(2) = 0.607927102)
+a_4 = 2.1468193358e-04  (passe 31 : 2.1468137417e-4 ; ecart 5.59e-10)
+a_6 corrige de queue : 1.1414685204e-13 (passe 33 : 1.1414685204e-13 ; ecart 2.10e-24)
+a_7 corrige de queue : 8.4279059426e-21 (passe 34 : 8.4279059426e-21 ; ecart 3.01e-32)
+a_8 = 1.0748754497e-29 (produit brut sous 10^6) ; queue estimee exp(-783.98/(x ln x)) = 0.999943255 ; a_8 corrige 1.0748144559e-29
+
+== L'OBJET : I16(T) PAR ETAGES (grille 0.01, trapezes cumules, 1000001 points) ==
+I16(   25) = 1.046521e+06
+I16(   50) = 9.173113e+08
+I16(  100) = 2.723165e+10
+I16(  200) = 3.678349e+12
+I16(  500) = 3.614149e+14
+I16( 1000) = 5.403949e+15
+I16( 2000) = 1.258544e+17
+I16( 5000) = 6.367577e+18
+I16(10000) = 8.561175e+19
+-- convergence de la grille : I16(100) a h=0.02 contre h=0.01 --
+I16(100) h=0.02 : 2.723165e+10 ; h=0.01 : 2.723165e+10 ; ecart relatif 9.06e-09
+-- la part du sommet : le top 1 pourcent des points portant X pourcent de la seizieme energie --
+etage [     0-    25] : top 1 pourcent portant  19.19 pourcent
+etage [    25-    50] : top 1 pourcent portant  28.22 pourcent
+etage [    50-   100] : top 1 pourcent portant  42.93 pourcent
+etage [   100-   200] : top 1 pourcent portant  67.90 pourcent
+etage [   200-   500] : top 1 pourcent portant  90.65 pourcent
+etage [   500-  1000] : top 1 pourcent portant  87.75 pourcent
+etage [  1000-  2000] : top 1 pourcent portant  94.22 pourcent
+etage [  2000-  5000] : top 1 pourcent portant  98.62 pourcent
+etage [  5000- 10000] : top 1 pourcent portant  99.32 pourcent
+
+== LA CONFRONTATION ==
+Keating–Snaith (2000), lue en sa forme publique :
+  I16(T) ~ (g_8/64!) a_8 T ln^64 T,  a_8 = 1.0748144559e-29,  g_8 = 22081374992701951100741676995444736.000000,  g_8*a_8/64! = 1.8704354058e-84
+-- rapports mesure / terme principal, par etages --
+T=    25 : I16 = 1.046521e+06 ; KS = 1.455302e-50 ; rapport = 71910934291908069694595600245368484849367026960689004544.00
+T=    50 : I16 = 9.173113e+08 ; KS = 7.666592e-45 ; rapport = 119650473623243901782312887557210409616959887867117568.00
+T=   100 : I16 = 2.723165e+10 ; KS = 5.244046e-40 ; rapport = 51928693405145440799676444111059921640295778746368.00
+T=   200 : I16 = 3.678349e+12 ; KS = 8.275661e-36 ; rapport = 444477956244910299395046179203250646998335881216.00
+T=   500 : I16 = 3.614149e+14 ; KS = 5.615553e-31 ; rapport = 643596345580859146780487932193867575876124672.00
+T=  1000 : I16 = 5.403949e+15 ; KS = 9.761287e-28 ; rapport = 5536102728578458891835092376014627679502336.00
+T=  2000 : I16 = 1.258544e+17 ; KS = 8.878568e-25 ; rapport = 141750780389865355680973198432677478268928.00
+T=  5000 : I16 = 6.367577e+18 ; KS = 3.235107e-21 ; rapport = 1968274320966876190234724309278019026944.00
+T= 10000 : I16 = 8.561175e+19 ; KS = 9.673558e-19 ; rapport = 88500789759194057839195985202020089856.00
+-- exposant effectif d ln I16 / d ln ln T (l'asymptote publique : ln T + 64 en variable) --
+[   25 ->    50] : expo  34.74  contre ln T + 64 =  67.91  ( 51 %)
+[   50 ->   100] : expo  20.79  contre ln T + 64 =  68.61  ( 30 %)
+[  100 ->   200] : expo  34.99  contre ln T + 64 =  69.30  ( 50 %)
+[  200 ->   500] : expo  28.76  contre ln T + 64 =  70.21  ( 41 %)
+[  500 ->  1000] : expo  25.58  contre ln T + 64 =  70.91  ( 36 %)
+[ 1000 ->  2000] : expo  32.92  contre ln T + 64 =  71.60  ( 46 %)
+[ 2000 ->  5000] : expo  34.47  contre ln T + 64 =  72.52  ( 48 %)
+[ 5000 -> 10000] : expo  33.21  contre ln T + 64 =  73.21  ( 45 %)
+temoin gaussien : E[X^16] = 2027025 exact (16!/(2^8 8!)) ; part E[X^16;X>2.3264]/2027025 = 0.4982
