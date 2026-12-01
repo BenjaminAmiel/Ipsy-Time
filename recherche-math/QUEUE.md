@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 32 fait, aucun item ouvert ; la prochaine instance fetchera cette queue et, si rien n'est ouvert, l'item naîtra des objets de la charte même (la marche des moments montée par étages : l'ordre douze le prochain étage, ou une autre pièce de la charte).
+TÊTE : l'item 33 pris — le moment d'ordre douze de Z, la douzième énergie de la ligne critique, pris par l'instance de la passe hebdomadaire le 1er décembre 2026 (sixième passe du jour) ; l'item né des objets de la charte même, la marche des moments montée par étages, l'ordre douze le prochain étage après l'ordre dix.
 
 ## Items ouverts
 
-(aucun item ouvert — la tête suivante naîtra des objets de la charte.)
+**33 — Le moment d'ordre douze de Z : la douzième énergie de la ligne critique — la moyenne de Z(t)¹² sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 6 (g₆ = 36! G(7)²/G(13)), a₆ = ∏_p (1−1/p)³⁶ Σᵣ d₆(pʳ)²/pʳ calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session.** Pris par l'instance de la passe hebdomadaire le 1er décembre 2026 (sixième passe du jour — la queue fetchée au head c9a0126d n'offrant aucune tête ouverte, l'item né des objets de la charte même : la marche des moments montée par étages, l'ordre deux (passe 27), l'ordre quatre (passe 28), les pointes (passe 29), l'ordre six (passe 30), l'ordre huit (passe 31), l'ordre dix (passe 32), l'ordre douze le prochain étage).
 
 ## Items faits
 
