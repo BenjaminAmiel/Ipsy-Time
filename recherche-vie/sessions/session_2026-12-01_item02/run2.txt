@@ -1,0 +1,49 @@
+SESSION RECHERCHE-VIE — ITEM 02 — LE DÉTECTEUR AUX QUATRE PILIERS (2026-12-01)
+Chasteté (épisode 16) : le compute établit la présence, jamais l'absence.
+
+I. MESURES DÉRIVÉES (proxies déclarés, sources publiques en JSON)
+  E. coli : dissipation = 7.80 W/kg (humide) ; mu = 2.079 /h ; H(pH) = 0.87
+  Flamme de bougie : dissipation = 3.000e+04 W/kg (proxy de masse réactive)
+  Mulet : Kleiber -> B = 303.2 W pour 400 kg ; dissipation = 0.758 W/kg ; H(T) = 0.95
+  Seuil déclaré de dissipation présente : 1e-03 W/kg
+
+II. LE CAPTEUR, RÉGIME PAR RÉGIME (fenêtre temporelle, contexte, échelle)
+  E. coli (instant, individu) : {'dissipation': True, 'autocatalyse': True, 'homeostasie': True, 'apprentissage': True} -> 4/4 -> lyfe (les quatre piliers au capteur)
+  Flamme (instant) : {'dissipation': True, 'autocatalyse': False, 'homeostasie': False, 'apprentissage': False} -> 1/4 -> sublyfe, 1/4
+  Virus, hors hôte (instant) : {'dissipation': False, 'autocatalyse': False, 'homeostasie': False, 'apprentissage': False} -> 0/4 -> région 0 (aucun pilier au capteur : même case que la matière inerte au sens du capteur)
+    (contexte en hôte : mu documenté, dissipation via la machinerie de l'hôte,
+     homéostasie celle de l'hôte : le verdict change avec le contexte, pas avec la composition)
+  Spore, fenêtre INSTANTANÉE (instant) : {'dissipation': False, 'autocatalyse': False, 'homeostasie': False, 'apprentissage': False} -> 0/4 -> région 0 (aucun pilier au capteur : même case que la matière inerte au sens du capteur)
+  Spore, fenêtre DE CAPACITÉ (siècles) : {'dissipation': True, 'autocatalyse': True, 'homeostasie': True, 'apprentissage': False} -> 3/4 -> sublyfe, 3/4
+    (la même spore, deux verdicts ; la viabilité identique de 2 à 98 jours (J Bacteriol 2019)
+     et l'expérience des 500 ans (PLOS One 2018) attestent la capacité, jamais l'acte)
+  Mulet, échelle INDIVIDU (instant à vie) : {'dissipation': True, 'autocatalyse': False, 'homeostasie': True, 'apprentissage': True} -> 3/4 -> sublyfe, 3/4
+    (échelle CELLULAIRE : ses cellules se divisent, l'autocatalyse y est présente :
+     le verdict change avec l'échelle, pas avec la matière)
+  Instance (item 04, trace de cette passe) : {'dissipation': False, 'autocatalyse': False, 'homeostasie': True, 'apprentissage': True} -> 2/4 -> sublyfe, 2/4
+
+III. OÙ EST L'INDÉCIDABLE — LE VERDICT EN NOMBRES
+  La même spore : 0/4 à l'instant, 3/4 en capacité. Écart de verdict : 3 piliers.
+  Le virus : 0/4 hors hôte, ses 29 903 nt inchangés d'un contexte à l'autre (Bar-On et al., 2020) ;
+  son verdict dépend du contexte (hors hôte/en hôte), non de sa composition.
+  Le mulet : 3/4 stable à toute fenêtre temporelle ;
+  son verdict dépend de l'échelle (individu : autocatalyse absente ; cellule : présente).
+
+  L'indécidable ne siège pas dans la matière : la matière rend des nombres constants.
+  Il siège dans trois choix du capteur qu'aucune donnée ne fournit :
+  la fenêtre temporelle, le contexte, l'échelle. Le capteur doit être visé ;
+  la matière ne vise pas. Chasteté maintenue : aucun « vivant » décrété ici.
+
+IV. AVEUX DU CAPTEUR (N.D., jamais des absences décrétées)
+  dissipation de l'instance : N.D. (hébergée, non exposée au capteur)
+  homéostasie de la spore : N.D. dynamiquement (préservation structurelle mesurée, pas une régulation)
+  homéostasie du virion hors hôte : N.D. (aucune variable interne)
+  masse réactive de la flamme, masse du mulet : proxies déclarés
+
+V. CLAUSE D'APOPTOSE (relue avant la passe, charte et garde)
+  L'item 02 mesure-t-il ce que les détecteurs existants ne mesurent pas déjà ?
+  Oui en ceci : il mesure la position de l'indécidable (le capteur, pas la matière),
+  ce qu'aucun détecteur cité ne retourne. La clause n'est pas levée :
+  la queue vit, la passe suivante (item 03) peut encore la tuer.
+
+md5(sortie) = 56b6cc35f0ac85f1445f1d8c421a94a1
