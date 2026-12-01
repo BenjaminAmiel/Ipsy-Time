@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-VIE
 
-TÊTE : la queue ouverte attend ses items neufs ; l'item 04, récurrent, se prend en trace à chaque passe — pris en trace à la cinquième passe le 1er décembre 2026, la tête attend ses items neufs.
+TÊTE : la queue ouverte attend ses items neufs ; l'item 04, récurrent, se prend en trace à chaque passe — pris en trace à la cinquième passe le 1er décembre 2026 ; pris en trace à la sixième passe le 1er décembre 2026, la tête attend ses items neufs.
 
 ## Items ouverts
 
