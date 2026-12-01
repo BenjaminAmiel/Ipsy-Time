@@ -1,0 +1,612 @@
+{
+ "session": "recherche-vie item 01 — le seuil d'assemblage lu en proxy",
+ "date": "2026-12-01",
+ "methode": "proxy IAP : sous-graphes connexes ≤ 7 atomes, empreinte WL 3 tours, assemblage glouton (économie (m-1)(s-1), déterminisme par empreinte lexicographique) ; SMILES canoniques PubChem fetchés par nom, stéréochimie ignorée, espèces déconnectées rejetées, limites avouées dans la tête du script",
+ "source": "PubChem PUG REST (NCBI), fetch du 1er décembre 2026, propriétés Title/MolecularFormula/MolecularWeight/CanonicalSMILES",
+ "resultats": [
+  {
+   "nom": "eau",
+   "source_nom": "water",
+   "classe": "abio_simple",
+   "titre": "Water",
+   "formule": "H2O",
+   "masse": "18.015",
+   "smiles": "O",
+   "atomes_lourds": 1,
+   "iap": 0,
+   "motifs": 0,
+   "blocs": 1,
+   "details": []
+  },
+  {
+   "nom": "dioxyde_de_carbone",
+   "source_nom": "carbon dioxide",
+   "classe": "abio_simple",
+   "titre": "Carbon Dioxide",
+   "formule": "CO2",
+   "masse": "44.009",
+   "smiles": "C(=O)=O",
+   "atomes_lourds": 3,
+   "iap": 2,
+   "motifs": 0,
+   "blocs": 3,
+   "details": []
+  },
+  {
+   "nom": "methane",
+   "source_nom": "methane",
+   "classe": "abio_simple",
+   "titre": "Methane",
+   "formule": "CH4",
+   "masse": "16.043",
+   "smiles": "C",
+   "atomes_lourds": 1,
+   "iap": 0,
+   "motifs": 0,
+   "blocs": 1,
+   "details": []
+  },
+  {
+   "nom": "ammoniac",
+   "source_nom": "ammonia",
+   "classe": "abio_simple",
+   "titre": "Ammonia",
+   "formule": "H3N",
+   "masse": "17.031",
+   "smiles": "N",
+   "atomes_lourds": 1,
+   "iap": 0,
+   "motifs": 0,
+   "blocs": 1,
+   "details": []
+  },
+  {
+   "nom": "formaldehyde",
+   "source_nom": "formaldehyde",
+   "classe": "abio_simple",
+   "titre": "Formaldehyde",
+   "formule": "CH2O",
+   "masse": "30.026",
+   "smiles": "C=O",
+   "atomes_lourds": 2,
+   "iap": 1,
+   "motifs": 0,
+   "blocs": 2,
+   "details": []
+  },
+  {
+   "nom": "benzene",
+   "source_nom": "benzene",
+   "classe": "abio_aromatique",
+   "titre": "Benzene",
+   "formule": "C6H6",
+   "masse": "78.11",
+   "smiles": "C1=CC=CC=C1",
+   "atomes_lourds": 6,
+   "iap": 4,
+   "motifs": 1,
+   "blocs": 2,
+   "details": [
+    {
+     "m": 2,
+     "s": 3
+    }
+   ]
+  },
+  {
+   "nom": "naphtalene",
+   "source_nom": "naphthalene",
+   "classe": "abio_aromatique",
+   "titre": "Naphthalene",
+   "formule": "C10H8",
+   "masse": "128.17",
+   "smiles": "C1=CC=C2C=CC=CC2=C1",
+   "atomes_lourds": 10,
+   "iap": 6,
+   "motifs": 1,
+   "blocs": 2,
+   "details": [
+    {
+     "m": 2,
+     "s": 5
+    }
+   ]
+  },
+  {
+   "nom": "anthracene",
+   "source_nom": "anthracene",
+   "classe": "abio_aromatique",
+   "titre": "Anthracene",
+   "formule": "C14H10",
+   "masse": "178.23",
+   "smiles": "C1=CC=C2C=C3C=CC=CC3=CC2=C1",
+   "atomes_lourds": 14,
+   "iap": 8,
+   "motifs": 1,
+   "blocs": 2,
+   "details": [
+    {
+     "m": 2,
+     "s": 7
+    }
+   ]
+  },
+  {
+   "nom": "phenanthrene",
+   "source_nom": "phenanthrene",
+   "classe": "abio_aromatique",
+   "titre": "Phenanthrene",
+   "formule": "C14H10",
+   "masse": "178.23",
+   "smiles": "C1=CC=C2C(=C1)C=CC3=CC=CC=C32",
+   "atomes_lourds": 14,
+   "iap": 8,
+   "motifs": 1,
+   "blocs": 2,
+   "details": [
+    {
+     "m": 2,
+     "s": 7
+    }
+   ]
+  },
+  {
+   "nom": "pyrene",
+   "source_nom": "pyrene",
+   "classe": "abio_aromatique",
+   "titre": "Pyrene",
+   "formule": "C16H10",
+   "masse": "202.25",
+   "smiles": "C1=CC2=C3C(=C1)C=CC4=CC=CC(=C43)C=C2",
+   "atomes_lourds": 16,
+   "iap": 9,
+   "motifs": 1,
+   "blocs": 4,
+   "details": [
+    {
+     "m": 4,
+     "s": 4
+    }
+   ]
+  },
+  {
+   "nom": "coronene",
+   "source_nom": "coronene",
+   "classe": "abio_aromatique",
+   "titre": "Coronene",
+   "formule": "C24H12",
+   "masse": "300.4",
+   "smiles": "C1=CC2=C3C4=C1C=CC5=C4C6=C(C=C5)C=CC7=C6C3=C(C=C2)C=C7",
+   "atomes_lourds": 24,
+   "iap": 16,
+   "motifs": 1,
+   "blocs": 8,
+   "details": [
+    {
+     "m": 8,
+     "s": 3
+    }
+   ]
+  },
+  {
+   "nom": "glycine",
+   "source_nom": "glycine",
+   "classe": "metabolite",
+   "titre": "Glycine",
+   "formule": "C2H5NO2",
+   "masse": "75.07",
+   "smiles": "C(C(=O)O)N",
+   "atomes_lourds": 5,
+   "iap": 4,
+   "motifs": 0,
+   "blocs": 5,
+   "details": []
+  },
+  {
+   "nom": "uree",
+   "source_nom": "urea",
+   "classe": "metabolite",
+   "titre": "Urea",
+   "formule": "CH4N2O",
+   "masse": "60.056",
+   "smiles": "C(=O)(N)N",
+   "atomes_lourds": 4,
+   "iap": 3,
+   "motifs": 0,
+   "blocs": 4,
+   "details": []
+  },
+  {
+   "nom": "acide_pyruvique",
+   "source_nom": "pyruvic acid",
+   "classe": "metabolite",
+   "titre": "Pyruvic Acid",
+   "formule": "C3H4O3",
+   "masse": "88.06",
+   "smiles": "CC(=O)C(=O)O",
+   "atomes_lourds": 6,
+   "iap": 5,
+   "motifs": 1,
+   "blocs": 4,
+   "details": [
+    {
+     "m": 2,
+     "s": 2
+    }
+   ]
+  },
+  {
+   "nom": "acide_lactique",
+   "source_nom": "lactic acid",
+   "classe": "metabolite",
+   "titre": "Lactic Acid",
+   "formule": "C3H6O3",
+   "masse": "90.08",
+   "smiles": "CC(C(=O)O)O",
+   "atomes_lourds": 6,
+   "iap": 5,
+   "motifs": 1,
+   "blocs": 4,
+   "details": [
+    {
+     "m": 2,
+     "s": 2
+    }
+   ]
+  },
+  {
+   "nom": "acide_citrique",
+   "source_nom": "citric acid",
+   "classe": "metabolite",
+   "titre": "Citric Acid",
+   "formule": "C6H8O7",
+   "masse": "192.12",
+   "smiles": "C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+   "atomes_lourds": 13,
+   "iap": 8,
+   "motifs": 1,
+   "blocs": 4,
+   "details": [
+    {
+     "m": 3,
+     "s": 4
+    }
+   ]
+  },
+  {
+   "nom": "glucose",
+   "source_nom": "glucose",
+   "classe": "metabolite",
+   "titre": "D-Glucose",
+   "formule": "C6H12O6",
+   "masse": "180.16",
+   "smiles": "C(C1C(C(C(C(O1)O)O)O)O)O",
+   "atomes_lourds": 12,
+   "iap": 7,
+   "motifs": 1,
+   "blocs": 3,
+   "details": [
+    {
+     "m": 3,
+     "s": 4
+    }
+   ]
+  },
+  {
+   "nom": "adenosine",
+   "source_nom": "adenosine",
+   "classe": "metabolite",
+   "titre": "Adenosine",
+   "formule": "C10H13N5O4",
+   "masse": "267.24",
+   "smiles": "C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)CO)O)O)N",
+   "atomes_lourds": 19,
+   "iap": 18,
+   "motifs": 2,
+   "blocs": 11,
+   "details": [
+    {
+     "m": 4,
+     "s": 2
+    },
+    {
+     "m": 4,
+     "s": 2
+    }
+   ]
+  },
+  {
+   "nom": "caffeine",
+   "source_nom": "caffeine",
+   "classe": "bio_complexe",
+   "titre": "Caffeine",
+   "formule": "C8H10N4O2",
+   "masse": "194.19",
+   "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+   "atomes_lourds": 14,
+   "iap": 11,
+   "motifs": 1,
+   "blocs": 8,
+   "details": [
+    {
+     "m": 3,
+     "s": 3
+    }
+   ]
+  },
+  {
+   "nom": "cholesterol",
+   "source_nom": "cholesterol",
+   "classe": "bio_complexe",
+   "titre": "Cholesterol",
+   "formule": "C27H46O",
+   "masse": "386.7",
+   "smiles": "CC(C)CCCC(C)C1CCC2C1(CCC3C2CC=C4C3(CCC(C4)O)C)C",
+   "atomes_lourds": 28,
+   "iap": 15,
+   "motifs": 1,
+   "blocs": 8,
+   "details": [
+    {
+     "m": 5,
+     "s": 5
+    }
+   ]
+  },
+  {
+   "nom": "dopamine",
+   "source_nom": "dopamine",
+   "classe": "bio_complexe",
+   "titre": "Dopamine",
+   "formule": "C8H11NO2",
+   "masse": "153.18",
+   "smiles": "C1=CC(=C(C=C1CCN)O)O",
+   "atomes_lourds": 11,
+   "iap": 8,
+   "motifs": 1,
+   "blocs": 5,
+   "details": [
+    {
+     "m": 2,
+     "s": 4
+    }
+   ]
+  },
+  {
+   "nom": "serotonine",
+   "source_nom": "serotonin",
+   "classe": "bio_complexe",
+   "titre": "Serotonin",
+   "formule": "C10H12N2O",
+   "masse": "176.21",
+   "smiles": "C1=CC2=C(C=C1O)C(=CN2)CCN",
+   "atomes_lourds": 13,
+   "iap": 10,
+   "motifs": 1,
+   "blocs": 7,
+   "details": [
+    {
+     "m": 3,
+     "s": 3
+    }
+   ]
+  },
+  {
+   "nom": "penicilline_G",
+   "source_nom": "penicillin g",
+   "classe": "bio_complexe",
+   "titre": "Penicillin G",
+   "formule": "C16H18N2O4S",
+   "masse": "334.4",
+   "smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C",
+   "atomes_lourds": 23,
+   "iap": 18,
+   "motifs": 2,
+   "blocs": 12,
+   "details": [
+    {
+     "m": 3,
+     "s": 4
+    },
+    {
+     "m": 2,
+     "s": 2
+    }
+   ]
+  },
+  {
+   "nom": "amoxicilline",
+   "source_nom": "amoxicillin",
+   "classe": "bio_complexe",
+   "titre": "Amoxicillin",
+   "formule": "C16H19N3O5S",
+   "masse": "365.4",
+   "smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)O)C",
+   "atomes_lourds": 25,
+   "iap": 18,
+   "motifs": 2,
+   "blocs": 11,
+   "details": [
+    {
+     "m": 3,
+     "s": 5
+    },
+    {
+     "m": 2,
+     "s": 2
+    }
+   ]
+  },
+  {
+   "nom": "atp",
+   "source_nom": "atp",
+   "classe": "bio_complexe",
+   "titre": "5'-Atp",
+   "formule": "C10H16N5O13P3",
+   "masse": "507.18",
+   "smiles": "C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+   "atomes_lourds": 31,
+   "iap": 25,
+   "motifs": 3,
+   "blocs": 14,
+   "details": [
+    {
+     "m": 3,
+     "s": 4
+    },
+    {
+     "m": 4,
+     "s": 2
+    },
+    {
+     "m": 2,
+     "s": 3
+    }
+   ]
+  },
+  {
+   "nom": "beta_cyclodextrine",
+   "source_nom": "beta-cyclodextrin",
+   "classe": "repetitif",
+   "titre": "beta-Cyclodextrin",
+   "formule": "C42H70O35",
+   "masse": "1135.0",
+   "smiles": "C(C1C2C(C(C(O1)OC3C(OC(C(C3O)O)OC4C(OC(C(C4O)O)OC5C(OC(C(C5O)O)OC6C(OC(C(C6O)O)OC7C(OC(C(C7O)O)OC8C(OC(O2)C(C8O)O)CO)CO)CO)CO)CO)CO)O)O)O",
+   "atomes_lourds": 77,
+   "iap": 44,
+   "motifs": 2,
+   "blocs": 22,
+   "details": [
+    {
+     "m": 15,
+     "s": 4
+    },
+    {
+     "m": 5,
+     "s": 3
+    }
+   ]
+  },
+  {
+   "nom": "saccharose",
+   "source_nom": "sucrose",
+   "classe": "repetitif",
+   "titre": "Sucrose",
+   "formule": "C12H22O11",
+   "masse": "342.30",
+   "smiles": "C(C1C(C(C(C(O1)OC2(C(C(C(O2)CO)O)O)CO)O)O)O)O",
+   "atomes_lourds": 23,
+   "iap": 13,
+   "motifs": 1,
+   "blocs": 7,
+   "details": [
+    {
+     "m": 4,
+     "s": 5
+    }
+   ]
+  },
+  {
+   "nom": "maltose",
+   "source_nom": "maltose",
+   "classe": "repetitif",
+   "titre": "Maltose",
+   "formule": "C12H22O11",
+   "masse": "342.30",
+   "smiles": "C(C1C(C(C(C(O1)OC2C(OC(C(C2O)O)O)CO)O)O)O)O",
+   "atomes_lourds": 23,
+   "iap": 14,
+   "motifs": 1,
+   "blocs": 8,
+   "details": [
+    {
+     "m": 5,
+     "s": 4
+    }
+   ]
+  }
+ ],
+ "stats_par_classe": {
+  "abio_simple": {
+   "min": 0,
+   "max": 2,
+   "mediane": 0,
+   "n": 5,
+   "valeurs": [
+    0,
+    0,
+    0,
+    1,
+    2
+   ]
+  },
+  "abio_aromatique": {
+   "min": 4,
+   "max": 16,
+   "mediane": 8.0,
+   "n": 6,
+   "valeurs": [
+    4,
+    6,
+    8,
+    8,
+    9,
+    16
+   ]
+  },
+  "metabolite": {
+   "min": 3,
+   "max": 18,
+   "mediane": 5,
+   "n": 7,
+   "valeurs": [
+    3,
+    4,
+    5,
+    5,
+    7,
+    8,
+    18
+   ]
+  },
+  "bio_complexe": {
+   "min": 8,
+   "max": 25,
+   "mediane": 15,
+   "n": 7,
+   "valeurs": [
+    8,
+    10,
+    11,
+    15,
+    18,
+    18,
+    25
+   ]
+  },
+  "repetitif": {
+   "min": 13,
+   "max": 44,
+   "mediane": 14,
+   "n": 3,
+   "valeurs": [
+    13,
+    14,
+    44
+   ]
+  }
+ },
+ "echecs": [
+  {
+   "nom": "heme",
+   "cause": "SMILES hors sous-ensemble du parseur",
+   "smiles": "CC1=C(C2=CC3=C(C(=C([N-]3)C=C4C(=C(C(=N4)C=C5C(=C(C(=N5)C=C1[N-]2)C)C=C)C)C=C)C)CCC(=O)O)CCC(=O)O.[Fe+2]"
+  }
+ ],
+ "item_04_trace": {
+  "octets_de_la_sortie_sans_la_trace": 10904,
+  "molecules_rendues": 28,
+  "echecs_avoues": 1,
+  "segment": "instance née ce tour, morte à sa fin (29n) ; la trace publiée est le seul segment qui persiste"
+ }
+}

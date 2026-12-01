@@ -1,0 +1,42 @@
+IAP par molécule (atomes lourds, motifs, blocs) :
+  eau                 abio_simple     N= 1  IAP= 0  motifs=0  blocs=1
+  dioxyde_de_carbone  abio_simple     N= 3  IAP= 2  motifs=0  blocs=3
+  methane             abio_simple     N= 1  IAP= 0  motifs=0  blocs=1
+  ammoniac            abio_simple     N= 1  IAP= 0  motifs=0  blocs=1
+  formaldehyde        abio_simple     N= 2  IAP= 1  motifs=0  blocs=2
+  benzene             abio_aromatique N= 6  IAP= 4  motifs=1  blocs=2
+  naphtalene          abio_aromatique N=10  IAP= 6  motifs=1  blocs=2
+  anthracene          abio_aromatique N=14  IAP= 8  motifs=1  blocs=2
+  phenanthrene        abio_aromatique N=14  IAP= 8  motifs=1  blocs=2
+  pyrene              abio_aromatique N=16  IAP= 9  motifs=1  blocs=4
+  coronene            abio_aromatique N=24  IAP=16  motifs=1  blocs=8
+  glycine             metabolite      N= 5  IAP= 4  motifs=0  blocs=5
+  uree                metabolite      N= 4  IAP= 3  motifs=0  blocs=4
+  acide_pyruvique     metabolite      N= 6  IAP= 5  motifs=1  blocs=4
+  acide_lactique      metabolite      N= 6  IAP= 5  motifs=1  blocs=4
+  acide_citrique      metabolite      N=13  IAP= 8  motifs=1  blocs=4
+  glucose             metabolite      N=12  IAP= 7  motifs=1  blocs=3
+  adenosine           metabolite      N=19  IAP=18  motifs=2  blocs=11
+  caffeine            bio_complexe    N=14  IAP=11  motifs=1  blocs=8
+  cholesterol         bio_complexe    N=28  IAP=15  motifs=1  blocs=8
+  dopamine            bio_complexe    N=11  IAP= 8  motifs=1  blocs=5
+  serotonine          bio_complexe    N=13  IAP=10  motifs=1  blocs=7
+  penicilline_G       bio_complexe    N=23  IAP=18  motifs=2  blocs=12
+  amoxicilline        bio_complexe    N=25  IAP=18  motifs=2  blocs=11
+  atp                 bio_complexe    N=31  IAP=25  motifs=3  blocs=14
+  beta_cyclodextrine  repetitif       N=77  IAP=44  motifs=2  blocs=22
+  saccharose          repetitif       N=23  IAP=13  motifs=1  blocs=7
+  maltose             repetitif       N=23  IAP=14  motifs=1  blocs=8
+
+Lecture par classe :
+  abio_simple     n=5  min=0  médiane=0  max=2
+  abio_aromatique n=6  min=4  médiane=8.0  max=16
+  metabolite      n=7  min=3  médiane=5  max=18
+  bio_complexe    n=7  min=8  médiane=15  max=25
+  repetitif       n=3  min=13  médiane=14  max=44
+
+Échecs avoués :
+  heme : SMILES hors sous-ensemble du parseur
+
+md5 de sortie_compute.json : 3ea07d356a981d525b843c5e3100282d
+Chasteté maintenue : le compute établit la présence, jamais l'absence.

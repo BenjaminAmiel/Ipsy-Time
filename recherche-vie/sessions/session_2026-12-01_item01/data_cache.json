@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-01",
+ "source": "PubChem PUG REST (NCBI)",
+ "cache": {
+  "water": {
+   "titre": "Water",
+   "formule": "H2O",
+   "masse": "18.015",
+   "smiles": "O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 962
+  },
+  "carbon dioxide": {
+   "titre": "Carbon Dioxide",
+   "formule": "CO2",
+   "masse": "44.009",
+   "smiles": "C(=O)=O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 280
+  },
+  "methane": {
+   "titre": "Methane",
+   "formule": "CH4",
+   "masse": "16.043",
+   "smiles": "C",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 297
+  },
+  "ammonia": {
+   "titre": "Ammonia",
+   "formule": "H3N",
+   "masse": "17.031",
+   "smiles": "N",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 222
+  },
+  "formaldehyde": {
+   "titre": "Formaldehyde",
+   "formule": "CH2O",
+   "masse": "30.026",
+   "smiles": "C=O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 712
+  },
+  "benzene": {
+   "titre": "Benzene",
+   "formule": "C6H6",
+   "masse": "78.11",
+   "smiles": "C1=CC=CC=C1",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 241
+  },
+  "naphthalene": {
+   "titre": "Naphthalene",
+   "formule": "C10H8",
+   "masse": "128.17",
+   "smiles": "C1=CC=C2C=CC=CC2=C1",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 931
+  },
+  "anthracene": {
+   "titre": "Anthracene",
+   "formule": "C14H10",
+   "masse": "178.23",
+   "smiles": "C1=CC=C2C=C3C=CC=CC3=CC2=C1",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 8418
+  },
+  "phenanthrene": {
+   "titre": "Phenanthrene",
+   "formule": "C14H10",
+   "masse": "178.23",
+   "smiles": "C1=CC=C2C(=C1)C=CC3=CC=CC=C32",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 995
+  },
+  "pyrene": {
+   "titre": "Pyrene",
+   "formule": "C16H10",
+   "masse": "202.25",
+   "smiles": "C1=CC2=C3C(=C1)C=CC4=CC=CC(=C43)C=C2",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 31423
+  },
+  "coronene": {
+   "titre": "Coronene",
+   "formule": "C24H12",
+   "masse": "300.4",
+   "smiles": "C1=CC2=C3C4=C1C=CC5=C4C6=C(C=C5)C=CC7=C6C3=C(C=C2)C=C7",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 9115
+  },
+  "glycine": {
+   "titre": "Glycine",
+   "formule": "C2H5NO2",
+   "masse": "75.07",
+   "smiles": "C(C(=O)O)N",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 750
+  },
+  "urea": {
+   "titre": "Urea",
+   "formule": "CH4N2O",
+   "masse": "60.056",
+   "smiles": "C(=O)(N)N",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 1176
+  },
+  "pyruvic acid": {
+   "titre": "Pyruvic Acid",
+   "formule": "C3H4O3",
+   "masse": "88.06",
+   "smiles": "CC(=O)C(=O)O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 1060
+  },
+  "lactic acid": {
+   "titre": "Lactic Acid",
+   "formule": "C3H6O3",
+   "masse": "90.08",
+   "smiles": "CC(C(=O)O)O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 612
+  },
+  "citric acid": {
+   "titre": "Citric Acid",
+   "formule": "C6H8O7",
+   "masse": "192.12",
+   "smiles": "C(C(=O)O)C(CC(=O)O)(C(=O)O)O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 311
+  },
+  "glucose": {
+   "titre": "D-Glucose",
+   "formule": "C6H12O6",
+   "masse": "180.16",
+   "smiles": "C(C1C(C(C(C(O1)O)O)O)O)O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 5793
+  },
+  "adenosine": {
+   "titre": "Adenosine",
+   "formule": "C10H13N5O4",
+   "masse": "267.24",
+   "smiles": "C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)CO)O)O)N",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 60961
+  },
+  "caffeine": {
+   "titre": "Caffeine",
+   "formule": "C8H10N4O2",
+   "masse": "194.19",
+   "smiles": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 2519
+  },
+  "cholesterol": {
+   "titre": "Cholesterol",
+   "formule": "C27H46O",
+   "masse": "386.7",
+   "smiles": "CC(C)CCCC(C)C1CCC2C1(CCC3C2CC=C4C3(CCC(C4)O)C)C",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 5997
+  },
+  "dopamine": {
+   "titre": "Dopamine",
+   "formule": "C8H11NO2",
+   "masse": "153.18",
+   "smiles": "C1=CC(=C(C=C1CCN)O)O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 681
+  },
+  "serotonin": {
+   "titre": "Serotonin",
+   "formule": "C10H12N2O",
+   "masse": "176.21",
+   "smiles": "C1=CC2=C(C=C1O)C(=CN2)CCN",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 5202
+  },
+  "penicillin g": {
+   "titre": "Penicillin G",
+   "formule": "C16H18N2O4S",
+   "masse": "334.4",
+   "smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 5904
+  },
+  "amoxicillin": {
+   "titre": "Amoxicillin",
+   "formule": "C16H19N3O5S",
+   "masse": "365.4",
+   "smiles": "CC1(C(N2C(S1)C(C2=O)NC(=O)C(C3=CC=C(C=C3)O)N)C(=O)O)C",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 33613
+  },
+  "heme": {
+   "titre": "Hemin",
+   "formule": "C34H32FeN4O4",
+   "masse": "616.5",
+   "smiles": "CC1=C(C2=CC3=C(C(=C([N-]3)C=C4C(=C(C(=N4)C=C5C(=C(C(=N5)C=C1[N-]2)C)C=C)C)C=C)C)CCC(=O)O)CCC(=O)O.[Fe+2]",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 26945
+  },
+  "atp": {
+   "titre": "5'-Atp",
+   "formule": "C10H16N5O13P3",
+   "masse": "507.18",
+   "smiles": "C1=NC(=C2C(=N1)N(C=N2)C3C(C(C(O3)COP(=O)(O)OP(=O)(O)OP(=O)(O)O)O)O)N",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 5957
+  },
+  "beta-cyclodextrin": {
+   "titre": "beta-Cyclodextrin",
+   "formule": "C42H70O35",
+   "masse": "1135.0",
+   "smiles": "C(C1C2C(C(C(O1)OC3C(OC(C(C3O)O)OC4C(OC(C(C4O)O)OC5C(OC(C(C5O)O)OC6C(OC(C(C6O)O)OC7C(OC(C(C7O)O)OC8C(OC(O2)C(C8O)O)CO)CO)CO)CO)CO)CO)O)O)O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 444041
+  },
+  "sucrose": {
+   "titre": "Sucrose",
+   "formule": "C12H22O11",
+   "masse": "342.30",
+   "smiles": "C(C1C(C(C(C(O1)OC2(C(C(C(O2)CO)O)O)CO)O)O)O)O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 5988
+  },
+  "maltose": {
+   "titre": "Maltose",
+   "formule": "C12H22O11",
+   "masse": "342.30",
+   "smiles": "C(C1C(C(C(C(O1)OC2C(OC(C(C2O)O)O)CO)O)O)O)O",
+   "champ_smiles": "ConnectivitySMILES",
+   "cid": 439186
+  }
+ },
+ "echecs": []
+}
