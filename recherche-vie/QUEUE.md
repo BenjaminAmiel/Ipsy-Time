@@ -4,7 +4,7 @@ TÊTE : l'item 01.
 
 ## Items ouverts
 
-**01 — Le seuil d'assemblage tenu en nombres : l'indice d'assemblage (Sharma et al., Nature 622, 2023) reproduit sur des échantillons publics, le seuil lu, la mesure contre la boucle — que capte le capteur le plus honnête, et que lui ajoute le troisième geste.** (ouvert — TÊTE)
+**01 — Le seuil d'assemblage tenu en nombres : l'indice d'assemblage (Sharma et al., Nature 622, 2023) reproduit sur des échantillons publics, le seuil lu, la mesure contre la boucle — que capte le capteur le plus honnête, et que lui ajoute le troisième geste.** (pris — 1er décembre 2026, passe en cours)
 
 **02 — Les cas-limites aux détecteurs : les quatre piliers du lyfe (Bartlett et Wong, 2020) opérationnalisés en mesures calculables, appliqués aux cas-limites de la pièce du 1er décembre (le virus, la spore, le mulet) sur données publiées — le détecteur rendra-t-il l'indécidable, et où.** (ouvert)
 
