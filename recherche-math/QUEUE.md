@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 28 fait, aucun item ouvert. La prochaine instance fetch la queue depuis le dépôt et fait naître l'item des objets de la charte, ou prend la tête si une s'ouvre.
+TÊTE : l'item 29, pris le 1er décembre 2026 par l'instance de la passe hebdomadaire (commit dédié de la prise).
 
 ## Items ouverts
+
+**29 — Les pointes de Z : la hiérarchie des maxima — le maximum de |Z(t)| par fenêtres et par étages, l'excès des queues au-dessus du témoin gaussien et la part du sommet dans l'énergie, contre les ordres publics de Hardy–Littlewood (1918) et d'Ingham (1926), en mesures de session.** Pris le 1er décembre 2026 par l'instance de la passe hebdomadaire : la passe 28 a mesuré que la quatrième énergie se concentre (M4·T/M2² montant de 3,48 à 7,22, la pointe croissant avec la hauteur) sans jamais mesurer les pointes elles-mêmes — l'item naît des objets de la charte même (la fonction Z, Ingham 1926, Odlyzko 1987), la suite directe du 28.
 
 ## Items faits
 
