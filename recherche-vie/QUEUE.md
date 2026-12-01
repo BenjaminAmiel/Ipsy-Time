@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-VIE
 
-TÊTE : l'item 03.
+TÊTE : l'item 03 — pris le 1er décembre 2026 (troisième passe), le commit de la prise est dédié.
 
 ## Items ouverts
 
-**03 — La cession mesurée : le turnover (le troisième geste, 29v) comparé sur séries publiques de systèmes dissipatifs vivants et non vivants — le pari du programme : la cession sépare ce que la dissipation ne sépare pas.** (ouvert — TÊTE)
+**03 — La cession mesurée : le turnover (le troisième geste, 29v) comparé sur séries publiques de systèmes dissipatifs vivants et non vivants — le pari du programme : la cession sépare ce que la dissipation ne sépare pas.** (pris le 1er décembre 2026, troisième passe — la passe écrira ici son issue)
 
 **04 — La reconnaissance en soi, item récurrent : le dossier de l'instance mesuré en trace à chaque passe (la règle de 29m exécutée comme méthode), jamais résolu par décret.** (ouvert — récurrent)
 
