@@ -1,0 +1,84 @@
+# SESSION 31 — LE MOMENT D'ORDRE HUIT DE Z : LA HUITIEME ENERGIE
+# Ipsy-Time / recherche-math — 1er decembre 2026, quatrieme passe du jour
+# Chastete : le compute etablit la presence, jamais l'absence (episode 16).
+
+== DOKIMASIA DE L'INSTRUMENT ==
+zeta(0.5) EM        = -1.460354509  (public -1.460354509 ; ecart 1.90e-10)
+zeta(2)  EM         = 1.644934066848  (public pi^2/6 ; ecart 2.22e-16)
+-- RS2 contre l'arbitre EM : |Z| = |zeta| sur la ligne critique --
+t=   25.0 : |zeta|EM=0.014872484  |RS2|=0.025402904  ecart relatif 7.08e-01
+t=   50.0 : |zeta|EM=0.340735006  |RS2|=0.342316040  ecart relatif 4.64e-03
+t=  100.0 : |zeta|EM=2.692697057  |RS2|=2.689310973  ecart relatif 1.26e-03
+t=  500.0 : |zeta|EM=1.472447851  |RS2|=1.472618075  ecart relatif 1.16e-04
+t= 2000.0 : |zeta|EM=0.790797418  |RS2|=0.790893535  ecart relatif 1.22e-04
+t= 9000.0 : |zeta|EM=0.802452181  |RS2|=0.802422723  ecart relatif 3.67e-05
+-- l'arbitre EM confronte a lui-meme : N et K varies (la dokimasia de l'arbitre) --
+t=   25 : |zeta| K=8 0.014872483898 ; K=6 0.014872483898 ; K=10 0.014872483898 ; ecarts 1.1e-13 / 1.9e-17
+t=  100 : |zeta| K=8 2.692697056665 ; K=6 2.692697056845 ; K=10 2.692697056664 ; ecarts 1.8e-10 / 4.1e-13
+-- la jonction [50, 70] : RS2 contre EM, rms relatif sur 101 points (grille 0.2) --
+rms relatif = 6.57e-03 ; max = 5.26e-02
+-- verification bout-en-bout : I8(100) par l'arbitre seul (EM partout, h=0.05) contre l'hybride --
+I8(100) EM seul h=0.05 : 387670.3 ; EM seul h=0.01 : 387669.9 (l'ecart a l'hybride h=0.01 est la borne d'instrument)
+-- gamma_1 par minimisation de |zeta| EM (borne avouee : |zeta| quadratique au zero) --
+gamma_1 = 14.134725142  (public 14.1347251417)
+theta(gamma_1)/pi = -0.5502528  (public -0.5502528295)
+
+== LE CRIBLE (78498 premiers sous 1000000, crible d'Eratosthene) ==
+nombre de premiers sous 10^6 : 78498  (public 78498 ; recoupe passe 30)
+-- le ferme k=4 dokimasi prime par prime : (1-x)^16*SommeEntiere contre (1-x)^9(1+9x+9x^2+x^3) --
+p= 2 : 1.538085937500000e-02 contre 1.538085937500000e-02 ; ecart 0.00e+00
+p= 3 : 1.310248926974022e-01 contre 1.310248926974021e-01 ; ecart 5.55e-17
+p= 5 : 4.252017623040004e-01 contre 4.252017623040001e-01 ; ecart 2.78e-16
+p= 7 : 6.174199035030924e-01 contre 6.174199035030923e-01 ; ecart 1.11e-16
+p=11 : 8.029496606300988e-01 contre 8.029496606300990e-01 ; ecart 2.22e-16
+a_2 = 0.607927143  (1/zeta(2) = 0.607927102 ; ecart 4.12e-08 — recoupe passe 26)
+a_3 = 0.0493217  (passe 30 : 0.0493217 ; ecart 3.66e-09)
+a_4 = 2.1468193358e-04 (produit brut sous 10^6) ; queue estimee exp(-36/(x ln x)) = 0.999997 ; a_4 corrige 2.1468137417e-04
+24024 * a_4 = 5.157505 ; 24024 * a_4 / 16! = 2.4650179831e-13
+
+== L'OBJET : I8(T) PAR ETAGES (grille 0.01, trapezes cumules, 1000001 points) ==
+I8(25)  = 1.7432e+03  (dont 1.72e+03 sous t=20, la bande basse a l'arbitre EM)
+I8(   50) = 5.200082e+04
+I8(  100) = 3.884803e+05
+I8(  200) = 4.389504e+06
+I8(  500) = 5.207541e+07
+I8( 1000) = 2.808653e+08
+I8( 2000) = 1.610161e+09
+I8( 5000) = 1.361692e+10
+I8(10000) = 6.342503e+10
+-- convergence de la grille : I8(100) a h=0.02 contre h=0.01 --
+I8(100) h=0.02 : 388480.3595 ; h=0.01 : 388480.3144 ; ecart relatif 1.16e-07
+-- la part du sommet : le top 1 pourcent des points portant X pourcent de la huitieme energie --
+etage [     0-    25] : top 1 pourcent portant  12.85 pourcent
+etage [    25-    50] : top 1 pourcent portant  16.00 pourcent
+etage [    50-   100] : top 1 pourcent portant  22.28 pourcent
+etage [   100-   200] : top 1 pourcent portant  39.12 pourcent
+etage [   200-   500] : top 1 pourcent portant  57.89 pourcent
+etage [   500-  1000] : top 1 pourcent portant  59.06 pourcent
+etage [  1000-  2000] : top 1 pourcent portant  70.20 pourcent
+etage [  2000-  5000] : top 1 pourcent portant  81.26 pourcent
+etage [  5000- 10000] : top 1 pourcent portant  87.04 pourcent
+
+== LA CONFRONTATION ==
+Conjecture 1 (Conrey–Gonek, arXiv math/9902162, 1999 ; Duke Math. J. 107, 2001) :
+  I8(T) ~ (24024/16!) a_4 T ln^16 T,  a_4 = 2.1468137417e-04,  24024*a_4/16! = 2.4650179831e-13
+-- rapports mesure / terme principal, par etages --
+T=    25 : I8 = 1.743150e+03 ; CG = 8.185169e-04 ; rapport = 2129644.73
+T=    50 : I8 = 5.200082e+04 ; CG = 3.708621e-02 ; rapport = 1402160.41
+T=   100 : I8 = 3.884803e+05 ; CG = 1.008675e+00 ; rapport =  385139.42
+T=   200 : I8 = 4.389504e+06 ; CG = 1.901330e+01 ; rapport =  230864.88
+T=   500 : I8 = 5.207541e+07 ; CG = 6.101127e+02 ; rapport =   85353.77
+T=  1000 : I8 = 2.808653e+08 ; CG = 6.625386e+03 ; rapport =   42392.29
+T=  2000 : I8 = 1.610161e+09 ; CG = 6.119172e+04 ; rapport =   26313.38
+T=  5000 : I8 = 1.361692e+10 ; CG = 9.452225e+05 ; rapport =   14406.05
+T= 10000 : I8 = 6.342503e+10 ; CG = 6.610449e+06 ; rapport =    9594.66
+-- exposant effectif d ln I8 / d ln ln T (l'asymptote publique : ln T + 16 en variable) --
+[   25 ->    50] : expo  17.41  contre ln T + 16 =  19.91  ( 87 %)
+[   50 ->   100] : expo  12.33  contre ln T + 16 =  20.61  ( 60 %)
+[  100 ->   200] : expo  17.29  contre ln T + 16 =  21.30  ( 81 %)
+[  200 ->   500] : expo  15.51  contre ln T + 16 =  22.21  ( 70 %)
+[  500 ->  1000] : expo  15.94  contre ln T + 16 =  22.91  ( 70 %)
+[ 1000 ->  2000] : expo  18.26  contre ln T + 16 =  23.60  ( 77 %)
+[ 2000 ->  5000] : expo  18.76  contre ln T + 16 =  24.52  ( 77 %)
+[ 5000 -> 10000] : expo  19.66  contre ln T + 16 =  25.21  ( 78 %)
+temoin gaussien : E[X^8] = 105 exact (8!/(2^4 4!)) ; part E[X^8;X>2.3264]/105 = 0.3985
