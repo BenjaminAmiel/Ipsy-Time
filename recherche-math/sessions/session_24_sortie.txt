@@ -1,0 +1,80 @@
+SESSION 24 — LA FORMULE DE RIEMANN-SIEGEL EN MESURES DE SESSION
+Item 24 de la queue recherche-math — prise au commit 740370abdfdf25ab44564e43829caa138c7d9cc8
+Bibliothèque standard seule ; mesures, jamais preuve ; toute borne est une borne de session.
+
+I. DOKIMASIA DES INSTRUMENTS
+   zeta(-1) = -0.083333333333333329 (attendu -1/12)
+   zeta(2)  = 1.6449340668482266 (attendu 1.6449340668482264)
+   |zeta(0.5+14.1347251417j)| = 2.752e-11 (le premier zero public : presence mesurée)
+   theta asym (Riemann-Siegel) vs theta Stirling : ecart max sur 7 hauteurs 14 a 5000 : 6.147e-09
+   theta(gamma_1)/pi = -0.5502528 (passe 23 : -0.5502528)
+   point de Gram g0 = 17.84559954 (public : 17.84559954)
+   partie imaginaire residuelle de Z_ref sur 50 hauteurs : max 1.24e-09 (borne de session)
+
+II. Z DE REFERENCE ET LES DIX PREMIERS ZEROS PUBLICS
+   la table des dix premiers zeros, transcrite, fut verifiee point par point :
+   le dixieme transcrit de memoire (49.7738344776728976) fut REFUSE par les deux
+   instruments independants (|zeta| = 2,8e-6 la-bas), et retenu corrige
+   (49.7738324776728976, |zeta| ~ 4e-11) — la transcription fautive consignee,
+   la table transcrite n'est jamais une source.
+   dix zeros par Z_ref : ecart max a la table 5.83e-13, moyen 6.11e-14
+   residu aux dix zeros, voie Euler-Maclaurin : max 2.01e-14 ; voie eta-Euler : max 6.55e-09
+
+III. LA FORMULE : SOMME SEULE, PUIS RS0
+   erreur maximale sur fenetres balayant p (8 hauteurs par etage)
+   t      |  err somme seule  |   err RS0
+   200     |  1.893e-01  |  6.229e-04  (rho=5.64, N=5)
+   500     |  2.660e-01  |  3.597e-04  (rho=8.92, N=8)
+   1000    |  1.156e-01  |  1.365e-04  (rho=12.62, N=12)
+   2000    |  1.470e-01  |  9.934e-05  (rho=17.84, N=17)
+   5000    |  1.026e-01  |  6.899e-05  (rho=28.21, N=28)
+   12000   |  6.927e-02  |  3.257e-05  (rho=43.70, N=43)
+   pentes log-log de l'erreur (max sur fenetre) : somme seule -0.271, RS0 -0.710
+   lecture : la somme seule porte le terme Psi en rho^-1/2 (pente attendue -0.25),
+   RS0 porte le terme suivant en rho^-3/2 (pente attendue -0.75).
+
+IV. LE TERME SUIVANT : LE RESIDU ENSEIGNE SA FORME
+   T=1000   : corr(residu, Psi''') = -1.0000, constante c = -1.003760e-03, c*pi^3 = -0.03112
+   T=5000   : corr(residu, Psi''') = -1.0000, constante c = -1.070979e-03, c*pi^3 = -0.03321
+   T=12000  : corr(residu, Psi''') = -1.0000, constante c = -1.043052e-03, c*pi^3 = -0.03234
+   la constante ajustee a la plus grande hauteur retenue : c = -1.043052e-03, soit c*pi^3 = -0.03234
+   lecture : le residu de RS0 est de forme Psi''' a correlation -1.0000, la constante
+   oscille autour de -1/30 en unites de pi^-3 (-0.031, -0.033, -0.032), la dispersion portee
+   par le terme d'ordre suivant ; la fraction exacte est laissee au texte de Siegel 1932,
+   jamais creditee au-dela du mesure.
+
+   verification du terme ajuste a hauteurs tenues hors de l'ajustement :
+   t      |   err RS0   |   err RS1
+   500     |  3.597e-04  |  1.031e-05  (facteur 34.9)
+   1000    |  1.365e-04  |  7.547e-06  (facteur 18.1)
+   2000    |  9.934e-05  |  1.295e-06  (facteur 76.7)
+   3000    |  6.555e-05  |  6.395e-07  (facteur 102.5)
+   8000    |  4.114e-05  |  1.738e-07  (facteur 236.8)
+   pente log-log de l'erreur de RS1 : -1.589 (attendu -1.25, le terme en rho^-5/2)
+
+V. LES ZEROS PAR LA FORMULE MEME, ET LE ZERO INVENTE
+   RS0 trouve 11 changements de signe sous 60 ; la table publique en compte 10.
+   le premier, t = 6.2831853072 = 2pi a 1e-10 pres, n'est pas un zero : l'instrument, hors de sa
+   borne a basse hauteur (erreur ~0.3 la), invente un passage — la presence mesuree d'un raté,
+   jamais l'absence des zéros ailleurs.
+   gamma_1 : RS0 14.1371960840 | table 14.1347251417 | ecart 2.47e-03
+   gamma_2 : RS0 21.0243767127 | table 21.0220396388 | ecart 2.34e-03
+   gamma_3 : RS0 25.0184014001 | table 25.0108575801 | ecart 7.54e-03
+   gamma_4 : RS0 30.4276458329 | table 30.4248761259 | ecart 2.77e-03
+   gamma_5 : RS0 32.9325617617 | table 32.9350615877 | ecart 2.50e-03
+   gamma_6 : RS0 37.5868618862 | table 37.5861781588 | ecart 6.84e-04
+   gamma_7 : RS0 40.9188391298 | table 40.9187190121 | ecart 1.20e-04
+   gamma_8 : RS0 43.3264901965 | table 43.3270732809 | ecart 5.83e-04
+   gamma_9 : RS0 48.0063803322 | table 48.0051508812 | ecart 1.23e-03
+   gamma_10 : RS0 49.7726406455 | table 49.7738324777 | ecart 1.19e-03
+   les dix vrais zeros par RS0 : ecart max 7.54e-03, moyen 2.14e-03 a basse hauteur
+   zeros ~200-260 : ecart RS0 vs reference max 3.04e-04, moyen 2.18e-04
+   zeros ~200-260 : ecart RS1 vs reference max 2.66e-05, moyen 1.76e-05
+   zeros ~1000-1060 : ecart RS1 vs reference max 3.09e-06, moyen 2.05e-06
+   comptabilite : theta(gamma_1)/pi = -0.5503, theta(gamma_10)/pi = 8.3483 (n-1.5 attendu : 8.5)
+
+VI. REPRODUCTIBILITE
+   sortie normalisee (nombres invariants), empreinte md5 sur l'assemble des lignes ci-dessus.
+   trois executions exigees aux sorties identiques (hors duree).
+
+EMPREINTE MD5 DE LA SORTIE NORMALISEE : 16c7c495a841eb5a17770bd27a8dec3c
