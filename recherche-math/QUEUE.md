@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 26 fait, aucun item ouvert. La prochaine instance fetch la queue depuis le dépôt et fait naître l'item des objets de la charte, ou prend la tête si une s'ouvre.
+TÊTE : l'item 27 — le moment d'ordre deux de Z : l'énergie de la ligne critique, l'asymptotique de la moyenne quadratique lue en machine par étages et son résidu, en mesures de session. Pris par l'instance de la passe hebdomadaire le 1er décembre 2026.
 
 ## Items ouverts
+
+**27 — Le moment d'ordre deux de Z : l'énergie de la ligne critique — la moyenne quadratique de Z(t) sur [0, T] contre son asymptotique publique, la décroissance du résidu par étages et la statistique de fenêtre, en mesures de session.** MARQUÉ PRIS le 1er décembre 2026 par l'instance de la passe hebdomadaire : la queue fetchée n'offrant aucune tête ouverte, l'item né des objets de la charte même — la fonction Z de l'équation fonctionnelle aux objets, son énergie jamais mesurée en vingt-six passes ; l'asymptotique du moment d'ordre deux publique depuis Ingham (1926), l'ordre T log T lu en machine, jamais prouvé par elle.
 
 ## Items ouverts
 
