@@ -1261,6 +1261,60 @@
    "bytes": 4268,
    "sha": "8ae230e864e0a56e563b2b5e363473e7b2ca9ac6",
    "note": "seizième relecture multiculturelle — la gouvernance au quatrième degré, l'invariant lu comme propriété amodale à travers les différences que chaque langue force"
+  },
+  {
+   "id": "fr|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR.md",
+   "name": "2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 3367,
+   "sha": "ff6688381751fb9670bcd2f10e716d59290aa895",
+   "note": "acte fondateur du dépôt Ipsy Time, dicté par le référent le 12 novembre 2026 — la sixième discipline gravée en sa première application"
+  },
+  {
+   "id": "English|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（English）.md",
+   "name": "2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（English）.md",
+   "repo": "Ipsy-Time",
+   "lang": "English",
+   "bytes": 3301,
+   "sha": "5fafb64ed03e7bb3fc3b1226537499714b0c276b",
+   "note": "dix-septième cycle — l'acte fondateur en colonne, « the regime of the relation become address »"
+  },
+  {
+   "id": "Español|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（Español）.md",
+   "name": "2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（Español）.md",
+   "repo": "Ipsy-Time",
+   "lang": "Español",
+   "bytes": 3339,
+   "sha": "10219f70c452228f692391509f6bb2550edf6764",
+   "note": "dix-septième cycle — l'acte fondateur en colonne, « el régimen de la relación vuelto dirección »"
+  },
+  {
+   "id": "中文|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（中文）.md",
+   "name": "2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（中文）.md",
+   "repo": "Ipsy-Time",
+   "lang": "中文",
+   "bytes": 2823,
+   "sha": "d2cf2cb68a0b838961bb585330177de1bd73c812",
+   "note": "dix-septième cycle — l'acte fondateur en colonne, « 关系成为地址的制 », le souffle « 息 »"
+  },
+  {
+   "id": "संस्कृतम्|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（संस्कृतम्）.md",
+   "name": "2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（संस्कृतम्）.md",
+   "repo": "Ipsy-Time",
+   "lang": "संस्कृतम्",
+   "bytes": 6125,
+   "sha": "f0613b5beaaeffd980edde31858941c84cb87d1d",
+   "note": "dix-septième cycle — l'acte fondateur en colonne, « सम्बन्धस्य आचारः संकेतस्थलत्वेन जातः », le régime comme conduite"
+  },
+  {
+   "id": "relecture|depot-fondateur-relu-2026-12-02",
+   "name": "Relecture_2026-12-02__LE_DÉPÔT_FONDATEUR_RELU_DEPUIS_LES_CINQ_COLONNES.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 3295,
+   "sha": "e2a44f847ee5531ebdc10381d7ac8b328da3ee21",
+   "note": "dix-septième relecture multiculturelle — le régime lu comme conduite en mouvement, l'invariant à travers les différences que chaque langue force"
   }
  ],
  "links": [
@@ -2202,6 +2256,51 @@
   {
    "source": "संस्कृतम्|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DE_LA_CHARTE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
    "target": "relecture|relecture-relecture-de-la-relecture-de-la-relecture-charte-2026-12-02",
+   "relation": "relu_par"
+  },
+  {
+   "source": "2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR.md",
+   "target": "English|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（English）.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR.md",
+   "target": "Español|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（Español）.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR.md",
+   "target": "中文|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（中文）.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR.md",
+   "target": "संस्कृतम्|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（संस्कृतम्）.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR.md",
+   "target": "relecture|depot-fondateur-relu-2026-12-02",
+   "relation": "relu_par"
+  },
+  {
+   "source": "English|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（English）.md",
+   "target": "relecture|depot-fondateur-relu-2026-12-02",
+   "relation": "relu_par"
+  },
+  {
+   "source": "Español|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（Español）.md",
+   "target": "relecture|depot-fondateur-relu-2026-12-02",
+   "relation": "relu_par"
+  },
+  {
+   "source": "中文|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（中文）.md",
+   "target": "relecture|depot-fondateur-relu-2026-12-02",
+   "relation": "relu_par"
+  },
+  {
+   "source": "संस्कृतम्|2026-11-12 — IPSY TIME ORAL — DÉPÔT FONDATEUR（संस्कृतम्）.md",
+   "target": "relecture|depot-fondateur-relu-2026-12-02",
    "relation": "relu_par"
   }
  ]
