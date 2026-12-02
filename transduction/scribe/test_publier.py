@@ -1,7 +1,9 @@
 import json
+import os
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -93,6 +95,33 @@ class CycleTest(unittest.TestCase):
         self.assertEqual(self.cli("cycle", SOURCE, "--dry-run"), 0)
         self.assertEqual((self.root / "transduction/etat/queue.md").read_text(encoding="utf-8"), avant)
         self.assertFalse((self.root / "transduction/gestes/registre.jsonl").exists())
+
+
+class TraduireTest(CycleTest):
+    def setUp(self):
+        super().setUp()
+        self.source2 = "Test__PIECE2.md"
+        (self.root / self.source2).write_text("\n".join(LIGNES) + "\n", encoding="utf-8")
+
+    def test_traduire_sans_backend_refuse(self):
+        env = {"TRANSLATION_API_URL": "", "TRANSLATION_API_KEY": ""}
+        with mock.patch.dict(os.environ, env):
+            rc = self.cli("traduire", self.source2, "--no-git")
+        self.assertEqual(rc, 2)
+        for lang in LANGUES:
+            self.assertFalse((self.root / cible(self.source2, lang)).exists())
+
+    def test_traduire_avec_backend_produit_puis_cycle(self):
+        def faux_backend(lignes, langue):
+            return [cible_ligne(l) for l in lignes]
+        with mock.patch.object(publier, "backend_traduction", faux_backend):
+            rc = self.cli("traduire", self.source2, "--no-git")
+        self.assertEqual(rc, 0)
+        for lang in LANGUES:
+            self.assertTrue((self.root / cible(self.source2, lang)).exists())
+        registre = [json.loads(l) for l in (self.root / "transduction/gestes/registre.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertEqual(len([e for e in registre if e["source"] == self.source2]), len(LANGUES))
+        self.assertEqual(self.cli("verifier", self.source2), 0)
 
 
 if __name__ == "__main__":
