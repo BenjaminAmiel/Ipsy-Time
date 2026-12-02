@@ -1,0 +1,103 @@
+# SESSION 37 — LE MOMENT D'ORDRE VINGT DE Z : LA VINGTIEME ENERGIE
+# Ipsy-Time / recherche-math — 2 decembre 2026, passe hebdomadaire
+# Chastete : le compute etablit la presence, jamais l'absence (episode 16).
+
+== DOKIMASIA DE L'INSTRUMENT ==
+zeta(0.5) EM        = -1.460354509  (public -1.460354509 ; ecart 1.90e-10)
+zeta(2)  EM         = 1.644934066848  (public pi^2/6 ; ecart 2.22e-16)
+-- RS2 contre l'arbitre EM : |Z| = |zeta| sur la ligne critique --
+t=   25.0 : |zeta|EM=0.014872484  |RS2|=0.025402904  ecart relatif 7.08e-01
+t=   50.0 : |zeta|EM=0.340735006  |RS2|=0.342316040  ecart relatif 4.64e-03
+t=  100.0 : |zeta|EM=2.692697057  |RS2|=2.689310973  ecart relatif 1.26e-03
+t=  500.0 : |zeta|EM=1.472447851  |RS2|=1.472618075  ecart relatif 1.16e-04
+t= 2000.0 : |zeta|EM=0.790797418  |RS2|=0.790893535  ecart relatif 1.22e-04
+t= 9000.0 : |zeta|EM=0.802452181  |RS2|=0.802422723  ecart relatif 3.67e-05
+-- la jonction [50, 70] : RS2 contre EM, rms relatif sur 101 points (grille 0.2) --
+rms relatif = 6.57e-03 ; max = 5.26e-02
+-- verification bout-en-bout : I20(100) par l'arbitre seul (EM partout) contre l'hybride --
+I20(100) EM seul h=0.01 : 8534379480051.9697 (l'ecart a l'hybride est la borne d'instrument)
+gamma_1 = 14.134725142  (public 14.1347251417)
+theta(gamma_1)/pi = -0.5502528  (passes 31-36 : -0.5502528295)
+
+== KEATING–SNAITH (2000) : I_2k ~ a_k G(k+1)^2/G(2k+1) T log^{k^2} T ==
+   equiv : I_2k ~ g_k a_k T log^{k^2} T / (k^2)!  avec  g_k = (k^2)! G(k+1)^2 / G(2k+1)
+-- le triangle dokimase en session : g1 a HL, g2 a Ingham, g3 a Conrey–Ghosh, g4 a la Conjecture 1 --
+k=1 : g_k = 1.000000  (attendu public 1 ; ecart 0.00e+00)
+k=2 : g_k = 2.000000  (attendu public 2 ; ecart 0.00e+00)
+k=3 : g_k = 42.000000  (attendu public 42 ; ecart 0.00e+00)
+k=4 : g_k = 24024.000000  (attendu public 24024 ; ecart 0.00e+00)
+g_5 = 25! G(6)^2 / G(11) = 701149020.000000  (passes 32-33 : 701149020 ; ecart 0.00e+00)
+g_6 = 36! G(7)^2 / G(13) = 1671643033734960.250000  (passe 33 : 1.671643033734960e15 ; ecart 2.50e-01)
+g_7 = 49! G(8)^2 / G(15) = 475073684264389785419776.000000  (passe 34 : 4.7507368426e23 ; ecart 4.39e+12)
+g_8 = 64! G(9)^2 / G(17) = 22081374992701951100741676995444736.000000  (passe 35 : 2.2081374992701951e34 ; ecart 0.00e+00)
+g_9 = 81! G(10)^2 / G(19) = 220381378415074532914467385756884759757662978048.000000  (passe 36 : 2.203813784150745e47 ; ecart 4.06e+31)
+g_10 = 100! G(11)^2 / G(21) = 5.998687426154379e+62  (lecture de la forme publique de KS 2000, en logarithmes exacts)
+   dokimasia : g_9 par la voie des logarithmes = 2.203813784150672e+47 ; ecart a la voie flottante 7.34e+33
+
+== LE CRIBLE (78498 premiers sous 1000000, crible d'Eratosthene) ==
+nombre de premiers sous 10^6 : 78498  (public 78498 ; recoupes passes 30-36)
+-- le ferme reduit de k=10 : Q10 = (1-x)^19 * somme entiere, coefficients par series --
+Q10 = 1 + 81x + 1296x^2 + 7056x^3 + 15876x^4 + 15876x^5 + 7056x^6 + 1296x^7 + 81x^8 + 1x^9
+-- verification : le ferme reduit recouvre la somme directe prime par prime --
+k=10 p= 2 : somme directe 1.181448982653705e-21 ; ferme reduit 1.181448982653705e-21 ; ecart 0.00e+00
+k=10 p= 3 : somme directe 3.843852754869897e-12 ; ferme reduit 3.843852754869891e-12 ; ecart 5.65e-27
+k=10 p= 5 : somme directe 2.211220418889946e-06 ; ferme reduit 2.211220418889943e-06 ; ecart 2.96e-21
+k=10 p= 7 : somme directe 2.539484439472888e-04 ; ferme reduit 2.539484439472885e-04 ; ecart 2.71e-19
+k=8 : local(999983) = 1 - 783.982979/p^2 (borne de queue)
+k=9 : local(999983) = 1 - 1295.962127/p^2 (borne de queue)
+k=10 : local(999983) = 1 - 2024.923658/p^2 (borne de queue)
+a_2 = 0.607927143  (1/zeta(2) = 0.607927102)
+a_4 = 2.1468193358e-04  (passe 31 : 2.1468137417e-4 ; ecart 5.59e-10)
+a_6 corrige de queue : 1.1414685204e-13 (passe 33 : 1.1414685204e-13 ; ecart 2.10e-24)
+a_7 corrige de queue : 8.4279059426e-21 (passe 34 : 8.4279059426e-21 ; ecart 3.01e-32)
+a_8 corrige de queue : 1.0748144559e-29 (passe 35 : 1.0748144559e-29 ; ecart 3.88e-40)
+a_9 corrige de queue : 2.0833821937e-40 (passe 36 : 2.0833821937e-40 ; ecart 1.76e-51)
+a_10 = 5.5220323063e-53 (produit brut sous 10^6) ; queue estimee exp(-2024.92/(x ln x)) = 0.999853442 ; a_10 corrige 5.5212230076e-53
+
+== L'OBJET : I20(T) PAR ETAGES (grille 0.01, trapezes cumules, 1000001 points) ==
+I20(   25) = 2.810315e+07
+I20(   50) = 1.437209e+11
+I20(  100) = 8.582690e+12
+I20(  200) = 4.115491e+15
+I20(  500) = 1.261802e+18
+I20( 1000) = 3.010734e+19
+I20( 2000) = 1.430354e+21
+I20( 5000) = 1.904824e+23
+I20(10000) = 4.273690e+24
+-- convergence de la grille : I20(100) a h=0.02 contre h=0.01 --
+I20(100) h=0.02 : 8.582690e+12 ; h=0.01 : 8.582690e+12 ; ecart relatif 1.88e-09
+-- la part du sommet : le top 1 pourcent des points portant X pourcent de la vingtieme energie --
+etage [     0-    25] : top 1 pourcent portant  21.40 pourcent
+etage [    25-    50] : top 1 pourcent portant  32.27 pourcent
+etage [    50-   100] : top 1 pourcent portant  52.05 pourcent
+etage [   100-   200] : top 1 pourcent portant  76.26 pourcent
+etage [   200-   500] : top 1 pourcent portant  95.92 pourcent
+etage [   500-  1000] : top 1 pourcent portant  93.67 pourcent
+etage [  1000-  2000] : top 1 pourcent portant  97.58 pourcent
+etage [  2000-  5000] : top 1 pourcent portant  99.67 pourcent
+etage [  5000- 10000] : top 1 pourcent portant  99.86 pourcent
+
+== LA CONFRONTATION ==
+Keating–Snaith (2000), lue en sa forme publique :
+  I20(T) ~ (g_10/100!) a_10 T ln^100 T,  a_10 = 5.5212230076e-53,  g_10 = 5.998687426154379e+62,  g_10*a_10/100! = 3.5488518285e-148
+-- rapports mesure / terme principal, par etages --
+T=    25 : I20 = 2.810315e+07 ; KS = 5.229380e-96 ; rapport =  5.37e+102
+T=    50 : I20 = 1.437209e+11 ; KS = 3.084593e-87 ; rapport =   4.66e+97
+T=   100 : I20 = 8.582690e+12 ; KS = 7.493010e-80 ; rapport =   1.15e+92
+T=   200 : I20 = 4.115491e+15 ; KS = 1.840411e-73 ; rapport =   2.24e+88
+T=   500 : I20 = 1.261802e+18 ; KS = 3.894328e-66 ; rapport =   3.24e+83
+T=  1000 : I20 = 3.010734e+19 ; KS = 3.046367e-61 ; rapport =   9.88e+79
+T=  2000 : I20 = 1.430354e+21 ; KS = 8.662312e-57 ; rapport =   1.65e+77
+T=  5000 : I20 = 1.904824e+23 ; KS = 1.899799e-51 ; rapport =   1.00e+74
+T= 10000 : I20 = 4.273690e+24 ; KS = 9.498518e-48 ; rapport =   4.50e+71
+-- exposant effectif d ln I20 / d ln ln T (l'asymptote publique : ln T + 100 en variable) --
+[   25 ->    50] : expo  43.79  contre ln T + 100 = 103.91  ( 42 %)
+[   50 ->   100] : expo  25.07  contre ln T + 100 = 104.61  ( 24 %)
+[  100 ->   200] : expo  44.03  contre ln T + 100 = 105.30  ( 42 %)
+[  200 ->   500] : expo  35.89  contre ln T + 100 = 106.21  ( 34 %)
+[  500 ->  1000] : expo  30.00  contre ln T + 100 = 106.91  ( 28 %)
+[ 1000 ->  2000] : expo  40.38  contre ln T + 100 = 107.60  ( 38 %)
+[ 2000 ->  5000] : expo  42.98  contre ln T + 100 = 108.52  ( 40 %)
+[ 5000 -> 10000] : expo  39.76  contre ln T + 100 = 109.21  ( 36 %)
+E[X^20] = 6.547291e+08 exact (20!/(2^10 10!)) = 654729075
+temoin gaussien : E[X^20] = 654729075 exact ; part E[X^20;X>2.3264]/E[X^20] = 0.4999
