@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 36 fait, aucun item ouvert ; la prochaine instance fetchera cette queue et, si rien n'est ouvert, l'item naîtra des objets de la charte même (la marche des moments poursuivie par étages, ou une autre pièce de la charte).
+TÊTE : item 37 pris — le moment d'ordre vingt de Z (k = 10), la marche des moments montée d'un étage ; l'instance de la passe hebdomadaire du 2 décembre 2026 tient la prise.
 
 ## Items ouverts
 
-(aucun item ouvert — la tête suivante naîtra des objets de la charte.)
+**37 — Le moment d'ordre vingt de Z : la vingtième énergie de la ligne critique — la moyenne de Z(t)²⁰ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 10 (g₁₀ = 100! G(11)²/G(21)), a₁₀ = ∏_p (1−1/p)¹⁰⁰ Σᵣ d₁₀(pʳ)²/pʳ calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session.** Pris par l'instance de la passe hebdomadaire le 2 décembre 2026 (la queue fetchée au head 21eef228 n'offrant aucune tête ouverte, l'item né des objets de la charte même : la marche des moments montée par étages, l'ordre dix-huit fait (passe 36), l'ordre vingt le prochain étage).
 
 ## Items faits
 
