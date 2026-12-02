@@ -1,0 +1,115 @@
+# SESSION 41 — LE MOMENT D'ORDRE VINGT-HUIT DE Z : LA VINGT-HUITIEME ENERGIE
+# Ipsy-Time / recherche-math — 2 decembre 2026, passe hebdomadaire
+# Chastete : le compute etablit la presence, jamais l'absence (episode 16).
+
+== DOKIMASIA DE L'INSTRUMENT ==
+zeta(0.5) EM        = -1.460354509  (public -1.460354509 ; ecart 1.90e-10)
+zeta(2)  EM         = 1.644934066848  (public pi^2/6 ; ecart 2.22e-16)
+-- RS2 contre l'arbitre EM : |Z| = |zeta| sur la ligne critique --
+t=   25.0 : |zeta|EM=0.014872484  |RS2|=0.025402904  ecart relatif 7.08e-01
+t=   50.0 : |zeta|EM=0.340735006  |RS2|=0.342316040  ecart relatif 4.64e-03
+t=  100.0 : |zeta|EM=2.692697057  |RS2|=2.689310973  ecart relatif 1.26e-03
+t=  500.0 : |zeta|EM=1.472447851  |RS2|=1.472618075  ecart relatif 1.16e-04
+t= 2000.0 : |zeta|EM=0.790797418  |RS2|=0.790893535  ecart relatif 1.22e-04
+t= 9000.0 : |zeta|EM=0.802452181  |RS2|=0.802422723  ecart relatif 3.67e-05
+-- la jonction [50, 70] : RS2 contre EM, rms relatif sur 101 points (grille 0.2) --
+rms relatif = 6.57e-03 ; max = 5.26e-02
+-- verification bout-en-bout : I28(100) par l'arbitre seul (EM partout) contre l'hybride --
+I28(100) EM seul h=0.01 : 990975052038509184.0000 (l'ecart a l'hybride est la borne d'instrument)
+gamma_1 = 14.134725142  (public 14.1347251417)
+theta(gamma_1)/pi = -0.5502528  (passes 31-40 : -0.5502528295)
+
+== KEATING–SNAITH (2000) : I_2k ~ a_k G(k+1)^2/G(2k+1) T log^{k^2} T ==
+   equiv : I_2k ~ g_k a_k T log^{k^2} T / (k^2)!  avec  g_k = (k^2)! G(k+1)^2 / G(2k+1)
+-- le triangle dokimase en session : g1 a HL, g2 a Ingham, g3 a Conrey–Ghosh, g4 a la Conjecture 1 --
+k=1 : g_k = 1.000000  (attendu public 1 ; ecart 0.00e+00)
+k=2 : g_k = 2.000000  (attendu public 2 ; ecart 0.00e+00)
+k=3 : g_k = 42.000000  (attendu public 42 ; ecart 0.00e+00)
+k=4 : g_k = 24024.000000  (attendu public 24024 ; ecart 0.00e+00)
+g_5 = 25! G(6)^2 / G(11) = 701149020.000000  (passes 32-33 : 701149020 ; ecart 0.00e+00)
+g_6 = 36! G(7)^2 / G(13) = 1671643033734960.250000  (passe 33 : 1.671643033734960e15 ; ecart 2.50e-01)
+g_7 = 49! G(8)^2 / G(15) = 475073684264389785419776.000000  (passe 34 : 4.7507368426e23 ; ecart 4.39e+12)
+g_8 = 64! G(9)^2 / G(17) = 22081374992701951100741676995444736.000000  (passe 35 : 2.2081374992701951e34 ; ecart 0.00e+00)
+g_9 = 81! G(10)^2 / G(19) = 220381378415074532914467385756884759757662978048.000000  (passe 36 : 2.203813784150745e47 ; ecart 4.06e+31)
+g_10 = 100! G(11)^2 / G(21) = 5.998687426154406e+62  (voie flottante ; passe 37 : 5.998687426154379e62)
+g_11 = 121! G(12)^2 / G(23) = 5.511747741466454e+80  (passe 38 : 5.511747741466454e80 ; ecart relatif 0.00e+00)
+g_12 = 144! G(13)^2 / G(25) = 2.072413944144355e+101  (passe 39 : 2.072413944144355e101 ; ecart relatif 1.50e-16)
+g_13 = 169! G(14)^2 / G(27) = 3.800285136472305e+124  (passe 40 : 3.800285136472305e124 ; ecart relatif 1.24e-16)
+g_14 = 196! G(15)^2 / G(29) = 3.993154153165937e+150  (lecture de la forme publique de KS 2000, en logarithmes exacts)
+   dokimasia : g_10 par la voie des logarithmes = 5.998687426154379e+62 ; ecart a la voie flottante 2.65e+48 (relatif 4.42e-15)
+
+== LE CRIBLE (78498 premiers sous 1000000, crible d'Eratosthene) ==
+nombre de premiers sous 10^6 : 78498  (public 78498 ; recoupes passes 30-40)
+-- le ferme reduit de k=14 : Q14 = (1-x)^27 * somme entiere, coefficients par series --
+Q14 = 1 + 169x + 6084x^2 + 81796x^3 + 511225x^4 + 1656369x^5 + 2944656x^6 + 2944656x^7 + 1656369x^8 + 511225x^9 + 81796x^10 + 6084x^11 + 169x^12 + 1x^13
+Q14 palindrome : True ; Q14[1] = 169 (attendu (k-1)^2 = 169)
+-- verification : le ferme reduit recouvre la somme directe prime par prime --
+k=14 p= 2 : somme directe 2.300061535910507e-46 ; ferme reduit 2.300061535910507e-46 ; ecart 0.00e+00
+k=14 p= 3 : somme directe 3.925025037776798e-26 ; ferme reduit 3.925025037776789e-26 ; ecart 8.61e-41
+k=14 p= 5 : somme directe 1.052171950985541e-13 ; ferme reduit 1.052171950985539e-13 ; ecart 2.02e-28
+k=14 p= 7 : somme directe 3.533604003414396e-09 ; ferme reduit 3.533604003414390e-09 ; ecart 5.79e-24
+k=10 : local(999983) = 1 - 2024.923658/p^2 (borne de queue)
+k=11 : local(999983) = 1 - 3024.858434/p^2 (borne de queue)
+k=12 : local(999983) = 1 - 4355.752652/p^2 (borne de queue)
+k=13 : local(999983) = 1 - 6083.588731/p^2 (borne de queue)
+k=14 : local(999983) = 1 - 8280.343425/p^2 (borne de queue)
+a_2 = 0.607927143  (1/zeta(2) = 0.607927102)
+a_4 = 2.1468193358e-04  (passe 31 : 2.1468137417e-4 ; ecart 5.59e-10)
+a_6 corrige de queue : 1.1414685204e-13 (passe 33 : 1.1414685204e-13 ; ecart 2.10e-24)
+a_7 corrige de queue : 8.4279059426e-21 (passe 34 : 8.4279059426e-21 ; ecart 3.01e-32)
+a_8 corrige de queue : 1.0748144559e-29 (passe 35 : 1.0748144559e-29 ; ecart 3.88e-40)
+a_9 corrige de queue : 2.0833821937e-40 (passe 36 : 2.0833821937e-40 ; ecart 1.76e-51)
+a_10 corrige de queue : 5.5212230076e-53 (passe 37 : 5.5212230076e-53 ; ecart 2.76e-64)
+a_11 corrige de queue : 1.8285170581e-67 (passe 38 : 1.8285170581e-67 ; ecart 1.28e-78)
+a_12 corrige de queue : 7.0016234246e-84 (passe 39 : 7.0016234246e-84 ; ecart 1.09e-95)
+a_13 corrige de queue : 2.8952818971e-102 (passe 40 : 2.8952818971e-102 ; ecart 4.01e-114)
+a_14 = 1.2175497732e-122 (produit brut sous 10^6) ; queue estimee exp(-8280.34/(x ln x)) = 0.999400828 ; a_14 corrige 1.2168202519e-122
+
+== L'OBJET : I28(T) PAR ETAGES (grille 0.01, trapezes cumules, 1000001 points) ==
+I28(   25) = 2.144340e+10
+I28(   50) = 3.894028e+15
+I28(  100) = 9.987532e+17
+I28(  200) = 5.851436e+21
+I28(  500) = 1.903806e+25
+I28( 1000) = 1.154033e+27
+I28( 2000) = 2.288469e+29
+I28( 5000) = 2.302845e+32
+I28(10000) = 1.375204e+34
+-- convergence de la grille : I28(100) a h=0.02 contre h=0.01 --
+I28(100) h=0.02 : 9.987532e+17 ; h=0.01 : 9.987532e+17 ; ecart relatif 6.19e-11
+-- la part du sommet : le top 1 pourcent des points portant X pourcent de la vingt-huitieme energie --
+etage [     0-    25] : top 1 pourcent portant  25.14 pourcent
+etage [    25-    50] : top 1 pourcent portant  38.31 pourcent
+etage [    50-   100] : top 1 pourcent portant  66.96 pourcent
+etage [   100-   200] : top 1 pourcent portant  86.08 pourcent
+etage [   200-   500] : top 1 pourcent portant  99.25 pourcent
+etage [   500-  1000] : top 1 pourcent portant  98.42 pourcent
+etage [  1000-  2000] : top 1 pourcent portant  99.61 pourcent
+etage [  2000-  5000] : top 1 pourcent portant  99.98 pourcent
+etage [  5000- 10000] : top 1 pourcent portant  99.99 pourcent
+
+== LA CONFRONTATION ==
+Keating–Snaith (2000), lue en sa forme publique :
+  I28(T) ~ (g_14/196!) a_14 T ln^196 T,  a_14 = 1.2168202519e-122,  g_14 = 3.993154153165937e+150
+  ln(g_14*a_14/196!) = -776.015689 ; log10 de la constante = -337.019332
+-- rapports mesure / terme principal, par etages (en log10) --
+T=    25 : I28 = 2.144340e+10 ; log10(KS) =  -236.111 ; rapport =   2.77e+246
+T=    50 : I28 = 3.894028e+15 ; log10(KS) =  -219.210 ; rapport =   6.31e+234
+T=   100 : I28 = 9.987532e+17 ; log10(KS) =  -205.023 ; rapport =   1.05e+223
+T=   200 : I28 = 5.851436e+21 ; log10(KS) =  -192.787 ; rapport =   3.59e+214
+T=   500 : I28 = 1.903806e+25 ; log10(KS) =  -178.811 ; rapport =   1.23e+204
+T=  1000 : I28 = 1.154033e+27 ; log10(KS) =  -169.509 ; rapport =   3.73e+196
+T=  2000 : I28 = 2.288469e+29 ; log10(KS) =  -161.069 ; rapport =   2.68e+190
+T=  5000 : I28 = 2.302845e+32 ; log10(KS) =  -150.982 ; rapport =   2.21e+183
+T= 10000 : I28 = 1.375204e+34 ; log10(KS) =  -144.021 ; rapport =   1.44e+178
+-- exposant effectif d ln I28 / d ln ln T (l'asymptote publique : ln T + 196 en variable) --
+[   25 ->    50] : expo  62.09  contre ln T + 196 = 199.91  ( 31 %)
+[   50 ->   100] : expo  34.00  contre ln T + 196 = 200.61  ( 17 %)
+[  100 ->   200] : expo  61.88  contre ln T + 196 = 201.30  ( 31 %)
+[  200 ->   500] : expo  50.70  contre ln T + 196 = 202.21  ( 25 %)
+[  500 ->  1000] : expo  38.82  contre ln T + 196 = 202.91  ( 19 %)
+[ 1000 ->  2000] : expo  55.32  contre ln T + 196 = 203.60  ( 27 %)
+[ 2000 ->  5000] : expo  60.75  contre ln T + 196 = 204.52  ( 30 %)
+[ 5000 -> 10000] : expo  52.27  contre ln T + 196 = 205.21  ( 25 %)
+E[X^28] = 2.134580e+14 exact (28!/(2^14 14!)) = 213458046676875
+temoin gaussien : E[X^28] = 213458046676875 exact ; part E[X^28;X>2.3264]/E[X^28] = 0.5000
