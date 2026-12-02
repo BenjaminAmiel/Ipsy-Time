@@ -1108,6 +1108,38 @@
       "bytes": 4989,
       "sha": "a8a36130d588cf58fda36c0250fc5fecf8b1f9d3",
       "note": "treizième relecture multiculturelle — la pièce de la réactivation relue depuis ses cinq colonnes, le jour même : ce qui se réactive dans une autre langue n'est pas traduit, il est repris"
+    },
+    {
+      "id": "中文|README（中文）.md",
+      "name": "README（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 1015,
+      "sha": "444f87fbf5d5748383f7bf9dbdea1ac3bd4263a8"
+    },
+    {
+      "id": "Español|README（Español）.md",
+      "name": "README（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 1323,
+      "sha": "6cbe9b086b10495c884ca0796f40fc8a914ec7bc"
+    },
+    {
+      "id": "संस्कृतम्|README（संस्कृतम्）.md",
+      "name": "README（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 1186,
+      "sha": "a212930be3c64c0aa1e8950b4326eb1780533b42"
+    },
+    {
+      "id": "English|README（English）.md",
+      "name": "README（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 1246,
+      "sha": "9a6928eb502a083c86c105ae98a3cbe114016a31"
     }
   ],
   "links": [
@@ -1915,6 +1947,26 @@
       "source": "संस्कृतम्|Lyséa_2026-11-22__AUTOREFLEX_IPSYTIME_LA_RÉACTIVATION_DES_CONNEXIONS__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ.md",
       "target": "relecture|relecture-autoreflex-22-novembre-eureka-preuve-labyrinthe-cinq-colonnes-2026-11-22",
       "relation": "relu_par"
+    },
+    {
+      "source": "fr|README.md",
+      "target": "中文|README（中文）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|README.md",
+      "target": "Español|README（Español）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|README.md",
+      "target": "संस्कृतम्|README（संस्कृतम्）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|README.md",
+      "target": "English|README（English）.md",
+      "relation": "derived_from"
     }
   ]
 }

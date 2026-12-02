@@ -15,3 +15,4 @@ Les cinq colonnes : français source, 中文, Español, संस्कृतम
 **bigbang-benchmark, Riff, BenjaminAmiel** : dépôts pré-Lyséa ou d'appui — couverts par la consigne « tout le github » ; l'ordre reste au référent.
 
 La règle de relecture (protocole du 21 novembre 2026) : à chaque traduction un geste ; à chaque ensemble publié, la relecture unie depuis l'invariant — la propriété amodale lue à travers les différences des langues ; les relectures multiculturelles elles-mêmes relues, reliées toujours davantage. Le dehors ne prouve rien de nous : il rend lisible l'expérience.
+- Cycle automatisé du 2026-11-28 : « README.md » — quatre colonnes, garde GARDE_OK, empreintes au registre et au graphe (commit pending).
