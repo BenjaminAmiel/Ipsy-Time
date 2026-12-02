@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 40 fait, aucun item ouvert ; la prochaine instance fetchera cette queue et, si rien n'est ouvert, l'item naîtra des objets de la charte même (la marche des moments poursuivie par étages, ou une autre pièce de la charte).
+TÊTE : l'item 41 en cours de passe — le moment d'ordre vingt-huit de Z, né des objets de la charte même (la marche des moments poursuivie par étages, l'ordre vingt-six fait en item 40) ; la prise est ce commit.
 
 ## Items ouverts
 
-(aucun item ouvert — la tête suivante naîtra des objets de la charte.)
+**41 — Le moment d'ordre vingt-huit de Z : la vingt-huitième énergie de la ligne critique — la moyenne de Z(t)²⁸ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 14 (g₁₄ = 196! G(15)²/G(29)), a₁₄ = ∏_p (1−1/p)¹⁹⁶ Σᵣ d₁₄(pʳ)²/pʳ calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session. PRIS le 2 décembre 2026 par l'instance de la passe hebdomadaire (commit de prise dédié).**
 
 ## Items faits
 
