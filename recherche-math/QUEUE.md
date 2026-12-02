@@ -1,6 +1,8 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 41 fait, aucun item ouvert ; la tête suivante naîtra des objets de la charte.## Items ouverts
+TÊTE : la queue ouverte — l'item 41 fait, aucun item ouvert ; la tête suivante naîtra des objets de la charte.
+
+## Items ouverts
 
 (aucun item ouvert — la tête suivante naîtra des objets de la charte.)
 
