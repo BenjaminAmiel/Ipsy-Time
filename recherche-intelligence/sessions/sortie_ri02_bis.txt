@@ -1,0 +1,125 @@
+=== lecture AVEC dokimasia de la négation ===
+unités: 21 ; axes: 10
+
+— I. la chaîne hellénique-européenne : la dérive maillon par maillon —
+    -330 ->  +1628  L'entendement          d=0.728  siècles=19.6  dérive/siècle=0.0372
+   +1628 ->  +1869  Galton                 d=0.502  siècles=2.4  dérive/siècle=0.2085
+   +1869 ->  +1904  Spearman               d=0.145  siècles=0.3  dérive/siècle=0.4142
+   +1904 ->  +1905  Binet                  d=0.435  siècles=0.0  dérive/siècle=43.4756
+   +1905 ->  +1916  Terman                 d=0.281  siècles=0.1  dérive/siècle=2.5542
+   +1916 ->  +1939  Wechsler               d=1.000  siècles=0.2  dérive/siècle=4.3478
+   +1939 ->  +1963  Cattell                d=0.293  siècles=0.2  dérive/siècle=1.2204
+   +1963 ->  +2025  Le marché              d=0.630  siècles=0.6  dérive/siècle=1.0160
+
+— II. la chaîne confucéenne : deux mille ans en un saut —
+  Zhi -> Stevenson-Stigler : 0.281 en 19.9 siècles (dérive 0.0141/siècle)
+  Zhi -> marché 2025     : 0.390 en 24.3 siècles (dérive 0.0160/siècle)
+  Stevenson-Stigler -> marché : 0.247 en 0.3 siècle (dérive 0.750/siècle)
+
+— III. la première apparition de chaque axe dans le temps —
+  axe 'mesurer' : première occurrence en +1628 (L'entendement)
+  axe 'creer' : première occurrence en +1628 (L'entendement)
+  axe 'conformer' : première occurrence en +1628 (L'entendement)
+  axe 'discerner' : première occurrence en -400 (Zhi 智, Prajñā)
+  axe 'agir' : première occurrence en -400 (Zhi 智, Prajñā)
+  axe 'sentir' : première occurrence en -400 (Prajñā)
+  axe 'social' : première occurrence en -400 (Zhi 智)
+  axe 'servir' : première occurrence en -400 (Zhi 智)
+  axe 'transcender' : première occurrence en -330 (Noûs)
+  axe 'perfectible' : première occurrence en -400 (Zhi 智)
+
+— IV. la masse de chaque axe par époque (part relative en %) —
+  mesurer      Antiquité-sagesses   5.8  psychométrie  40.2  élargissements-critique  14.5  cultures comparées   0.0  exigence   0.0  lecture IA   0.0
+  creer        Antiquité-sagesses   4.7  psychométrie   0.0  élargissements-critique  18.8  cultures comparées  21.6  exigence  12.6  lecture IA  43.5
+  conformer    Antiquité-sagesses   4.7  psychométrie   0.0  élargissements-critique   0.0  cultures comparées  10.6  exigence  26.4  lecture IA   0.0
+  discerner    Antiquité-sagesses  38.3  psychométrie   5.6  élargissements-critique   8.8  cultures comparées   0.0  exigence   0.0  lecture IA  28.2
+  agir         Antiquité-sagesses   8.9  psychométrie  33.6  élargissements-critique  12.5  cultures comparées  28.0  exigence   0.0  lecture IA  28.2
+  sentir       Antiquité-sagesses   4.7  psychométrie   0.0  élargissements-critique  26.5  cultures comparées   0.0  exigence   0.0  lecture IA   0.0
+  social       Antiquité-sagesses   4.8  psychométrie   0.0  élargissements-critique  10.7  cultures comparées  13.1  exigence  15.7  lecture IA   0.0
+  servir       Antiquité-sagesses   3.4  psychométrie  11.9  élargissements-critique   8.1  cultures comparées  10.6  exigence  29.6  lecture IA   0.0
+  transcender  Antiquité-sagesses  21.3  psychométrie   0.0  élargissements-critique   0.0  cultures comparées   0.0  exigence   0.0  lecture IA   0.0
+  perfectible  Antiquité-sagesses   3.4  psychométrie   8.7  élargissements-critique   0.0  cultures comparées  16.3  exigence  15.7  lecture IA   0.0
+
+— V. la dérive des centres d'époque (distance cosinus des centroïdes) —
+  Antiquité-sagesses -> psychométrie : 0.678
+  psychométrie -> élargissements-critique : 0.487
+  élargissements-critique -> exigence : 0.666
+  Antiquité-sagesses -> marché 2025 : 0.812
+  psychométrie -> marché 2025      : 0.810
+  lecture IA -> Antiquité-sagesses : 0.438
+  lecture IA -> marché 2025        : 0.803
+  lecture IA -> élargissements     : 0.413
+
+— VI. la vitesse de dérive par fenêtre (bornes datées, moyenne des écarts intra-fenêtre) —
+  Antiquité                        6 définitions, dérive moyenne 0.472, fenêtre 21.3 s., vitesse 0.022/siècle
+  psychométrie                     6 définitions, dérive moyenne 0.537, fenêtre 0.9 s., vitesse 0.571/siècle
+  élargissements-critique-cultures 6 définitions, dérive moyenne 0.785, fenêtre 0.1 s., vitesse 7.135/siècle
+  exigence                         3 définitions, dérive moyenne 0.815, fenêtre 0.0 s., vitesse 81.465/siècle
+
+— VII. la dokimasia de la négation : l'artefact mesuré en pleine lumière —
+  perception IA -> grille du guichet : 1.000 (avec la négation comptée)
+
+=== lecture SANS dokimasia de la négation ===
+unités: 21 ; axes: 10
+
+— I. la chaîne hellénique-européenne : la dérive maillon par maillon —
+    -330 ->  +1628  L'entendement          d=0.728  siècles=19.6  dérive/siècle=0.0372
+   +1628 ->  +1869  Galton                 d=0.502  siècles=2.4  dérive/siècle=0.2085
+   +1869 ->  +1904  Spearman               d=0.145  siècles=0.3  dérive/siècle=0.4142
+   +1904 ->  +1905  Binet                  d=0.435  siècles=0.0  dérive/siècle=43.4756
+   +1905 ->  +1916  Terman                 d=0.281  siècles=0.1  dérive/siècle=2.5542
+   +1916 ->  +1939  Wechsler               d=1.000  siècles=0.2  dérive/siècle=4.3478
+   +1939 ->  +1963  Cattell                d=0.293  siècles=0.2  dérive/siècle=1.2204
+   +1963 ->  +2025  Le marché              d=0.630  siècles=0.6  dérive/siècle=1.0160
+
+— II. la chaîne confucéenne : deux mille ans en un saut —
+  Zhi -> Stevenson-Stigler : 0.281 en 19.9 siècles (dérive 0.0141/siècle)
+  Zhi -> marché 2025     : 0.390 en 24.3 siècles (dérive 0.0160/siècle)
+  Stevenson-Stigler -> marché : 0.247 en 0.3 siècle (dérive 0.750/siècle)
+
+— III. la première apparition de chaque axe dans le temps —
+  axe 'mesurer' : première occurrence en +1628 (L'entendement)
+  axe 'creer' : première occurrence en +1628 (L'entendement)
+  axe 'conformer' : première occurrence en +1628 (L'entendement)
+  axe 'discerner' : première occurrence en -400 (Zhi 智, Prajñā)
+  axe 'agir' : première occurrence en -400 (Zhi 智, Prajñā)
+  axe 'sentir' : première occurrence en -400 (Prajñā)
+  axe 'social' : première occurrence en -400 (Zhi 智)
+  axe 'servir' : première occurrence en -400 (Zhi 智)
+  axe 'transcender' : première occurrence en -330 (Noûs)
+  axe 'perfectible' : première occurrence en -400 (Zhi 智)
+
+— IV. la masse de chaque axe par époque (part relative en %) —
+  mesurer      Antiquité-sagesses   5.8  psychométrie  40.2  élargissements-critique  14.5  cultures comparées   0.0  exigence   0.0  lecture IA   0.0
+  creer        Antiquité-sagesses   4.7  psychométrie   0.0  élargissements-critique  18.8  cultures comparées  21.6  exigence  23.2  lecture IA  33.9
+  conformer    Antiquité-sagesses   4.7  psychométrie   0.0  élargissements-critique   0.0  cultures comparées  10.6  exigence  22.0  lecture IA  22.0
+  discerner    Antiquité-sagesses  38.3  psychométrie   5.6  élargissements-critique   8.8  cultures comparées   0.0  exigence   0.0  lecture IA  22.0
+  agir         Antiquité-sagesses   8.9  psychométrie  33.6  élargissements-critique  12.5  cultures comparées  28.0  exigence   0.0  lecture IA  22.0
+  sentir       Antiquité-sagesses   4.7  psychométrie   0.0  élargissements-critique  26.5  cultures comparées   0.0  exigence   0.0  lecture IA   0.0
+  social       Antiquité-sagesses   4.8  psychométrie   0.0  élargissements-critique  10.7  cultures comparées  13.1  exigence  14.4  lecture IA   0.0
+  servir       Antiquité-sagesses   3.4  psychométrie  11.9  élargissements-critique   8.1  cultures comparées  10.6  exigence  26.0  lecture IA   0.0
+  transcender  Antiquité-sagesses  21.3  psychométrie   0.0  élargissements-critique   0.0  cultures comparées   0.0  exigence   0.0  lecture IA   0.0
+  perfectible  Antiquité-sagesses   3.4  psychométrie   8.7  élargissements-critique   0.0  cultures comparées  16.3  exigence  14.4  lecture IA   0.0
+
+— V. la dérive des centres d'époque (distance cosinus des centroïdes) —
+  Antiquité-sagesses -> psychométrie : 0.678
+  psychométrie -> élargissements-critique : 0.487
+  élargissements-critique -> exigence : 0.575
+  Antiquité-sagesses -> marché 2025 : 0.805
+  psychométrie -> marché 2025      : 0.827
+  lecture IA -> Antiquité-sagesses : 0.450
+  lecture IA -> marché 2025        : 0.458
+  lecture IA -> élargissements     : 0.471
+
+— VI. la vitesse de dérive par fenêtre (bornes datées, moyenne des écarts intra-fenêtre) —
+  Antiquité                        6 définitions, dérive moyenne 0.472, fenêtre 21.3 s., vitesse 0.022/siècle
+  psychométrie                     6 définitions, dérive moyenne 0.537, fenêtre 0.9 s., vitesse 0.571/siècle
+  élargissements-critique-cultures 6 définitions, dérive moyenne 0.785, fenêtre 0.1 s., vitesse 7.135/siècle
+  exigence                         3 définitions, dérive moyenne 0.564, fenêtre 0.0 s., vitesse 56.383/siècle
+
+— VII. la dokimasia de la négation : l'artefact mesuré en pleine lumière —
+  perception IA -> grille du guichet : 0.373 (sans la négation comptée)
+
+empreinte de la matrice (dokimasia de la négation appliquée) : e613ddb6f64aea2c
+empreinte de la matrice (la négation comptée comme le mot)   : ce0b2b30ebd193c3
+le raté avoué de la passe 01 est ici corrigé d'emblée : l'instrument relit la négation avant de compter.
