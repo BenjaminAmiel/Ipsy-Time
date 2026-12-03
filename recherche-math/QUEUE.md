@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 41 fait, aucun item ouvert ; la tête suivante naîtra des objets de la charte.
+TÊTE : l'item 42 — le moment d'ordre trente de Z : la trentième énergie de la ligne critique — PRIS par l'instance de la passe hebdomadaire du 3 décembre 2026 (la queue fetchée au head 0ef4317b n'offrant aucune tête ouverte, l'item né des objets de la charte même : la marche des moments poursuivie par étages, l'ordre vingt-huit fait (passe 41), l'ordre trente le prochain étage).
 
 ## Items ouverts
 
-(aucun item ouvert — la tête suivante naîtra des objets de la charte.)
+**42 — Le moment d'ordre trente de Z : la trentième énergie de la ligne critique — la moyenne de Z(t)³⁰ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 15 (g₁₅ = 225! G(16)²/G(31)), a₁₅ = ∏_p (1−1/p)²²⁵ Σᵣ d₁₅(pʳ)²/pʳ calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session.** PRIS le 3 décembre 2026 par l'instance de la passe hebdomadaire, la prise commise en ce commit dédié.
 
 ## Items faits
 
