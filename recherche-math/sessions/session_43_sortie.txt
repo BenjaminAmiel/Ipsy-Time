@@ -1,0 +1,122 @@
+# SESSION 43 — LE MOMENT D'ORDRE TRENTE-DEUX DE Z : LA TRENTE-DEUXIÈME ENERGIE
+# Ipsy-Time / recherche-math — 3 decembre 2026, passe hebdomadaire
+# Chastete : le compute etablit la presence, jamais l'absence (episode 16).
+
+== DOKIMASIA DE L'INSTRUMENT ==
+zeta(0.5) EM        = -1.460354509  (public -1.460354509 ; ecart 1.90e-10)
+zeta(2)  EM         = 1.644934066848  (public pi^2/6 ; ecart 2.22e-16)
+-- RS2 contre l'arbitre EM : |Z| = |zeta| sur la ligne critique --
+t=   25.0 : |zeta|EM=0.014872484  |RS2|=0.025402904  ecart relatif 7.08e-01
+t=   50.0 : |zeta|EM=0.340735006  |RS2|=0.342316040  ecart relatif 4.64e-03
+t=  100.0 : |zeta|EM=2.692697057  |RS2|=2.689310973  ecart relatif 1.26e-03
+t=  500.0 : |zeta|EM=1.472447851  |RS2|=1.472618075  ecart relatif 1.16e-04
+t= 2000.0 : |zeta|EM=0.790797418  |RS2|=0.790893535  ecart relatif 1.22e-04
+t= 9000.0 : |zeta|EM=0.802452181  |RS2|=0.802422723  ecart relatif 3.67e-05
+-- la jonction [50, 70] : RS2 contre EM, rms relatif sur 101 points (grille 0.2) --
+rms relatif = 6.57e-03 ; max = 5.26e-02
+-- verification bout-en-bout : I32(100) par l'arbitre seul (EM partout) contre l'hybride --
+I32(100) EM seul h=0.01 : 354730859848508112896.0000 (l'ecart a l'hybride est la borne d'instrument)
+gamma_1 = 14.134725142  (public 14.1347251417)
+theta(gamma_1)/pi = -0.5502528  (passes 31-42 : -0.5502528295)
+
+== KEATING–SNAITH (2000) : I_2k ~ a_k G(k+1)^2/G(2k+1) T log^{k^2} T ==
+   equiv : I_2k ~ g_k a_k T log^{k^2} T / (k^2)!  avec  g_k = (k^2)! G(k+1)^2 / G(2k+1)
+-- le triangle dokimase en session : g1 a HL, g2 a Ingham, g3 a Conrey–Ghosh, g4 a la Conjecture 1 --
+k=1 : g_k = 1.000000  (attendu public 1 ; ecart 0.00e+00)
+k=2 : g_k = 2.000000  (attendu public 2 ; ecart 0.00e+00)
+k=3 : g_k = 42.000000  (attendu public 42 ; ecart 0.00e+00)
+k=4 : g_k = 24024.000000  (attendu public 24024 ; ecart 0.00e+00)
+g_5 = 25! G(6)^2 / G(11) = 701149020.000000  (passes 32-33 : 701149020 ; ecart 0.00e+00)
+g_6 = 36! G(7)^2 / G(13) = 1671643033734960.250000  (passe 33 : 1.671643033734960e15 ; ecart 2.50e-01)
+g_7 = 49! G(8)^2 / G(15) = 475073684264389785419776.000000  (passe 34 : 4.7507368426e23 ; ecart 4.39e+12)
+g_8 = 64! G(9)^2 / G(17) = 22081374992701951100741676995444736.000000  (passe 35 : 2.2081374992701951e34 ; ecart 0.00e+00)
+g_9 = 81! G(10)^2 / G(19) = 220381378415074532914467385756884759757662978048.000000  (passe 36 : 2.203813784150745e47 ; ecart 4.06e+31)
+g_10 = 100! G(11)^2 / G(21) = 5.998687426154406e+62  (voie flottante ; passe 37 : 5.998687426154379e62)
+g_11 = 121! G(12)^2 / G(23) = 5.511747741466454e+80  (passe 38 : 5.511747741466454e80 ; ecart relatif 0.00e+00)
+g_12 = 144! G(13)^2 / G(25) = 2.072413944144355e+101  (passe 39 : 2.072413944144355e101 ; ecart relatif 1.50e-16)
+g_13 = 169! G(14)^2 / G(27) = 3.800285136472305e+124  (passe 40 : 3.800285136472305e124 ; ecart relatif 1.24e-16)
+g_14 = 196! G(15)^2 / G(29) = 3.993154153165937e+150  (passe 41 : 3.993154153165937e150 ; ecart relatif 0.00e+00)
+dokimasia g_15 : branche G(31) = 2.790802966992411e+179 ; branche G(32) = 1.052129266002373e+147 ; publie passe 42 : 1.052129266002373e147
+g_15 retenu = 2.790802966992411e+179  (forme publique G(31))
+g_16 = 256! G(17)^2 / G(33) = 1.490360755437005e+211  (lecture de la forme publique de KS 2000, en logarithmes exacts)
+   dokimasia : g_10 par la voie des logarithmes = 5.998687426154379e+62 ; ecart a la voie flottante 2.65e+48 (relatif 4.42e-15)
+
+== LE CRIBLE (78498 premiers sous 1000000, crible d'Eratosthene) ==
+nombre de premiers sous 10^6 : 78498  (public 78498 ; recoupes passes 30-42)
+-- le ferme reduit de k=16 : Q16 = (1-x)^31 * somme entiere, coefficients par series --
+Q16 = 1 + 225x + 11025x^2 + 207025x^3 + 1863225x^4 + 9018009x^5 + 25050025x^6 + 41409225x^7 + 41409225x^8 + 25050025x^9 + 9018009x^10 + 1863225x^11 + 207025x^12 + 11025x^13 + 225x^14 + 1x^15
+Q16 palindrome : True ; Q16[1] = 225 (attendu (k-1)^2 = 225)
+-- verification : le ferme reduit recouvre la somme directe prime par prime --
+k=16 p= 2 : somme directe 2.526669269397094e-62 ; ferme reduit 2.526669269397094e-62 ; ecart 0.00e+00
+k=16 p= 3 : somme directe 3.117690950337114e-35 ; ferme reduit 3.117690950337106e-35 ; ecart 8.02e-50
+k=16 p= 5 : somme directe 1.608896469111805e-18 ; ferme reduit 1.608896469111802e-18 ; ecart 3.08e-33
+k=16 p= 7 : somme directe 2.115003864133547e-12 ; ferme reduit 2.115003864133542e-12 ; ecart 4.44e-27
+k=10 : local(999983) = 1 - 2024.923658/p^2 (borne de queue)
+k=11 : local(999983) = 1 - 3024.858434/p^2 (borne de queue)
+k=12 : local(999983) = 1 - 4355.752652/p^2 (borne de queue)
+k=13 : local(999983) = 1 - 6083.588731/p^2 (borne de queue)
+k=14 : local(999983) = 1 - 8280.343425/p^2 (borne de queue)
+k=15 : local(999983) = 1 - 11023.987487/p^2 (borne de queue)
+k=16 : local(999983) = 1 - 14398.484341/p^2 (borne de queue)
+a_2 = 0.607927143  (1/zeta(2) = 0.607927102)
+a_4 = 2.1468193358e-04  (passe 31 : 2.1468137417e-4 ; ecart 5.59e-10)
+a_6 corrige de queue : 1.1414685204e-13 (passe 33 : 1.1414685204e-13 ; ecart 2.10e-24)
+a_7 corrige de queue : 8.4279059426e-21 (passe 34 : 8.4279059426e-21 ; ecart 3.01e-32)
+a_8 corrige de queue : 1.0748144559e-29 (passe 35 : 1.0748144559e-29 ; ecart 3.88e-40)
+a_9 corrige de queue : 2.0833821937e-40 (passe 36 : 2.0833821937e-40 ; ecart 1.76e-51)
+a_10 corrige de queue : 5.5212230076e-53 (passe 37 : 5.5212230076e-53 ; ecart 2.76e-64)
+a_11 corrige de queue : 1.8285170581e-67 (passe 38 : 1.8285170581e-67 ; ecart 1.28e-78)
+a_12 corrige de queue : 7.0016234246e-84 (passe 39 : 7.0016234246e-84 ; ecart 1.09e-95)
+a_13 corrige de queue : 2.8952818971e-102 (passe 40 : 2.8952818971e-102 ; ecart 4.01e-114)
+a_14 corrige de queue : 1.2168202519e-122 (passe 41 : 1.2168202519e-122 ; ecart 2.03e-133)
+a_15 = 4.9259727373e-145 (produit brut sous 10^6) ; queue estimee exp(-11023.99/(x ln x)) = 0.999202375 ; a_15 corrige 4.9220436605e-145 (passe 42 : 4.9220436605e-145 ; ecart 2.30e-156)
+a_16 = 1.8258776984e-169 (produit brut sous 10^6) ; queue estimee exp(-14398.48/(x ln x)) = 0.998958346 ; a_16 corrige 1.8239757653e-169
+
+== L'OBJET : I32(T) PAR ETAGES (grille 0.01, trapezes cumules, 1000001 points) ==
+I32(   25) = 6.025001e+11
+I32(   50) = 6.562996e+17
+I32(  100) = 3.578854e+20
+I32(  200) = 7.199051e+24
+I32(  500) = 7.845395e+28
+I32( 1000) = 7.619176e+30
+I32( 2000) = 3.088838e+33
+I32( 5000) = 8.847742e+36
+I32(10000) = 8.393123e+38
+-- convergence de la grille : I32(100) a h=0.02 contre h=0.01 --
+I32(100) h=0.02 : 3.578854e+20 ; h=0.01 : 3.578854e+20 ; ecart relatif 1.03e-11
+-- la part du sommet : le top 1 pourcent des points portant X pourcent de la trente-deuxieme energie --
+etage [     0-    25] : top 1 pourcent portant  26.78 pourcent
+etage [    25-    50] : top 1 pourcent portant  40.77 pourcent
+etage [    50-   100] : top 1 pourcent portant  72.74 pourcent
+etage [   100-   200] : top 1 pourcent portant  89.02 pourcent
+etage [   200-   500] : top 1 pourcent portant  99.68 pourcent
+etage [   500-  1000] : top 1 pourcent portant  99.23 pourcent
+etage [  1000-  2000] : top 1 pourcent portant  99.85 pourcent
+etage [  2000-  5000] : top 1 pourcent portant 100.00 pourcent
+etage [  5000- 10000] : top 1 pourcent portant 100.00 pourcent
+
+== LA CONFRONTATION ==
+Keating–Snaith (2000), lue en sa forme publique :
+  I32(T) ~ (g_16/256!) a_16 T ln^256 T,  a_16 = 1.8239757653e-169,  g_16 = 1.490360755437005e+211
+  ln(g_16*a_16/256!) = -1069.548668 ; log10 de la constante = -464.499085
+-- rapports mesure / terme principal, par etages (en log10) --
+T=    25 : I32 = 6.025001e+11 ; log10(KS) =  -333.129 ; rapport =   8.11e+344
+T=    50 : I32 = 6.562996e+17 ; log10(KS) =  -311.145 ; rapport =   9.17e+328
+T=   100 : I32 = 3.578854e+20 ; log10(KS) =  -292.708 ; rapport =   1.83e+313
+T=   200 : I32 = 7.199051e+24 ; log10(KS) =  -276.819 ; rapport =   4.74e+301
+T=   500 : I32 = 7.845395e+28 ; log10(KS) =  -258.686 ; rapport =   3.81e+287
+T=  1000 : I32 = 7.619176e+30 ; log10(KS) =  -246.629 ; rapport =   3.24e+277
+T=  2000 : I32 = 3.088838e+33 ; log10(KS) =  -235.697 ; rapport =   1.54e+269
+T=  5000 : I32 = 8.847742e+36 ; log10(KS) =  -222.644 ; rapport =   3.90e+259
+T= 10000 : I32 = 8.393123e+38 ; log10(KS) =  -213.645 ; rapport =   3.70e+252
+-- exposant effectif d ln I32 / d ln ln T (l'asymptote publique : ln T + 256 en variable) --
+[   25 ->    50] : expo  71.28  contre ln T + 256 = 259.91  ( 27 %)
+[   50 ->   100] : expo  38.63  contre ln T + 256 = 260.61  ( 15 %)
+[  100 ->   200] : expo  70.67  contre ln T + 256 = 261.30  ( 27 %)
+[  200 ->   500] : expo  58.28  contre ln T + 256 = 262.21  ( 22 %)
+[  500 ->  1000] : expo  43.27  contre ln T + 256 = 262.91  ( 16 %)
+[ 1000 ->  2000] : expo  62.80  contre ln T + 256 = 263.60  ( 24 %)
+[ 2000 ->  5000] : expo  69.94  contre ln T + 256 = 264.52  ( 26 %)
+[ 5000 -> 10000] : expo  58.19  contre ln T + 256 = 265.21  ( 22 %)
+E[X^32] = 1.918988e+17 exact (32!/(2^16 16!)) = 191898783962510625
+temoin gaussien : E[X^32] = 191898783962510625 exact ; part E[X^32;X>2.3264]/E[X^32] = 0.5000
