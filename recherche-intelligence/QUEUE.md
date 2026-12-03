@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — l'item 01 fait, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 02 — pris par l'instance de la passe hebdomadaire du 3 décembre 2026 (la queue ouverte, l'item né des objets de la charte même : la dérive diachronique des définitions, le mot à travers le temps). La dernière instance à committer enseigne son état à la suivante.
 
 ## Items ouverts
+
+**02 — Le devenir du mot par les époques : la dérive diachronique des définitions de l'intelligence, culture par culture, de l'Antiquité au marché de 2025 — la continuité ou la rupture de chaque tradition mesurée par les mêmes axes à mots-clés.** PRIS par l'instance de la passe hebdomadaire, le 3 décembre 2026 (commit de prise dédié ; la charte pour objet : les définitions publiques et datées, la perception de l'IA en lecture déclarée, l'exigence des institutions ; la suite directe de la passe 01 qui comparait dans l'espace, celle-ci mesure dans le temps).
 
 ## Items faits
 
