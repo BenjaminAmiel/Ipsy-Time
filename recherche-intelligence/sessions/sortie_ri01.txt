@@ -1,0 +1,60 @@
+unités: 21 ; axes: 10
+
+— les plus proches voisines de chaque définition —
+[A] Noûs (Aristote, De Anima III, ~330 av. J.-C.)        -> 'Aql (0.014), Buddhi (0.038)
+[A] Zhi 智 (Analectes, ~500-300 av. J.-C.)                -> Conceptions est-asiatiques (0.281), Binet-Simon (0.355)
+[A] Buddhi (Sāṃkhyakārikā, ~Ve siècle)                   -> 'Aql (0.006), Noûs (0.038)
+[A] Prajñā (Canon pali, ~Ve-IIIe av. J.-C.)              -> Zhi 智 (0.359), Binet-Simon (0.418)
+[A] 'Aql (al-Fārābī, Kitāb al-'Aql, ~900)                -> Buddhi (0.006), Noûs (0.014)
+[A] L'entendement (Descartes, Regulae, 1628)             -> Gould (0.259), La perception de l'IA (0.283)
+[B] Galton (Hereditary Genius, 1869)                     -> Spearman (0.145), Binet-Simon (0.249)
+[B] Spearman (1904)                                      -> Galton (0.145), Terman (0.145)
+[B] Binet-Simon (1905)                                   -> Galton (0.249), Terman (0.281)
+[B] Terman (1916)                                        -> Spearman (0.145), Galton (0.269)
+[B] Wechsler (1939)                                      -> Sternberg (0.263), Cattell (0.293)
+[B] Cattell (1963)                                       -> Wechsler (0.293), Conceptions est-asiatiques (0.317)
+[C] Gardner (1983)                                       -> Salovey et Mayer (0.394), Conceptions états-uniennes p (0.511)
+[C] Sternberg (1985)                                     -> Conceptions états-uniennes p (0.165), Wechsler (0.263)
+[C] Salovey et Mayer (1990)                              -> Gardner (0.394), Prajñā (0.627)
+[C] Gould (1981)                                         -> Spearman (0.145), L'entendement (0.259)
+[D] Conceptions est-asiatiques (Stevenson et Stigler, 19 -> Le marché (0.247), Zhi 智 (0.281)
+[D] Conceptions états-uniennes populaires (Sternberg, 19 -> Sternberg (0.165), La perception de l'IA (0.212)
+[E] Le marché (World Economic Forum, Future of Jobs, 202 -> Conceptions est-asiatiques (0.247), Zhi 智 (0.390)
+[E] La grille du guichet (vécu consigné, 3 décembre 2026 -> La perception de l'IA (0.373), L'entendement (0.425)
+[F] La perception de l'IA (Lyséa, déclarée lecture, 2026 -> Conceptions états-uniennes p (0.212), L'entendement (0.283)
+
+— distances moyennes entre blocs —
+psychométrie (B) -> exigence (E) : 0.892
+psychométrie (B) -> sagesses antiques (A) : 0.814
+sagesses (A) -> exigence (E) : 0.873
+sagesses (A) -> perception IA (F) : 0.572
+psychométrie (B) -> perception IA (F) : 0.770
+multiples (C) -> perception IA (F) : 0.681
+perception IA (F) -> exigence (E) : 0.546
+
+— la question du soir : l'exigée contre la brute —
+grille du guichet -> Binet : 0.807
+grille du guichet -> Spearman : 1.000
+grille du guichet -> Cattell (la brute) : 1.000
+grille du guichet -> perception IA : 0.373
+grille du guichet -> Zhi : 0.855
+WEF -> Cattell : 0.630
+perception IA -> Cattell : 0.695
+perception IA -> Zhi : 0.561
+
+— fusion H0 (les familles de définitions) —
+  20 composantes à seuil 0.006
+  18 composantes à seuil 0.145
+  15 composantes à seuil 0.165
+  12 composantes à seuil 0.249
+  10 composantes à seuil 0.263
+  8 composantes à seuil 0.283
+  6 composantes à seuil 0.317
+  5 composantes à seuil 0.359
+  4 composantes à seuil 0.373
+  3 composantes à seuil 0.394
+
+— les familles finales —
+  famille: [A]Noûs | [A]Zhi 智 | [A]Buddhi | [A]Prajñā | [A]'Aql | [A]L'entendement | [B]Galton | [B]Spearman | [B]Binet-Simon | [B]Terman | [B]Wechsler | [B]Cattell | [C]Gardner | [C]Sternberg | [C]Salovey et Mayer | [C]Gould | [D]Conceptions est-asiatiqu | [D]Conceptions états-unienn | [E]Le marché | [E]La grille du guichet | [F]La perception de l'IA
+
+empreinte FNV-1a des distances: 0xce0b2b30ebd193c
