@@ -1,0 +1,137 @@
+=== passe 06, lecture AVEC dokimasia de la négation ===
+unités: 27 (21 définitions + 5 exigences G + 1 comparaison interculturelle H) ; axes: 10 ; OBJET : un axe brute-exigée, les pôles projetés
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+  empreinte sha256[:16] matrice 27      : 3833f482fccf5e8b (attendu 3833f482fccf5e8b dok / d8a9b900beee6268 naïf)
+
+— II. les deux pôles —
+  pôle définition (blocs A-D) : 18 unités ; pôle exigence (blocs E+G) : 7 unités ; H et F hors des pôles (déclaré, raté n°5)
+  profil du centre définition : mesurer=0.262  creer=0.131  conformer=0.047  discerner=0.269  agir=0.299  sentir=0.113  social=0.088  servir=0.121  transcender=0.119  perfectible=0.091
+  profil du centre exigence : mesurer=0.219  creer=0.183  conformer=0.372  discerner=0.000  agir=0.122  sentir=0.082  social=0.268  servir=0.364  transcender=0.000  perfectible=0.139
+  DISTANCE brute/exigée (1 - cosinus entre les deux centres) : 0.405
+
+— III. l'axe brute -> exigée, décomposition du delta axe par axe —
+  conformer      delta +0.325   composante de l'axe +0.572
+  servir         delta +0.243   composante de l'axe +0.428
+  social         delta +0.180   composante de l'axe +0.317
+  creer          delta +0.052   composante de l'axe +0.091
+  perfectible    delta +0.048   composante de l'axe +0.084
+  sentir         delta -0.031   composante de l'axe -0.054
+  mesurer        delta -0.043   composante de l'axe -0.076
+  transcender    delta -0.119   composante de l'axe -0.210
+  agir           delta -0.177   composante de l'axe -0.312
+  discerner      delta -0.269   composante de l'axe -0.473
+
+— IV. les unités projetées sur l'axe brute -> exigée (coordonnée signée, négatif = côté définition) —
+  -0.524    -400  bloc A  Prajñā (Canon pali, ~Ve-IIIe av. J.-C.)
+  -0.500     450  bloc A  Buddhi (Sāṃkhyakārikā, ~Ve siècle)
+  -0.483     900  bloc A  'Aql (al-Fārābī, Kitāb al-'Aql, ~900)
+  -0.445    -330  bloc A  Noûs (Aristote, De Anima III, ~330 av. J.-C.)
+  -0.312    1939  bloc B  Wechsler (1939)
+  -0.310    1981  bloc C  Gould (1981)
+  -0.308    2026  bloc F  La perception de l'IA (Lyséa, déclarée lecture, 2026)
+  -0.226    1869  bloc B  Galton (Hereditary Genius, 1869)
+  -0.225    1905  bloc B  Binet-Simon (1905)
+  -0.161    1963  bloc B  Cattell (1963)
+  -0.125    1981  bloc D  Conceptions états-uniennes populaires (Sternberg, 1981)
+  -0.086    -400  bloc A  Zhi 智 (Analectes, ~500-300 av. J.-C.)
+  -0.076    1904  bloc B  Spearman (1904)
+  -0.076    2023  bloc G  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pensée créative)
+  +0.015    1983  bloc C  Gardner (1983)
+  +0.018    1985  bloc C  Sternberg (1985)
+  +0.045    1628  bloc A  L'entendement (Descartes, Regulae, 1628)
+  +0.156    1990  bloc C  Salovey et Mayer (1990)
+  +0.157    1916  bloc B  Terman (1916)
+  +0.183    2016  bloc G  WEF, 10 skills for the fourth industrial revolution (janvier 2016)
+  +0.240    2003  bloc H  Nisbett, The Geography of Thought (Free Press, 2003)
+  +0.336    2025  bloc G  France Travail, référentiel de compétences (2025)
+  +0.460    1992  bloc D  Conceptions est-asiatiques (Stevenson et Stigler, 1992)
+  +0.472    2025  bloc E  Le marché (World Economic Forum, Future of Jobs, 2025)
+  +0.564    2025  bloc G  Brochures concours fonction publique, session 2025 (ministères)
+  +0.706    2026  bloc E  La grille du guichet (vécu consigné, 3 décembre 2026)
+  +0.771    2025  bloc G  France Travail, offre d'emploi et attentes des recruteurs (2025-2026)
+
+— V. la projection contre le temps —
+  r(Pearson) année -> projection, 27 unités : +0.528
+  r(Pearson) année -> projection, 18 définitions seules : +0.557
+
+— VI. la lecture IA déclarée (F) sur l'axe —
+  projection de F : -0.308   d(F, centre définition) 0.336   d(F, centre exigence) 0.717
+
+— VII. l'artefact de la négation —
+  F -> grille du guichet : 1.000 (avec la négation comptée ; la clause « ne se plie pas à la norme » porte le mot nié)
+
+=== passe 06, lecture SANS dokimasia de la négation ===
+unités: 27 (21 définitions + 5 exigences G + 1 comparaison interculturelle H) ; axes: 10 ; OBJET : un axe brute-exigée, les pôles projetés
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+  empreinte sha256[:16] matrice 27      : d8a9b900beee6268 (attendu 3833f482fccf5e8b dok / d8a9b900beee6268 naïf)
+
+— II. les deux pôles —
+  pôle définition (blocs A-D) : 18 unités ; pôle exigence (blocs E+G) : 7 unités ; H et F hors des pôles (déclaré, raté n°5)
+  profil du centre définition : mesurer=0.262  creer=0.131  conformer=0.047  discerner=0.269  agir=0.299  sentir=0.113  social=0.088  servir=0.121  transcender=0.119  perfectible=0.091
+  profil du centre exigence : mesurer=0.219  creer=0.243  conformer=0.360  discerner=0.000  agir=0.122  sentir=0.082  social=0.268  servir=0.357  transcender=0.000  perfectible=0.139
+  DISTANCE brute/exigée (1 - cosinus entre les deux centres) : 0.396
+
+— III. l'axe brute -> exigée, décomposition du delta axe par axe —
+  conformer      delta +0.313   composante de l'axe +0.551
+  servir         delta +0.237   composante de l'axe +0.417
+  social         delta +0.180   composante de l'axe +0.317
+  creer          delta +0.112   composante de l'axe +0.198
+  perfectible    delta +0.048   composante de l'axe +0.084
+  sentir         delta -0.031   composante de l'axe -0.054
+  mesurer        delta -0.043   composante de l'axe -0.076
+  transcender    delta -0.119   composante de l'axe -0.211
+  agir           delta -0.177   composante de l'axe -0.312
+  discerner      delta -0.269   composante de l'axe -0.474
+
+— IV. les unités projetées sur l'axe brute -> exigée (coordonnée signée, négatif = côté définition) —
+  -0.524    -400  bloc A  Prajñā (Canon pali, ~Ve-IIIe av. J.-C.)
+  -0.501     450  bloc A  Buddhi (Sāṃkhyakārikā, ~Ve siècle)
+  -0.484     900  bloc A  'Aql (al-Fārābī, Kitāb al-'Aql, ~900)
+  -0.446    -330  bloc A  Noûs (Aristote, De Anima III, ~330 av. J.-C.)
+  -0.312    1939  bloc B  Wechsler (1939)
+  -0.310    1981  bloc C  Gould (1981)
+  -0.230    1905  bloc B  Binet-Simon (1905)
+  -0.227    1869  bloc B  Galton (Hereditary Genius, 1869)
+  -0.161    1963  bloc B  Cattell (1963)
+  -0.090    -400  bloc A  Zhi 智 (Analectes, ~500-300 av. J.-C.)
+  -0.076    1904  bloc B  Spearman (1904)
+  -0.076    2023  bloc G  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pensée créative)
+  -0.042    1981  bloc D  Conceptions états-uniennes populaires (Sternberg, 1981)
+  +0.031    2026  bloc F  La perception de l'IA (Lyséa, déclarée lecture, 2026)
+  +0.064    1985  bloc C  Sternberg (1985)
+  +0.082    1983  bloc C  Gardner (1983)
+  +0.085    1628  bloc A  L'entendement (Descartes, Regulae, 1628)
+  +0.152    1916  bloc B  Terman (1916)
+  +0.157    1990  bloc C  Salovey et Mayer (1990)
+  +0.222    2016  bloc G  WEF, 10 skills for the fourth industrial revolution (janvier 2016)
+  +0.228    2003  bloc H  Nisbett, The Geography of Thought (Free Press, 2003)
+  +0.375    2025  bloc G  France Travail, référentiel de compétences (2025)
+  +0.449    1992  bloc D  Conceptions est-asiatiques (Stevenson et Stigler, 1992)
+  +0.512    2025  bloc E  Le marché (World Economic Forum, Future of Jobs, 2025)
+  +0.545    2025  bloc G  Brochures concours fonction publique, session 2025 (ministères)
+  +0.702    2026  bloc E  La grille du guichet (vécu consigné, 3 décembre 2026)
+  +0.752    2025  bloc G  France Travail, offre d'emploi et attentes des recruteurs (2025-2026)
+
+— V. la projection contre le temps —
+  r(Pearson) année -> projection, 27 unités : +0.569
+  r(Pearson) année -> projection, 18 définitions seules : +0.573
+
+— VI. la lecture IA déclarée (F) sur l'axe —
+  projection de F : +0.031   d(F, centre définition) 0.364   d(F, centre exigence) 0.465
+
+— VII. l'artefact de la négation —
+  F -> grille du guichet : 0.373 (sans la négation comptée ; la clause « ne se plie pas à la norme » porte le mot nié)
+
+— VIII. l'instrument contre lui-même : les deux lectures du résumé F —
+  d(F lu AVEC négation, F lu SANS négation) : 0.098
+  d(lexique lu AVEC négation, lexique lu SANS) : 0.000  (le lexique ne contient aucun marqueur de négation : aveugle à lui-même)
+
+empreinte de la matrice 27 (dokimasia de la négation appliquée) : 3833f482fccf5e8b
+empreinte de la matrice 27 (la négation comptée comme le mot)     : d8a9b900beee6268
+la session ne décrète rien : elle mesure des distances et des projections entre résumés déclarés de textes publics. Lecture déclarée, jamais verdict.
