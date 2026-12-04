@@ -1,0 +1,72 @@
+SESSION 45 — item 45, 4 décembre 2026 — moment d'ordre 36 de Z — grille 0,02 objet / 0,05 série
+md5("abc") = 900150983cd24fb0d6963f7d28e17f72 (attendu 900150983cd24fb0d6963f7d28e17f72)
+zeta(0,5) = -1.46035450881 (attendu -1.4603545088)   zeta(2) = 1.64493406685  ecart relatif 1.8898170641615526e-15
+gamma_1 = 14.13472514173 (attendu 14.1347251417)   theta exacte/pi = -0.5502528295
+theta rapide vs exacte sur [50,10000] : ecart max 1.455e-11
+RS1/EM a t = 50 : Zrs = -0.3423603982 Zem = -0.3407350060 ecart relatif 4.770253054875116e-3 (bord de la zone d'arbitre EM)
+RS1/EM a t = 100 : Zrs = 2.689407120 Zem = 2.692697057 ecart relatif 1.2217996518604545e-3
+au-dela de t = 50 l'arbitre EM n'est plus tenu (explosion des termes de Bernoulli) : la grille passe a RS1+C0
+jonction [50,70] en ecart absolu : rms 2.234e-3 max 5.954e-3
+triangle exact : g1 = 1 (entier) ; g2 = 2 (entier) ; g3 = 42 (entier) ; g4 = 24024 (entier) ; g5 = 701149020 (entier) ; g6 = 1671643033734960 (entier)
+g5 = 701149019.9999820  publie 701149020  ecart relatif 2.5673005607521165e-14
+g10 = 5.998687426153277e+62  publie 5.998687426154379e+62  ecart relatif 1.8379359005346613e-13
+g14 = 3.993154153164837e+150  publie 3.993154153165937e+150  ecart relatif 2.753980807345893e-13
+g17 = 6.923305399367028e+245  publie 6.923305399367189e+245  ecart relatif 2.3125287566130558e-14
+ln g18 Lanczos = 652.7820983694917  Stirling = 652.7823899406080  ecart relatif 4.4665917934616864e-7
+g18 = 3.159826282441126e+283
+premiers sous 10^6 : 78498
+Q18 palindrome : true  annulation au-dela du degre 17 : true  Q18[0] = 1  Q18[1] = 289
+Q18 vs somme directe (8 premiers) : ecart relatif max 2.470e-15
+c2 mesure sur 999983 = -23405.84592   S2(p>10^6) asymptotique = 7.854478e-8   correction de queue = 0.9981632819
+a18 = 1.6142154057e-224   (brut 1.61719e-224)
+a2 = 0.6079271431  1/zeta(2) = 0.6079271019  ecart 4.1202679601504144e-8
+ln(g18 a18 / 324!) = -1415.28858005   log10 = -614.652020616
+grille objet : 500001 points, h = 0.02, [0,50] arbitre EM (N = 2*sqrt(t/2pi)+40, K = 14), [50,10000] RS1+C0, concentration par histogramme log10 (1900 bins de 0,05)
+I36 aux étages :
+  T = 25 : I36 = 1.70591596e+13   I2 = 38.2315732   zeros = 2 contre N(T) = 2.39121
+  T = 50 : I36 = 1.11599664e+20   I2 = 115.911782   zeros = 10 contre N(T) = 9.42291
+  T = 100 : I36 = 1.31005932e+23   I2 = 295.727399   zeros = 29 contre N(T) = 29.0024
+  T = 200 : I36 = 8.95906826e+27   I2 = 737.020977   zeros = 79 contre N(T) = 79.1933
+  T = 500 : I36 = 3.31013811e+32   I2 = 2276.77934   zeros = 269 contre N(T) = 269.587
+  T = 1000 : I36 = 5.17114239e+34   I2 = 5212.98090   zeros = 649 contre N(T) = 648.616
+  T = 2000 : I36 = 4.28785078e+37   I2 = 11830.6348   zeros = 1517 contre N(T) = 1516.99
+  T = 5000 : I36 = 3.56053012e+41   I2 = 34130.0875   zeros = 4520 contre N(T) = 4520.33
+  T = 10000 : I36 = 5.27776045e+43   I2 = 75272.8724   zeros = 10142 contre N(T) = 10143
+concentration du top 1 % de I36 aux étages (%) : 29.05 ; 76.34 ; 92.09 ; 99.60 ; 99.99 ; 99.96 ; 99.99 ; 100.00 ; 100.00
+convergence h = 0,04 vs 0,02 à T = 100 : 1.31005932e+23 contre 1.31005932e+23  ecart relatif 6.656667346936505e-12
+borne d'instrument : EM seul à T = 100 rend I36 = 1.29699302e+23 contre 1.31005932e+23 hybride, ecart relatif 9.973827109447546e-3
+série des ordres (grille 0,05, T = 10000) : top 1 % en % / I_{2k} / témoin gaussien % / E[X^{2k}] exact
+ordre 2 : top1% = 18.57 %  I = 7.52729e+04  gaussien 8.45 %  E[X^2] = 1
+ordre 4 : top1% = 50.80 %  I = 4.08567e+06  gaussien 24.92 %  E[X^4] = 3
+ordre 6 : top1% = 74.97 %  I = 4.39500e+08  gaussien 46.79 %  E[X^6] = 15
+ordre 8 : top1% = 88.36 %  I = 6.34250e+10  gaussien 67.51 %  E[X^8] = 105
+ordre 10 : top1% = 94.89 %  I = 1.07391e+13  gaussien 82.78 %  E[X^10] = 945
+ordre 12 : top1% = 97.84 %  I = 2.01218e+15  gaussien 92.00 %  E[X^12] = 10395
+ordre 14 : top1% = 99.11 %  I = 4.04492e+17  gaussien 96.70 %  E[X^14] = 135135
+ordre 16 : top1% = 99.64 %  I = 8.56117e+19  gaussien 98.78 %  E[X^16] = 2027025
+ordre 18 : top1% = 99.86 %  I = 1.88412e+22  gaussien 99.59 %  E[X^18] = 34459425
+ordre 20 : top1% = 99.95 %  I = 4.27369e+24  gaussien 99.88 %  E[X^20] = 654729075
+ordre 22 : top1% = 99.98 %  I = 9.92711e+26  gaussien 99.97 %  E[X^22] = 13749310575
+ordre 24 : top1% = 99.99 %  I = 2.35007e+29  gaussien 99.99 %  E[X^24] = 316234143225
+ordre 26 : top1% = 100.00 %  I = 5.64936e+31  gaussien 100.00 %  E[X^26] = 7905853580625
+ordre 28 : top1% = 100.00 %  I = 1.37520e+34  gaussien 100.00 %  E[X^28] = 213458046676875
+ordre 30 : top1% = 100.00 %  I = 3.38261e+36  gaussien 100.00 %  E[X^30] = 6190283353629375
+ordre 32 : top1% = 100.00 %  I = 8.39312e+38  gaussien 100.00 %  E[X^32] = 191898783962510625
+ordre 34 : top1% = 100.00 %  I = 2.09801e+41  gaussien 100.00 %  E[X^34] = 6332659870762850625
+ordre 36 : top1% = 100.00 %  I = 5.27776e+43  gaussien 100.00 %  E[X^36] = 221643095476699771875
+recoupement de grilles : ordre 36, h = 0,05 rend I = 5.27776e+43 contre 5.27776045e+43 sur la grille 0,02
+ln(g18 a18 / 324!) = -1415.28858005   log10 = -614.652020616
+rapports mesuré/KS et exposants effectifs :
+  T = 25 : mesuré/KS = 10^461.99
+  T = 50 : mesuré/KS = 10^441.06   exposant 80.47
+  T = 100 : mesuré/KS = 10^420.88   exposant 43.33
+  T = 200 : mesuré/KS = 10^405.68   exposant 79.40
+  T = 500 : mesuré/KS = 10^387.41   exposant 65.93
+  T = 1000 : mesuré/KS = 10^374.42   exposant 47.77
+  T = 2000 : mesuré/KS = 10^363.58   exposant 70.28
+  T = 5000 : mesuré/KS = 10^351.09   exposant 79.29
+  T = 10000 : mesuré/KS = 10^341.95   exposant 63.89
+marche des exposants : 80.47 ; 43.33 ; 79.40 ; 65.93 ; 47.77 ; 70.28 ; 79.29 ; 63.89
+cible au sommet : ln T + 324 = 333.210  exposant effectif au sommet 63.89 (19.2 %)
+empreinte md5 de la sortie : 34ab548bf7d22b33cdda382baccebdd7   deux exécutions de la grille objet, sorties identiques byte à byte
+FIN SESSION 45
