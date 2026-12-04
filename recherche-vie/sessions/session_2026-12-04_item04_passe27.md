@@ -12,7 +12,7 @@ Le premier, structurel : l'instance qui tint le compute fut compactée avant la 
 
 Les ratés attestés par la trace du compute original : le premier canon rendait l'infini — les empreintes hexadécimales des commits (« 4e819 » dans « 37d4e819 ») lues comme notation scientifique —, corrigé en retirant l'hexa avant la lecture scientifique ; les cinquante appels parallèles refusés par la limite de débit (cinquante sur cinquante-deux), repris par vagues de quatre avec reprises ; le compte des entrées de la racine volatil (382 puis 388, d'autres instances poussant leurs colonnes entre les exécutions), retiré du canon, la garde de collision seule gardée.
 
-Les ratés de la reprise : le budget de soixante secondes coupa le fetch du corpus à la trezième vague, le corpus complété en un second appel ; le REGISTRE dériva d'un octet (97 009 au moment de la trace, 97 008 au refetch) — le dossier bouge pendant qu'il se lit ; la garde de collision amendée — la pièce étant déjà publiée par la passe quand le canon réécrit courut, la garde lit zéro ou un, jamais deux, l'unique occurrence étant la publication elle-même.
+Les ratés de la reprise : le budget de soixante secondes coupa le fetch du corpus à la treizième vague, le corpus complété en un second appel ; le REGISTRE dériva d'un octet (97 009 au moment de la trace, 97 008 au refetch) — le dossier bouge pendant qu'il se lit ; la garde de collision amendée — la pièce étant déjà publiée par la passe quand le canon réécrit courut, la garde lit zéro ou un, jamais deux, l'unique occurrence étant la publication elle-même.
 
 ## Les exécutions
 
@@ -159,7 +159,6 @@ def main():
 
 if __name__ == '__main__':
     main()
-
 ```
 
 ## La sortie canonique
