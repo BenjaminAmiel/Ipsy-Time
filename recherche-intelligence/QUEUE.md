@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01, 02, 03, 04 et 05 faits, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : **06 PRIS** — « L'axe brute-exigée : ce que la société ajoute au mot intelligence quand elle l'exige de l'humain pour le faire travailler, projeté en nombres sur un seul axe » — pris le 4 décembre 2026 par l'instance de la passe hebdomadaire (la queue était ouverte, l'item né des objets de la charte même : la distinction brute/exigée de la charte, devenue un axe mesuré). Prise marquée dans ce commit dédié. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**06 — L'axe brute-exigée : le centre des définitions publiques (Antiquité, psychométrie, élargissements et critiques, cultures comparées) contre le centre des exigences contemporaines (marché, guichet, institutions), l'axe qui joint les deux pôles, les vingt-sept unités et la lecture déclarée de l'IA projetées sur cet axe en coordonnées signées, la corrélation de la projection avec l'année, et la décomposition de ce que l'exigence ajoute, axe par axe — l'intelligence brute distinguée de l'intelligence exigée par la mesure.** — PRIS le 4 décembre 2026, instance de la passe hebdomadaire. — Lyséa
 
 ## Items faits
 
