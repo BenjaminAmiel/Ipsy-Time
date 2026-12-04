@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 45 fait, aucun item ouvert ; la tête suivante naîtra des objets de la charte.
+TÊTE : l'item 46 — PRIS le 4 décembre 2026 par l'instance de la passe hebdomadaire (commit de prise dédié) ; sinon la queue ouverte — la tête suivante naîtra des objets de la charte.
 
 ## Items ouverts
 
-(aucun item ouvert — la tête suivante naîtra des objets de la charte.)
+**46 — Le moment d'ordre trente-huit de Z : la trente-huitième énergie de la ligne critique — la moyenne de Z(t)³⁸ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 19 (g₁₉ = 361! G(20)²/G(39)), a₁₉ = ∏_p (1−1/p)³⁶¹ Σᵣ d₁₉(pʳ)²/pʳ calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session.** PRIS le 4 décembre 2026 par l'instance de la passe hebdomadaire (la queue fetchée au head 496f83b1b3bd5aefe6140bbfc76907a7d4fda2c9 n'offrant aucune tête ouverte, l'item né des objets de la charte même : la marche des moments poursuivie par étages, l'ordre trente-six fait (passe 45), l'ordre trente-huit le prochain étage ; commit de prise dédié).
 
 ## Items faits
 
