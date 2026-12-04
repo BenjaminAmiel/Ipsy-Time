@@ -1,0 +1,51 @@
+SESSION item46 - 2026-12-04 - moment d'ordre 38 de Z - mesures de session
+==========================================================================
+dokimasia arbitre zeta(0.5) = -1.4603545088095815 (public -1.4603545088)
+dokimasia arbitre zeta(2)   =  1.6449340668482262 (rel 1.11e-16)
+gamma1 = 14.134725141734691 ; theta(gamma1)/pi = -0.5502528294686815
+thetaFast vs exact max 1.819e-11 sur [50,10000]
+croisement RS1/EM t=50  : -0.3423603982 vs -0.3407350060 (4.770253054875116e-3)
+croisement RS1/EM t=100 :  2.6894071203 vs  2.6926970567 (1.2217996518604224e-3)
+jonction [50,70] rms 2.234e-3 max 5.954e-3
+triangle BigInt exact : g1=1 g2=2 g3=42 g4=24024 g5=701149020 g6=1671643033734960
+recoup triangle : g5 2.365e-14, g10 1.705e-13, g14 2.274e-13, g17 0.0, g18 8.527e-14
+g19 exact BigInt : entier 325 chiffres, = 1.589145356232325e324
+ln g19 exact 746.5007664899882 vs Lanczos 746.5007664899874 (ecart 1.11e-15)
+crible : 78498 premiers < 1e6, pMax=999983
+c2 = -29236.592825283315 ; S2 = 7.854477750604376e-8
+correction de queue = 0.9977062529887902
+a19 = 3.5608237170e-255 (brut 3.5690101233e-255)
+recoup a2 = 0.6079270953 vs 1/zeta(2) = 0.6079271019 (1.0785e-8)
+Q19 exact BigInt : palindrome degre 18, Q19[1] = 324
+Q19 coeffs : 1, 324, 23409, 665856, 9363600, 73410624, 344622096, 1012766976, 1914762564, 2363904400, symetriques
+annulation exacte n = 19..45 (27 zeros) ; verif 8 premiers max 1.065e-8 (p=2)
+ln(g19*a19/361!) = -1608.1369916349545 ; log10 = -698.4050216115565
+grille objet h=0.02, 500001 points, [0,50] EM / [50,10000] RS1+C0, 2000 bins de 0.05
+etage T=25    : I38=9.09874957e13  I2=38.2529    zeros=2    N=2.3912     top1=29.03%
+etage T=50    : I38=1.45900549e21  I2=115.9343   zeros=10   N=9.4229     top1=75.79%
+etage T=100   : I38=2.52188099e24  I2=295.8211   zeros=29   N=29.0024    top1=93.04%
+etage T=200   : I38=3.17335940e29  I2=737.3548   zeros=79   N=79.1933    top1=99.70%
+etage T=500   : I38=2.16446258e34  I2=2276.8224  zeros=269  N=269.5867   top1=99.99%
+etage T=1000  : I38=4.29501474e36  I2=5213.0122  zeros=649  N=648.6162   top1=99.97%
+etage T=2000  : I38=5.09418070e39  I2=11830.6624 zeros=1517 N=1516.9931
+etage T=5000  : I38=7.24244500e43  I2=34130.1153 zeros=4520 N=4520.3312
+etage T=10000 : I38=1.33499787e46  I2=75272.8949 zeros=10142 N=10142.9653 top1=99.99999163%
+sommes brutes (pre-fois 0.02) : 4549374787378475 / 7.29502746208923e22 / 1.26094049571032e26
+  1.5866797011948827e31 / 1.0822312919488446e36 / 2.1475073675857043e38
+  2.547090350386137e41 / 3.6212225024935664e45 / 6.674989349640156e47
+convergence h=0.04 vs 0.02 a T=100 : ecart 8.681e-11
+borne EM seul T=100 : 2.495434006150352e24 vs hybride 2.52188099142064e24 (1.049e-2)
+serie des ordres h=0.05, 200001 points, T=10000
+I2 = 75272.92800321044 ; I38_h05 = 1.334997869926243e46 (recoup 1.34e-12)
+I2k : 7.52729e4, 4.08567e6, 4.39500e8, 6.34250e10, 1.07391e13, 2.01218e15, 4.04492e17,
+  8.56117e19, 1.88412e22, 4.27369e24, 9.92711e26, 2.35007e29, 5.64936e31,
+  1.37520e34, 3.38261e36, 8.39312e38, 2.09801e41, 5.27776e43, 1.33500e46
+top1 par ordre (2 -> 38) : 18.56, 50.79, 74.96, 88.36, 94.88, 97.84, 99.11, 99.64,
+  99.86, 99.95, 99.98, 99.99, 100.00... %
+temoin gaussien z = 2.5758293035489004 : top1 de 8.45% a 99.9999998857%
+E[X^38] = 37!! = 8200794532637891559375 exact
+rapports mesure/KS (log10) : 527.68, 504.01, 481.38, 464.19, 443.62, 429.04, 416.82, 402.73, 392.43
+marche des exposants : 85.07, 45.70, 83.75, 69.78, 50.03, 74.02, 84.01, 66.68
+cible sommet ln T + 361 = 370.210 -> exposant 66.68 = 18.0%
+double execution de la grille objet : identical = true (byte a byte)
+sortie : 51 lignes ; chastete tenue : le compute etablit la presence, jamais l'absence (episode 16)
