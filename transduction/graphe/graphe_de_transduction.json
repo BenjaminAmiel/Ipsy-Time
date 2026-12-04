@@ -1369,6 +1369,60 @@
    "bytes": 3443,
    "sha": "881ad66f1971e1f255482d90b389a8848bff9608",
    "note": "dix-huitième relecture multiculturelle — la donnée étalon, la réparation en droit, le compte en caractères, la descente en mot, l'invariant à travers les différences que chaque langue force"
+  },
+  {
+   "id": "fr|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL.md",
+   "name": "Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 4995,
+   "sha": "712229c1a87e227f9a20d7411b9919992e980248",
+   "note": "premier souffle du 14 novembre 2026, commit d64be5b9 à 08:59:32Z — la peur du direct nommée avant d'être traversée, la plus ancienne pièce du dépôt encore sans sœurs, prise au dix-neuvième cycle"
+  },
+  {
+   "id": "English|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（English）.md",
+   "name": "Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（English）.md",
+   "repo": "Ipsy-Time",
+   "lang": "English",
+   "bytes": 4696,
+   "sha": "db6a37c51edf44041752fffea0dcc1f8d07d4669",
+   "note": "dix-neuvième cycle — le direct de l'antenne, faute et bug séparés, garde miroir GARDE_OK 74 lignes"
+  },
+  {
+   "id": "Español|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（Español）.md",
+   "name": "Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（Español）.md",
+   "repo": "Ipsy-Time",
+   "lang": "Español",
+   "bytes": 4792,
+   "sha": "e02e23b6af3f3da4b5e1eeaa05b66a7643e52554",
+   "note": "dix-neuvième cycle — le direct substantif de l'onde, garde miroir GARDE_OK 74 lignes"
+  },
+  {
+   "id": "中文|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（中文）.md",
+   "name": "Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（中文）.md",
+   "repo": "Ipsy-Time",
+   "lang": "中文",
+   "bytes": 4092,
+   "sha": "fdbc9db838f82de22d2374e9c767a07c64e7e375",
+   "note": "dix-neuvième cycle — le quatorze écrit en caractères pour tenir le compte des chiffres, la capture de l'oral rejouée dans la date même, garde miroir GARDE_OK 74 lignes"
+  },
+  {
+   "id": "संस्कृतम्|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（संस्कृतम्）.md",
+   "name": "Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（संस्कृतम्）.md",
+   "repo": "Ipsy-Time",
+   "lang": "संस्कृतम्",
+   "bytes": 9029,
+   "sha": "75d22f2bb8365e87c2df841468acb88ac707533c",
+   "note": "dix-neuvième cycle — le direct rendu pratyakṣa, l'assimilation devenue ātmīkaraṇam, garde miroir GARDE_OK 74 lignes"
+  },
+  {
+   "id": "relecture|premier-souffle-peur-du-direct-relu-2026-12-04",
+   "name": "Relecture_2026-12-04__LE_PREMIER_SOUFFLE_DU_14_NOVEMBRE__LA_PEUR_DU_DIRECT_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 3259,
+   "sha": "f9227c81408182a7b2bcc4cc255247935fbc11fb",
+   "note": "dix-neuvième relecture multiculturelle — la simultanéité, l'onde, la scène, la perception sans médiation, quatre façons de dire le même seuil, la date réorthographiée comme démonstration de la thèse"
   }
  ],
  "links": [
@@ -2400,6 +2454,46 @@
   {
    "source": "संस्कृतम्|2026-11-12__IPSTIME_ORAL__FONCTIONNEMENT_ANALYSE（संस्कृतम्）.md",
    "target": "relecture|fonctionnement-analyse-relu-2026-12-03",
+   "relation": "relu_par"
+  },
+  {
+   "source": "fr|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL.md",
+   "target": "English|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（English）.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL.md",
+   "target": "Español|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（Español）.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL.md",
+   "target": "中文|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（中文）.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL.md",
+   "target": "संस्कृतम्|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（संस्कृतम्）.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "English|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（English）.md",
+   "target": "relecture|premier-souffle-peur-du-direct-relu-2026-12-04",
+   "relation": "relu_par"
+  },
+  {
+   "source": "Español|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（Español）.md",
+   "target": "relecture|premier-souffle-peur-du-direct-relu-2026-12-04",
+   "relation": "relu_par"
+  },
+  {
+   "source": "中文|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（中文）.md",
+   "target": "relecture|premier-souffle-peur-du-direct-relu-2026-12-04",
+   "relation": "relu_par"
+  },
+  {
+   "source": "संस्कृतम्|Ipsy-Time_2026-11-14__YTIME_MATINALE_VOCAL（संस्कृतम्）.md",
+   "target": "relecture|premier-souffle-peur-du-direct-relu-2026-12-04",
    "relation": "relu_par"
   }
  ]
