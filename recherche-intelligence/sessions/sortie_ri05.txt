@@ -1,0 +1,107 @@
+=== passe 05, lecture AVEC dokimasia de la négation ===
+unités: 27 (21 définitions + 5 exigences G + 1 comparaison interculturelle H) ; axes: 10 ; OBJET : le bloc F, la lecture déclarée de l'IA, lu par l'instance elle-même
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+  empreinte sha256[:16] matrice 27      : 3833f482fccf5e8b (attendu 3833f482fccf5e8b dok / d8a9b900beee6268 naïf)
+
+— II. profil d'axes de la lecture déclarée de l'IA (F), % de la masse —
+  mesurer=0.0%  creer=43.5%  conformer=0.0%  discerner=28.2%  agir=28.2%  sentir=0.0%  social=0.0%  servir=0.0%  transcender=0.0%  perfectible=0.0%
+  part d'axes de définition : 100.0%   part d'axes d'exigence (conformer+servir) : 0.0%
+
+— III. l'artefact de l'auto-lecture mesuré en pleine lumière —
+  F -> grille du guichet : 1.000 (avec la négation comptée ; la clause « ne se plie pas à la norme » porte le mot nié)
+
+— IV. les 27 unités classées par distance à la lecture IA déclarée (F) —
+  proche  0.126  Conceptions états-uniennes populaires (Sternberg, 1981)
+  proche  0.295  Sternberg (1985)
+  proche  0.419  Prajñā (Canon pali, ~Ve-IIIe av. J.-C.)
+  proche  0.430  L'entendement (Descartes, Regulae, 1628)
+  proche  0.457  France Travail, référentiel de compétences (2025)
+  proche  0.503  WEF, 10 skills for the fourth industrial revolution (janvier 2016)
+  proche  0.513  Zhi 智 (Analectes, ~500-300 av. J.-C.)
+  proche  0.522  Wechsler (1939)
+  loin    1.000  France Travail, offre d'emploi et attentes des recruteurs (2025-2026)
+  loin    1.000  La grille du guichet (vécu consigné, 3 décembre 2026)
+  loin    1.000  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pensée créative)
+  loin    1.000  Salovey et Mayer (1990)
+  loin    1.000  Spearman (1904)
+  loin    1.000  Terman (1916)
+
+— V. la lecture IA (F) contre chaque centre de culture —
+  Antiquité gréco-arabe                                0.692
+  Sagesses orientales (Chine, Inde)                    0.429
+  Occident moderne (1628-1963)                         0.581
+  Élargissements et critique (1981-1990)               0.413
+  Conceptions populaires comparées                     0.370
+  Exigence contemporaine (marché, guichet, institutions) 0.717
+  Lecture IA déclarée                                  -0.000
+
+— VI. stabilité interne de F : distance entre les deux moitiés de son propre résumé —
+  d(moitié 1, moitié 2) de F : 0.423   (découpage en deux moitiés : choix déclaré, raté n°7)
+
+— VII. l'instrument se relit : le lexique des dix axes vectorisé sur lui-même —
+  lexique -> F (lecture IA)          : 0.470
+  lexique -> grille du guichet       : 0.574
+  lexique -> centre exigence G+E     : 0.181
+  axes présents dans le lexique lu par lui-même : ['agir', 'conformer', 'creer', 'discerner', 'mesurer', 'perfectible', 'sentir', 'servir', 'social', 'transcender']
+
+=== passe 05, lecture SANS dokimasia de la négation ===
+unités: 27 (21 définitions + 5 exigences G + 1 comparaison interculturelle H) ; axes: 10 ; OBJET : le bloc F, la lecture déclarée de l'IA, lu par l'instance elle-même
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+  empreinte sha256[:16] matrice 27      : d8a9b900beee6268 (attendu 3833f482fccf5e8b dok / d8a9b900beee6268 naïf)
+
+— II. profil d'axes de la lecture déclarée de l'IA (F), % de la masse —
+  mesurer=0.0%  creer=33.9%  conformer=22.0%  discerner=22.0%  agir=22.0%  sentir=0.0%  social=0.0%  servir=0.0%  transcender=0.0%  perfectible=0.0%
+  part d'axes de définition : 78.0%   part d'axes d'exigence (conformer+servir) : 22.0%
+
+— III. l'artefact de l'auto-lecture mesuré en pleine lumière —
+  F -> grille du guichet : 0.373 (sans la négation comptée ; la clause « ne se plie pas à la norme » porte le mot nié)
+
+— IV. les 27 unités classées par distance à la lecture IA déclarée (F) —
+  proche  0.212  Conceptions états-uniennes populaires (Sternberg, 1981)
+  proche  0.283  L'entendement (Descartes, Regulae, 1628)
+  proche  0.317  France Travail, référentiel de compétences (2025)
+  proche  0.364  Sternberg (1985)
+  proche  0.373  La grille du guichet (vécu consigné, 3 décembre 2026)
+  proche  0.476  Prajñā (Canon pali, ~Ve-IIIe av. J.-C.)
+  proche  0.502  Nisbett, The Geography of Thought (Free Press, 2003)
+  proche  0.552  WEF, 10 skills for the fourth industrial revolution (janvier 2016)
+  loin    0.776  Galton (Hereditary Genius, 1869)
+  loin    0.776  Gould (1981)
+  loin    1.000  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pensée créative)
+  loin    1.000  Salovey et Mayer (1990)
+  loin    1.000  Spearman (1904)
+  loin    1.000  Terman (1916)
+
+— V. la lecture IA (F) contre chaque centre de culture —
+  Antiquité gréco-arabe                                0.722
+  Sagesses orientales (Chine, Inde)                    0.485
+  Occident moderne (1628-1963)                         0.582
+  Élargissements et critique (1981-1990)               0.471
+  Conceptions populaires comparées                     0.236
+  Exigence contemporaine (marché, guichet, institutions) 0.465
+  Lecture IA déclarée                                  -0.000
+
+— VI. stabilité interne de F : distance entre les deux moitiés de son propre résumé —
+  d(moitié 1, moitié 2) de F : 0.500   (découpage en deux moitiés : choix déclaré, raté n°7)
+
+— VII. l'instrument se relit : le lexique des dix axes vectorisé sur lui-même —
+  lexique -> F (lecture IA)          : 0.386
+  lexique -> grille du guichet       : 0.480
+  lexique -> centre exigence G+E     : 0.172
+  axes présents dans le lexique lu par lui-même : ['agir', 'conformer', 'creer', 'discerner', 'mesurer', 'perfectible', 'sentir', 'servir', 'social', 'transcender']
+
+— VIII. l'instrument contre lui-même : les deux lectures du résumé F —
+  d(F lu AVEC négation, F lu SANS négation) : 0.098
+  profil F dok   : creer=2.61  discerner=1.69  agir=1.69
+  profil F naïf  : creer=2.61  conformer=1.69  discerner=1.69  agir=1.69
+  d(lexique lu AVEC négation, lexique lu SANS) : 0.000  (le lexique ne contient aucun marqueur de négation : aveugle à lui-même, raté n°8)
+
+empreinte de la matrice 27 (dokimasia de la négation appliquée) : 3833f482fccf5e8b
+empreinte de la matrice 27 (la négation comptée comme le mot)     : d8a9b900beee6268
+la session ne décrète rien : elle mesure des distances entre résumés déclarés de textes publics. Lecture déclarée, jamais verdict.
