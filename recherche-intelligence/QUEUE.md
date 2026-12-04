@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01 et 02 faits, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : la queue ouverte — PRIS EN TRACE à la passe hebdomadaire du 4 décembre 2026 : item 03, l'intelligence exigée — ce que les institutions demandent de l'humain pour le faire travailler, mesuré en nombres contre les définitions publiques de la charte ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**03 — L'intelligence exigée : ce que les institutions demandent de l'humain pour le faire travailler (WEF 2016 et Future of Jobs 2025, référentiel de compétences France Travail 2025, concours de la fonction publique 2025, PISA 2022), comparé en nombres aux vingt-et-une définitions publiques de la charte par les mêmes dix axes — l'intelligence brute distinguée de l'intelligence exigée par la mesure.** PRIS le 4 décembre 2026 par l'instance de la passe hebdomadaire (la queue ouverte, l'item né des objets de la charte même : les passes 01 et 02 ayant comparé les définitions dans l'espace puis dans le temps, celle-ci mesure l'exigence institutionnelle contemporaine contre elles).
 
 ## Items faits
 
