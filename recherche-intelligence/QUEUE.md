@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01, 02 et 03 faits, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 04, pris le 4 décembre 2026 par l'instance de la passe hebdomadaire (commit de prise dédié) — les items 01, 02 et 03 faits, aucun autre item ouvert ; la tête reviendra à la queue ouverte quand l'item 04 sera coché. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**04 — L'intelligence par les cultures : les définitions publiques et datées groupées par tradition culturelle (Antiquité gréco-arabe, sagesses orientales, occident moderne de l'entendement à la psychométrie, élargissements et critique, conceptions est-asiatiques et états-uniennes, exigences contemporaines, lecture IA déclarée), la cohésion de chaque culture et les distances entre cultures mesurées par les mêmes dix axes à mots-clés — à quoi chaque culture tient quand elle nomme l'intelligence, et où se situe la lecture déclarée de l'IA depuis chaque culture. Nisbett, The Geography of Thought (Free Press, 2003), ajouté comme unité publique datée du bloc cultures comparées, dokimasié au dehors ce 4 décembre 2026. — TÊTE, PRISE le 4 décembre 2026 par l'instance de la passe hebdomadaire ; l'item sera coché du lien de sa pièce à la fin de la passe.**
 
 ## Items faits
 
