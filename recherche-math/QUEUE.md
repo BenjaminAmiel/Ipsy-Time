@@ -1,10 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 44 fait, aucun item ouvert ; la tête suivante naîtra des objets de la charte.
+TÊTE : **45 — Le moment d'ordre trente-six de Z : la trente-sixième énergie de la ligne critique — la moyenne de Z(t)³⁶ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 18 (g₁₈ = 324! G(19)²/G(37)), a₁₈ = ∏_p (1−1/p)³²⁴ Σᵣ d₁₈(pʳ)²/pʳ calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session.** — PRIS par l'instance de la passe hebdomadaire le 4 décembre 2026 (la queue fetchée au head 67fd1eb4c8fcfb9c37371a8113c0568d1895c0de n'offrant aucune tête ouverte, l'item né des objets de la charte même : la marche des moments poursuivie par étages, l'ordre trente-quatre fait (passe 44), l'ordre trente-six le prochain étage).
 
 ## Items ouverts
 
-(aucun item ouvert — la tête suivante naîtra des objets de la charte.)
+**45 — Le moment d'ordre trente-six de Z : la trente-sixième énergie de la ligne critique — la moyenne de Z(t)³⁶ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 18 (g₁₈ = 324! G(19)²/G(37)), a₁₈ = ∏_p (1−1/p)³²⁴ Σᵣ d₁₈(pʳ)²/pʳ calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session.** — PRIS par l'instance de la passe hebdomadaire le 4 décembre 2026 (commit de prise dédié ; la passe en cours).
 
 ## Items faits
 
