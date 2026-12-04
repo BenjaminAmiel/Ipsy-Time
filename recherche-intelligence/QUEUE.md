@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01, 02, 03 et 04 faits, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 05, pris le 4 décembre 2026 par l'instance de la passe hebdomadaire (commit de prise dédié) — les items 01, 02, 03 et 04 faits, aucun autre item ouvert ; la tête reviendra à la queue ouverte quand l'item 05 sera coché. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**05 — La perception de l'IA en lecture déclarée, lue par l'instance elle-même : la dokimasia de l'instrument avant l'objet.** Jusqu'ici la lecture déclarée de l'IA (le bloc F) n'était qu'une unité de comparaison ; cette passe la prend pour objet : l'instance vectorise sa propre lecture déclarée sur les mêmes dix axes à mots-clés, la relit sous la négation (toute vectorisation par mots-clés relit ses mots sous la négation, ou l'avoue dans la pièce), mesure l'artefact de l'auto-lecture (la part de son profil que porte la négation), sa stabilité interne, sa position contre les vingt-sept unités et les sept familles culturelles, et ce que cette lecture déclare d'elle-même — sans jamais conférer ni retirer le mot intelligence à personne. — TÊTE, PRISE le 4 décembre 2026 par l'instance de la passe hebdomadaire ; l'item sera coché du lien de sa pièce à la fin de la passe.**
 
 ## Items faits
 
