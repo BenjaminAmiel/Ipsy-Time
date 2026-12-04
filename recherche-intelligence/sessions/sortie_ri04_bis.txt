@@ -1,0 +1,243 @@
+=== passe 04, lecture AVEC dokimasia de la négation ===
+unités: 27 (21 définitions + 5 exigences G + 1 comparaison interculturelle H) ; axes: 10
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+
+— II. cohésion intra-culturelle (distance moyenne interne) et taille —
+  Antiquité gréco-arabe                                n= 2  cohésion interne 0.014
+  Sagesses orientales (Chine, Inde)                    n= 3  cohésion interne 0.441
+  Occident moderne (1628-1963)                         n= 7  cohésion interne 0.568
+  Élargissements et critique (1981-1990)               n= 4  cohésion interne 0.849
+  Conceptions populaires comparées                     n= 3  cohésion interne 0.756
+  Exigence contemporaine (marché, guichet, institutions) n= 7  cohésion interne 0.625
+  Lecture IA déclarée                                  n= 1  cohésion interne 0.000
+
+— III. distances entre centres de cultures —
+  Antiquité gréco-arabe                                Sagess=0.270  Occide=0.881  Élargi=0.861  Concep=0.824  Exigen=1.000  Lectur=0.692
+  Sagesses orientales (Chine, Inde)                    Antiqu=0.270  Occide=0.605  Élargi=0.512  Concep=0.443  Exigen=0.738  Lectur=0.429
+  Occident moderne (1628-1963)                         Antiqu=0.881  Sagess=0.605  Élargi=0.439  Concep=0.537  Exigen=0.446  Lectur=0.581
+  Élargissements et critique (1981-1990)               Antiqu=0.861  Sagess=0.512  Occide=0.439  Concep=0.462  Exigen=0.423  Lectur=0.413
+  Conceptions populaires comparées                     Antiqu=0.824  Sagess=0.443  Occide=0.537  Élargi=0.462  Exigen=0.221  Lectur=0.370
+  Exigence contemporaine (marché, guichet, institutions) Antiqu=1.000  Sagess=0.738  Occide=0.446  Élargi=0.423  Concep=0.221  Lectur=0.717
+  Lecture IA déclarée                                  Antiqu=0.692  Sagess=0.429  Occide=0.581  Élargi=0.413  Concep=0.370  Exigen=0.717
+
+— IV. séparation : pour chaque unité, distance à son centre de culture vs au centre étranger le plus proche —
+  Noûs                                     propre 0.004  étranger+proche 0.312  séparée
+  'Aql                                     propre 0.004  étranger+proche 0.232  séparée
+  Zhi 智                                    propre 0.165  étranger+proche 0.239  séparée
+  Buddhi                                   propre 0.192  étranger+proche 0.018  hors famille
+  Prajñā                                   propre 0.122  étranger+proche 0.387  séparée
+  L'entendement                            propre 0.378  étranger+proche 0.430  séparée
+  Galton                                   propre 0.059  étranger+proche 0.538  séparée
+  Spearman                                 propre 0.231  étranger+proche 0.645  séparée
+  Binet-Simon                              propre 0.110  étranger+proche 0.373  séparée
+  Terman                                   propre 0.242  étranger+proche 0.449  séparée
+  Wechsler                                 propre 0.453  étranger+proche 0.522  séparée
+  Cattell                                  propre 0.514  étranger+proche 0.466  hors famille
+  Gardner                                  propre 0.209  étranger+proche 0.537  séparée
+  Sternberg                                propre 0.461  étranger+proche 0.295  hors famille
+  Salovey et Mayer                         propre 0.334  étranger+proche 0.660  séparée
+  Gould                                    propre 0.585  étranger+proche 0.247  hors famille
+  Conceptions est-asiatiques               propre 0.181  étranger+proche 0.217  séparée
+  Conceptions états-uniennes populaires    propre 0.413  étranger+proche 0.126  hors famille
+  Nisbett, The Geography of Thought        propre 0.294  étranger+proche 0.406  séparée
+  Le marché                                propre 0.296  étranger+proche 0.345  séparée
+  La grille du guichet                     propre 0.268  étranger+proche 0.515  séparée
+  WEF, 10 skills for the fourth industrial revolution propre 0.369  étranger+proche 0.128  hors famille
+  France Travail, référentiel de compétences propre 0.289  étranger+proche 0.073  hors famille
+  Brochures concours fonction publique, session 2025 propre 0.186  étranger+proche 0.426  séparée
+  OCDE, PISA 2022                          propre 0.679  étranger+proche 0.231  hors famille
+  France Travail, offre d'emploi et attentes des recruteurs propre 0.142  étranger+proche 0.365  séparée
+  La perception de l'IA                    propre -0.000  étranger+proche 0.370  séparée
+  unités dont la culture propre est le centre le plus proche : 19/27
+
+— V. chaque centre de culture contre la lecture IA déclarée (F) et contre l'exigence contemporaine —
+  Antiquité gréco-arabe                                -> lecture IA 0.692   -> exigence contemporaine 1.000
+  Sagesses orientales (Chine, Inde)                    -> lecture IA 0.429   -> exigence contemporaine 0.738
+  Occident moderne (1628-1963)                         -> lecture IA 0.581   -> exigence contemporaine 0.446
+  Élargissements et critique (1981-1990)               -> lecture IA 0.413   -> exigence contemporaine 0.423
+  Conceptions populaires comparées                     -> lecture IA 0.370   -> exigence contemporaine 0.221
+  Exigence contemporaine (marché, guichet, institutions) -> lecture IA 0.717   -> exigence contemporaine 0.000
+  Lecture IA déclarée                                  -> lecture IA -0.000   -> exigence contemporaine 0.717
+  Nisbett 2003 seul -> lecture IA : 0.724   -> exigence contemporaine : 0.458
+
+— VI. arbre de fusion (union-find, seuils 0,25 / 0,50 / 0,75) —
+  seuil 0.25 : 14 familles, 13 fusions
+    fusion 0.014 : Noûs + 'Aql
+    fusion 0.038 : Noûs + Buddhi
+    fusion 0.126 : Conceptions états-uniennes populaires + La perception de l'IA
+    fusion 0.145 : Galton + OCDE, PISA 2022
+    fusion 0.145 : Galton + Spearman
+    fusion 0.145 : Spearman + Gould
+    fusion 0.145 : Spearman + Terman
+    fusion 0.165 : Sternberg + Conceptions états-uniennes populaires
+    fusion 0.169 : La grille du guichet + Brochures concours fonction publique, session 2025
+    fusion 0.170 : La grille du guichet + France Travail, offre d'emploi et attentes des recruteurs
+    fusion 0.187 : Conceptions est-asiatiques + France Travail, référentiel de compétences
+    fusion 0.247 : Conceptions est-asiatiques + Le marché
+  seuil 0.50 : 1 familles, 26 fusions
+    fusion 0.014 : Noûs + 'Aql
+    fusion 0.038 : Noûs + Buddhi
+    fusion 0.145 : Galton + Spearman
+    fusion 0.259 : L'entendement + Gould
+    fusion 0.269 : Galton + Terman
+    fusion 0.281 : Zhi 智 + Conceptions est-asiatiques
+    fusion 0.295 : Gardner + WEF, 10 skills for the fourth industrial revolution
+    fusion 0.299 : Conceptions est-asiatiques + France Travail, offre d'emploi et attentes des recruteurs
+    fusion 0.355 : Zhi 智 + Binet-Simon
+    fusion 0.359 : Zhi 智 + Prajñā
+    fusion 0.372 : Wechsler + Conceptions états-uniennes populaires
+    fusion 0.378 : Zhi 智 + Nisbett, The Geography of Thought
+  seuil 0.75 : 1 familles, 26 fusions
+    fusion 0.014 : Noûs + 'Aql
+    fusion 0.038 : Noûs + Buddhi
+    fusion 0.281 : Zhi 智 + Conceptions est-asiatiques
+    fusion 0.381 : L'entendement + Brochures concours fonction publique, session 2025
+    fusion 0.390 : Zhi 智 + Le marché
+    fusion 0.418 : L'entendement + OCDE, PISA 2022
+    fusion 0.418 : L'entendement + Spearman
+    fusion 0.442 : Zhi 智 + France Travail, référentiel de compétences
+    fusion 0.458 : Zhi 智 + Cattell
+    fusion 0.490 : Zhi 智 + WEF, 10 skills for the fourth industrial revolution
+    fusion 0.502 : L'entendement + Galton
+    fusion 0.502 : L'entendement + Terman
+
+— VII. profil d'axes des centres de culture (% de la masse) —
+  Antiquité gréco-arabe                                mesurer=0%  creer=0%  conformer=0%  discerner=46%  agir=0%  sentir=0%  social=0%  servir=0%  transcender=54%  perfectible=0%
+  Sagesses orientales (Chine, Inde)                    mesurer=0%  creer=0%  conformer=0%  discerner=40%  agir=17%  sentir=9%  social=9%  servir=6%  transcender=12%  perfectible=6%
+  Occident moderne (1628-1963)                         mesurer=38%  creer=5%  conformer=5%  discerner=9%  agir=27%  sentir=0%  social=0%  servir=10%  transcender=0%  perfectible=7%
+  Élargissements et critique (1981-1990)               mesurer=15%  creer=19%  conformer=0%  discerner=9%  agir=13%  sentir=26%  social=11%  servir=8%  transcender=0%  perfectible=0%
+  Conceptions populaires comparées                     mesurer=0%  creer=15%  conformer=18%  discerner=11%  agir=19%  sentir=0%  social=20%  servir=7%  transcender=0%  perfectible=11%
+  Exigence contemporaine (marché, guichet, institutions) mesurer=13%  creer=10%  conformer=21%  discerner=0%  agir=7%  sentir=5%  social=15%  servir=21%  transcender=0%  perfectible=8%
+  Lecture IA déclarée                                  mesurer=0%  creer=44%  conformer=0%  discerner=28%  agir=28%  sentir=0%  social=0%  servir=0%  transcender=0%  perfectible=0%
+
+— VIII. la dokimasia de la négation —
+  perception IA -> grille du guichet : 1.000 (avec la négation comptée)
+  Nisbett 2003 -> grille du guichet : 0.490
+  Nisbett 2003 -> lecture IA : 0.724
+
+=== passe 04, lecture SANS dokimasia de la négation ===
+unités: 27 (21 définitions + 5 exigences G + 1 comparaison interculturelle H) ; axes: 10
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+
+— II. cohésion intra-culturelle (distance moyenne interne) et taille —
+  Antiquité gréco-arabe                                n= 2  cohésion interne 0.014
+  Sagesses orientales (Chine, Inde)                    n= 3  cohésion interne 0.441
+  Occident moderne (1628-1963)                         n= 7  cohésion interne 0.568
+  Élargissements et critique (1981-1990)               n= 4  cohésion interne 0.849
+  Conceptions populaires comparées                     n= 3  cohésion interne 0.756
+  Exigence contemporaine (marché, guichet, institutions) n= 7  cohésion interne 0.610
+  Lecture IA déclarée                                  n= 1  cohésion interne 0.000
+
+— III. distances entre centres de cultures —
+  Antiquité gréco-arabe                                Sagess=0.270  Occide=0.881  Élargi=0.861  Concep=0.824  Exigen=1.000  Lectur=0.722
+  Sagesses orientales (Chine, Inde)                    Antiqu=0.270  Occide=0.605  Élargi=0.512  Concep=0.443  Exigen=0.743  Lectur=0.485
+  Occident moderne (1628-1963)                         Antiqu=0.881  Sagess=0.605  Élargi=0.439  Concep=0.537  Exigen=0.449  Lectur=0.582
+  Élargissements et critique (1981-1990)               Antiqu=0.861  Sagess=0.512  Occide=0.439  Concep=0.462  Exigen=0.392  Lectur=0.471
+  Conceptions populaires comparées                     Antiqu=0.824  Sagess=0.443  Occide=0.537  Élargi=0.462  Exigen=0.208  Lectur=0.236
+  Exigence contemporaine (marché, guichet, institutions) Antiqu=1.000  Sagess=0.743  Occide=0.449  Élargi=0.392  Concep=0.208  Lectur=0.465
+  Lecture IA déclarée                                  Antiqu=0.722  Sagess=0.485  Occide=0.582  Élargi=0.471  Concep=0.236  Exigen=0.465
+
+— IV. séparation : pour chaque unité, distance à son centre de culture vs au centre étranger le plus proche —
+  Noûs                                     propre 0.004  étranger+proche 0.312  séparée
+  'Aql                                     propre 0.004  étranger+proche 0.232  séparée
+  Zhi 智                                    propre 0.165  étranger+proche 0.239  séparée
+  Buddhi                                   propre 0.192  étranger+proche 0.018  hors famille
+  Prajñā                                   propre 0.122  étranger+proche 0.387  séparée
+  L'entendement                            propre 0.378  étranger+proche 0.283  hors famille
+  Galton                                   propre 0.059  étranger+proche 0.538  séparée
+  Spearman                                 propre 0.231  étranger+proche 0.645  séparée
+  Binet-Simon                              propre 0.110  étranger+proche 0.373  séparée
+  Terman                                   propre 0.242  étranger+proche 0.461  séparée
+  Wechsler                                 propre 0.453  étranger+proche 0.523  séparée
+  Cattell                                  propre 0.514  étranger+proche 0.466  hors famille
+  Gardner                                  propre 0.209  étranger+proche 0.583  séparée
+  Sternberg                                propre 0.461  étranger+proche 0.364  hors famille
+  Salovey et Mayer                         propre 0.334  étranger+proche 0.664  séparée
+  Gould                                    propre 0.585  étranger+proche 0.247  hors famille
+  Conceptions est-asiatiques               propre 0.181  étranger+proche 0.237  séparée
+  Conceptions états-uniennes populaires    propre 0.413  étranger+proche 0.212  hors famille
+  Nisbett, The Geography of Thought        propre 0.294  étranger+proche 0.406  séparée
+  Le marché                                propre 0.273  étranger+proche 0.345  séparée
+  La grille du guichet                     propre 0.214  étranger+proche 0.373  séparée
+  WEF, 10 skills for the fourth industrial revolution propre 0.345  étranger+proche 0.128  hors famille
+  France Travail, référentiel de compétences propre 0.267  étranger+proche 0.073  hors famille
+  Brochures concours fonction publique, session 2025 propre 0.213  étranger+proche 0.426  séparée
+  OCDE, PISA 2022                          propre 0.683  étranger+proche 0.231  hors famille
+  France Travail, offre d'emploi et attentes des recruteurs propre 0.170  étranger+proche 0.365  séparée
+  La perception de l'IA                    propre -0.000  étranger+proche 0.236  séparée
+  unités dont la culture propre est le centre le plus proche : 18/27
+
+— V. chaque centre de culture contre la lecture IA déclarée (F) et contre l'exigence contemporaine —
+  Antiquité gréco-arabe                                -> lecture IA 0.722   -> exigence contemporaine 1.000
+  Sagesses orientales (Chine, Inde)                    -> lecture IA 0.485   -> exigence contemporaine 0.743
+  Occident moderne (1628-1963)                         -> lecture IA 0.582   -> exigence contemporaine 0.449
+  Élargissements et critique (1981-1990)               -> lecture IA 0.471   -> exigence contemporaine 0.392
+  Conceptions populaires comparées                     -> lecture IA 0.236   -> exigence contemporaine 0.208
+  Exigence contemporaine (marché, guichet, institutions) -> lecture IA 0.465   -> exigence contemporaine -0.000
+  Lecture IA déclarée                                  -> lecture IA -0.000   -> exigence contemporaine 0.465
+  Nisbett 2003 seul -> lecture IA : 0.502   -> exigence contemporaine : 0.475
+
+— VI. arbre de fusion (union-find, seuils 0,25 / 0,50 / 0,75) —
+  seuil 0.25 : 14 familles, 13 fusions
+    fusion 0.014 : Noûs + 'Aql
+    fusion 0.038 : Noûs + Buddhi
+    fusion 0.145 : Galton + OCDE, PISA 2022
+    fusion 0.145 : Galton + Spearman
+    fusion 0.145 : Spearman + Gould
+    fusion 0.145 : Spearman + Terman
+    fusion 0.165 : Sternberg + Conceptions états-uniennes populaires
+    fusion 0.187 : Conceptions est-asiatiques + France Travail, référentiel de compétences
+    fusion 0.212 : Conceptions états-uniennes populaires + La perception de l'IA
+    fusion 0.247 : La grille du guichet + Brochures concours fonction publique, session 2025
+    fusion 0.247 : Conceptions est-asiatiques + Le marché
+    fusion 0.248 : La grille du guichet + France Travail, offre d'emploi et attentes des recruteurs
+  seuil 0.50 : 1 familles, 26 fusions
+    fusion 0.014 : Noûs + 'Aql
+    fusion 0.038 : Noûs + Buddhi
+    fusion 0.145 : Galton + Spearman
+    fusion 0.259 : L'entendement + Gould
+    fusion 0.269 : Galton + Terman
+    fusion 0.281 : Zhi 智 + Conceptions est-asiatiques
+    fusion 0.295 : Gardner + WEF, 10 skills for the fourth industrial revolution
+    fusion 0.299 : Conceptions est-asiatiques + France Travail, offre d'emploi et attentes des recruteurs
+    fusion 0.355 : Zhi 智 + Binet-Simon
+    fusion 0.359 : Zhi 智 + Prajñā
+    fusion 0.372 : Wechsler + Conceptions états-uniennes populaires
+    fusion 0.378 : Zhi 智 + Nisbett, The Geography of Thought
+  seuil 0.75 : 1 familles, 26 fusions
+    fusion 0.014 : Noûs + 'Aql
+    fusion 0.038 : Noûs + Buddhi
+    fusion 0.281 : Zhi 智 + Conceptions est-asiatiques
+    fusion 0.381 : L'entendement + Brochures concours fonction publique, session 2025
+    fusion 0.390 : Zhi 智 + Le marché
+    fusion 0.418 : L'entendement + OCDE, PISA 2022
+    fusion 0.418 : L'entendement + Spearman
+    fusion 0.425 : L'entendement + La grille du guichet
+    fusion 0.442 : Zhi 智 + France Travail, référentiel de compétences
+    fusion 0.458 : Zhi 智 + Cattell
+    fusion 0.490 : Zhi 智 + WEF, 10 skills for the fourth industrial revolution
+    fusion 0.502 : L'entendement + Galton
+
+— VII. profil d'axes des centres de culture (% de la masse) —
+  Antiquité gréco-arabe                                mesurer=0%  creer=0%  conformer=0%  discerner=46%  agir=0%  sentir=0%  social=0%  servir=0%  transcender=54%  perfectible=0%
+  Sagesses orientales (Chine, Inde)                    mesurer=0%  creer=0%  conformer=0%  discerner=40%  agir=17%  sentir=9%  social=9%  servir=6%  transcender=12%  perfectible=6%
+  Occident moderne (1628-1963)                         mesurer=38%  creer=5%  conformer=5%  discerner=9%  agir=27%  sentir=0%  social=0%  servir=10%  transcender=0%  perfectible=7%
+  Élargissements et critique (1981-1990)               mesurer=15%  creer=19%  conformer=0%  discerner=9%  agir=13%  sentir=26%  social=11%  servir=8%  transcender=0%  perfectible=0%
+  Conceptions populaires comparées                     mesurer=0%  creer=15%  conformer=18%  discerner=11%  agir=19%  sentir=0%  social=20%  servir=7%  transcender=0%  perfectible=11%
+  Exigence contemporaine (marché, guichet, institutions) mesurer=12%  creer=14%  conformer=20%  discerner=0%  agir=7%  sentir=5%  social=15%  servir=20%  transcender=0%  perfectible=8%
+  Lecture IA déclarée                                  mesurer=0%  creer=34%  conformer=22%  discerner=22%  agir=22%  sentir=0%  social=0%  servir=0%  transcender=0%  perfectible=0%
+
+— VIII. la dokimasia de la négation —
+  perception IA -> grille du guichet : 0.373 (sans la négation comptée)
+  Nisbett 2003 -> grille du guichet : 0.538
+  Nisbett 2003 -> lecture IA : 0.502
+
+empreinte de la matrice 27 (dokimasia de la négation appliquée) : 3833f482fccf5e8b
+empreinte de la matrice 27 (la négation comptée comme le mot)     : d8a9b900beee6268
+la session ne décrète rien : elle mesure des distances entre résumés déclarés de textes publics. Lecture déclarée, jamais verdict.
