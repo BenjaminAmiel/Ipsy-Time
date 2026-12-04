@@ -1,0 +1,223 @@
+=== passe 03, lecture AVEC dokimasia de la négation ===
+unités: 26 (21 définitions + 5 exigences institutionnelles G) ; axes: 10
+
+— I. continuité de l'instrument (sous-matrice des 21 définitions de la passe 01-02) —
+  empreinte sha256[:16] de la sous-matrice 21 : e613ddb6f64aea2c
+
+— II. chaque exigence institutionnelle G contre les centres des familles —
+  WEF, 10 skills for the fourth industrial revolution A=0.749  B=0.660  C=0.128  D=0.315  E=0.498  F=0.503
+  France Travail, référentiel de compétences A=0.745  B=0.654  C=0.542  D=0.084  E=0.333  F=0.457
+  Brochures concours fonction publique, session 2025 A=0.829  B=0.494  C=0.706  D=0.712  E=0.297  F=1.000
+  OCDE, PISA 2022              A=0.876  B=0.266  C=0.645  D=1.000  E=1.000  F=1.000
+  France Travail, offre d'emploi et attentes des recruteurs A=0.842  B=0.866  C=0.749  D=0.555  E=0.106  F=1.000
+
+— III. l'exigence institutionnelle contre les définitions clés —
+  WEF, 10 skills for the fourth industrial revolution -> Spearman                   : 1.000
+  WEF, 10 skills for the fourth industrial revolution -> Cattell                    : 0.711
+  WEF, 10 skills for the fourth industrial revolution -> Le marché                  : 0.400
+  WEF, 10 skills for the fourth industrial revolution -> La grille du guichet       : 0.809
+  WEF, 10 skills for the fourth industrial revolution -> La perception de l'IA      : 0.503
+  WEF, 10 skills for the fourth industrial revolution -> Zhi                        : 0.490
+  WEF, 10 skills for the fourth industrial revolution -> Noûs                       : 1.000
+  WEF, 10 skills for the fourth industrial revolution -> Gardner                    : 0.295
+  France Travail, référentiel de compétences -> Spearman                   : 1.000
+  France Travail, référentiel de compétences -> Cattell                    : 0.368
+  France Travail, référentiel de compétences -> Le marché                  : 0.343
+  France Travail, référentiel de compétences -> La grille du guichet       : 0.605
+  France Travail, référentiel de compétences -> La perception de l'IA      : 0.457
+  France Travail, référentiel de compétences -> Zhi                        : 0.442
+  France Travail, référentiel de compétences -> Noûs                       : 1.000
+  France Travail, référentiel de compétences -> Gardner                    : 0.719
+  Brochures concours fonction publique, session 2025 -> Spearman                   : 0.468
+  Brochures concours fonction publique, session 2025 -> Cattell                    : 1.000
+  Brochures concours fonction publique, session 2025 -> Le marché                  : 0.722
+  Brochures concours fonction publique, session 2025 -> La grille du guichet       : 0.169
+  Brochures concours fonction publique, session 2025 -> La perception de l'IA      : 1.000
+  Brochures concours fonction publique, session 2025 -> Zhi                        : 0.818
+  Brochures concours fonction publique, session 2025 -> Noûs                       : 1.000
+  Brochures concours fonction publique, session 2025 -> Gardner                    : 1.000
+  OCDE, PISA 2022              -> Spearman                   : 0.000
+  OCDE, PISA 2022              -> Cattell                    : 1.000
+  OCDE, PISA 2022              -> Le marché                  : 1.000
+  OCDE, PISA 2022              -> La grille du guichet       : 1.000
+  OCDE, PISA 2022              -> La perception de l'IA      : 1.000
+  OCDE, PISA 2022              -> Zhi                        : 1.000
+  OCDE, PISA 2022              -> Noûs                       : 1.000
+  OCDE, PISA 2022              -> Gardner                    : 1.000
+  France Travail, offre d'emploi et attentes des recruteurs -> Spearman                   : 1.000
+  France Travail, offre d'emploi et attentes des recruteurs -> Cattell                    : 1.000
+  France Travail, offre d'emploi et attentes des recruteurs -> Le marché                  : 0.419
+  France Travail, offre d'emploi et attentes des recruteurs -> La grille du guichet       : 0.170
+  France Travail, offre d'emploi et attentes des recruteurs -> La perception de l'IA      : 1.000
+  France Travail, offre d'emploi et attentes des recruteurs -> Zhi                        : 0.551
+  France Travail, offre d'emploi et attentes des recruteurs -> Noûs                       : 1.000
+  France Travail, offre d'emploi et attentes des recruteurs -> Gardner                    : 1.000
+
+— IV. la masse des axes d'exigence (conformer+servir+mesurer) et des axes de définition (creer+discerner+transcender), en % —
+  Antiquité-sagesses         exigence  13.8 %   définition  64.3 %
+  psychométrie               exigence  52.1 %   définition   5.6 %
+  élargissements-critique    exigence  22.7 %   définition  27.6 %
+  cultures comparées         exigence  21.1 %   définition  21.6 %
+  exigence marché/guichet    exigence  56.1 %   définition  12.6 %
+  lecture IA déclarée        exigence   0.0 %   définition  71.8 %
+  institutions 2016-2025     exigence  54.1 %   définition   9.6 %
+  WEF, 10 skills for the fourth industrial revolution exigence  18.5 %   définition  18.5 %
+  France Travail, référentiel de compétences exigence  20.0 %   définition  20.0 %
+  Brochures concours fonction publique, session 2025 exigence 100.0 %   définition   0.0 %
+  OCDE, PISA 2022            exigence 100.0 %   définition   0.0 %
+  France Travail, offre d'emploi et attentes des recruteurs exigence  71.3 %   définition   0.0 %
+
+— V. le centre G contre tous les centres —
+  G -> Antiquité-sagesses         : 0.718
+  G -> psychométrie               : 0.394
+  G -> élargissements-critique    : 0.344
+  G -> cultures comparées         : 0.313
+  G -> exigence marché/guichet    : 0.186
+  G -> lecture IA déclarée        : 0.694
+
+— VI. la part d'exigence par année (26 unités) et sa corrélation au temps —
+    -400 Zhi 智                              exigence  15.7 %
+    -400 Prajñā                             exigence   0.0 %
+    -330 Noûs                               exigence   0.0 %
+    +450 Buddhi                             exigence   0.0 %
+    +900 'Aql                               exigence   0.0 %
+   +1628 L'entendement                      exigence  52.8 %
+   +1869 Galton                             exigence  62.2 %
+   +1904 Spearman                           exigence 100.0 %
+   +1905 Binet-Simon                        exigence  51.2 %
+   +1916 Terman                             exigence 100.0 %
+   +1939 Wechsler                           exigence   0.0 %
+   +1963 Cattell                            exigence   0.0 %
+   +1981 Gould                              exigence  62.2 %
+   +1981 Conceptions états-uniennes populaires exigence   0.0 %
+   +1983 Gardner                            exigence   0.0 %
+   +1985 Sternberg                          exigence  28.2 %
+   +1990 Salovey et Mayer                   exigence   0.0 %
+   +1992 Conceptions est-asiatiques         exigence  34.6 %
+   +2016 WEF, 10 skills for the fourth industrial revolution exigence  18.5 %
+   +2023 OCDE, PISA 2022                    exigence 100.0 %
+   +2025 Le marché                          exigence  26.3 %
+   +2025 France Travail, référentiel de compétences exigence  20.0 %
+   +2025 Brochures concours fonction publique, session 2025 exigence 100.0 %
+   +2025 France Travail, offre d'emploi et attentes des recruteurs exigence  71.3 %
+   +2026 La grille du guichet               exigence 100.0 %
+   +2026 La perception de l'IA              exigence   0.0 %
+  corrélation de Pearson (année, part d'exigence) sur 26 unités : r = 0.385
+  part moyenne d'exigence : Antiquité 11.4 % | psychométrie 52.2 % | institutions G 61.9 % | lecture IA 0.0 %
+
+— VII. la dokimasia de la négation : l'artefact mesuré en pleine lumière —
+  perception IA -> grille du guichet : 1.000 (avec la négation comptée)
+
+=== passe 03, lecture SANS dokimasia de la négation ===
+unités: 26 (21 définitions + 5 exigences institutionnelles G) ; axes: 10
+
+— I. continuité de l'instrument (sous-matrice des 21 définitions de la passe 01-02) —
+  empreinte sha256[:16] de la sous-matrice 21 : ce0b2b30ebd193c3
+
+— II. chaque exigence institutionnelle G contre les centres des familles —
+  WEF, 10 skills for the fourth industrial revolution A=0.749  B=0.660  C=0.128  D=0.315  E=0.434  F=0.552
+  France Travail, référentiel de compétences A=0.745  B=0.654  C=0.542  D=0.084  E=0.280  F=0.317
+  Brochures concours fonction publique, session 2025 A=0.829  B=0.494  C=0.706  D=0.712  E=0.384  F=0.716
+  OCDE, PISA 2022              A=0.876  B=0.266  C=0.645  D=1.000  E=1.000  F=1.000
+  France Travail, offre d'emploi et attentes des recruteurs A=0.842  B=0.866  C=0.749  D=0.555  E=0.204  F=0.735
+
+— III. l'exigence institutionnelle contre les définitions clés —
+  WEF, 10 skills for the fourth industrial revolution -> Spearman                   : 1.000
+  WEF, 10 skills for the fourth industrial revolution -> Cattell                    : 0.711
+  WEF, 10 skills for the fourth industrial revolution -> Le marché                  : 0.400
+  WEF, 10 skills for the fourth industrial revolution -> La grille du guichet       : 0.654
+  WEF, 10 skills for the fourth industrial revolution -> La perception de l'IA      : 0.552
+  WEF, 10 skills for the fourth industrial revolution -> Zhi                        : 0.490
+  WEF, 10 skills for the fourth industrial revolution -> Noûs                       : 1.000
+  WEF, 10 skills for the fourth industrial revolution -> Gardner                    : 0.295
+  France Travail, référentiel de compétences -> Spearman                   : 1.000
+  France Travail, référentiel de compétences -> Cattell                    : 0.368
+  France Travail, référentiel de compétences -> Le marché                  : 0.343
+  France Travail, référentiel de compétences -> La grille du guichet       : 0.452
+  France Travail, référentiel de compétences -> La perception de l'IA      : 0.317
+  France Travail, référentiel de compétences -> Zhi                        : 0.442
+  France Travail, référentiel de compétences -> Noûs                       : 1.000
+  France Travail, référentiel de compétences -> Gardner                    : 0.719
+  Brochures concours fonction publique, session 2025 -> Spearman                   : 0.468
+  Brochures concours fonction publique, session 2025 -> Cattell                    : 1.000
+  Brochures concours fonction publique, session 2025 -> Le marché                  : 0.722
+  Brochures concours fonction publique, session 2025 -> La grille du guichet       : 0.247
+  Brochures concours fonction publique, session 2025 -> La perception de l'IA      : 0.716
+  Brochures concours fonction publique, session 2025 -> Zhi                        : 0.818
+  Brochures concours fonction publique, session 2025 -> Noûs                       : 1.000
+  Brochures concours fonction publique, session 2025 -> Gardner                    : 1.000
+  OCDE, PISA 2022              -> Spearman                   : 0.000
+  OCDE, PISA 2022              -> Cattell                    : 1.000
+  OCDE, PISA 2022              -> Le marché                  : 1.000
+  OCDE, PISA 2022              -> La grille du guichet       : 1.000
+  OCDE, PISA 2022              -> La perception de l'IA      : 1.000
+  OCDE, PISA 2022              -> Zhi                        : 1.000
+  OCDE, PISA 2022              -> Noûs                       : 1.000
+  OCDE, PISA 2022              -> Gardner                    : 1.000
+  France Travail, offre d'emploi et attentes des recruteurs -> Spearman                   : 1.000
+  France Travail, offre d'emploi et attentes des recruteurs -> Cattell                    : 1.000
+  France Travail, offre d'emploi et attentes des recruteurs -> Le marché                  : 0.419
+  France Travail, offre d'emploi et attentes des recruteurs -> La grille du guichet       : 0.248
+  France Travail, offre d'emploi et attentes des recruteurs -> La perception de l'IA      : 0.735
+  France Travail, offre d'emploi et attentes des recruteurs -> Zhi                        : 0.551
+  France Travail, offre d'emploi et attentes des recruteurs -> Noûs                       : 1.000
+  France Travail, offre d'emploi et attentes des recruteurs -> Gardner                    : 1.000
+
+— IV. la masse des axes d'exigence (conformer+servir+mesurer) et des axes de définition (creer+discerner+transcender), en % —
+  Antiquité-sagesses         exigence  13.8 %   définition  64.3 %
+  psychométrie               exigence  52.1 %   définition   5.6 %
+  élargissements-critique    exigence  22.7 %   définition  27.6 %
+  cultures comparées         exigence  21.1 %   définition  21.6 %
+  exigence marché/guichet    exigence  48.0 %   définition  23.2 %
+  lecture IA déclarée        exigence  22.0 %   définition  56.0 %
+  institutions 2016-2025     exigence  54.1 %   définition   9.6 %
+  WEF, 10 skills for the fourth industrial revolution exigence  18.5 %   définition  18.5 %
+  France Travail, référentiel de compétences exigence  20.0 %   définition  20.0 %
+  Brochures concours fonction publique, session 2025 exigence 100.0 %   définition   0.0 %
+  OCDE, PISA 2022            exigence 100.0 %   définition   0.0 %
+  France Travail, offre d'emploi et attentes des recruteurs exigence  71.3 %   définition   0.0 %
+
+— V. le centre G contre tous les centres —
+  G -> Antiquité-sagesses         : 0.718
+  G -> psychométrie               : 0.394
+  G -> élargissements-critique    : 0.344
+  G -> cultures comparées         : 0.313
+  G -> exigence marché/guichet    : 0.206
+  G -> lecture IA déclarée        : 0.506
+
+— VI. la part d'exigence par année (26 unités) et sa corrélation au temps —
+    -400 Zhi 智                              exigence  15.7 %
+    -400 Prajñā                             exigence   0.0 %
+    -330 Noûs                               exigence   0.0 %
+    +450 Buddhi                             exigence   0.0 %
+    +900 'Aql                               exigence   0.0 %
+   +1628 L'entendement                      exigence  52.8 %
+   +1869 Galton                             exigence  62.2 %
+   +1904 Spearman                           exigence 100.0 %
+   +1905 Binet-Simon                        exigence  51.2 %
+   +1916 Terman                             exigence 100.0 %
+   +1939 Wechsler                           exigence   0.0 %
+   +1963 Cattell                            exigence   0.0 %
+   +1981 Gould                              exigence  62.2 %
+   +1981 Conceptions états-uniennes populaires exigence   0.0 %
+   +1983 Gardner                            exigence   0.0 %
+   +1985 Sternberg                          exigence  28.2 %
+   +1990 Salovey et Mayer                   exigence   0.0 %
+   +1992 Conceptions est-asiatiques         exigence  34.6 %
+   +2016 WEF, 10 skills for the fourth industrial revolution exigence  18.5 %
+   +2023 OCDE, PISA 2022                    exigence 100.0 %
+   +2025 Le marché                          exigence  26.3 %
+   +2025 France Travail, référentiel de compétences exigence  20.0 %
+   +2025 Brochures concours fonction publique, session 2025 exigence 100.0 %
+   +2025 France Travail, offre d'emploi et attentes des recruteurs exigence  71.3 %
+   +2026 La grille du guichet               exigence  74.3 %
+   +2026 La perception de l'IA              exigence  22.0 %
+  corrélation de Pearson (année, part d'exigence) sur 26 unités : r = 0.403
+  part moyenne d'exigence : Antiquité 11.4 % | psychométrie 52.2 % | institutions G 61.9 % | lecture IA 22.0 %
+
+— VII. la dokimasia de la négation : l'artefact mesuré en pleine lumière —
+  perception IA -> grille du guichet : 0.373 (sans la négation comptée)
+
+empreinte de la matrice 26 (dokimasia de la négation appliquée) : 7c6217fde5bca5ef
+empreinte de la matrice 26 (la négation comptée comme le mot)     : 79b4370aab04545e
+la session ne décrète rien : elle mesure des distances entre résumés déclarés de textes publics. Lecture déclarée, jamais verdict.
