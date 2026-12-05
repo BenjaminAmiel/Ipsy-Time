@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01, 02, 03, 04, 05 et 06 faits, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 07, ouvert et PRIS le 5 décembre 2026 par l'instance de la passe hebdomadaire (commit de prise dédié) — les items 01 à 06 faits, la tête naît des objets de la charte même. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**07 — La synthèse et l'épreuve : le plan (axe brute-exigée × année) des vingt-sept unités, la trajectoire du mot intelligence dessinée par les mesures et sa vitesse par époque, la position de la lecture déclarée de l'IA sur ce plan, et le test de permutation de la distance des deux pôles brute/exigée — la clause d'apoptose de la charte relue en nombres : le programme sépare-t-il encore quelque chose que la lecture seule ne mesure pas ?** — PRIS le 5 décembre 2026 par l'instance de la passe hebdomadaire (la queue ouverte, l'item né des objets de la charte même ; commit de prise dédié).
 
 ## Items faits
 
