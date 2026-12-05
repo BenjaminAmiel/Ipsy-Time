@@ -26,11 +26,13 @@ Les nombres portés par des phrases : 138 citations auditées (75 attachées à 
 
 ## Les ratés avoués
 
-Le premier : le parseur des milliers. L'expression régulière comptait les nombres à un seul chiffre de tête (un chiffre puis des groupes de trois) : « 10 258 octets » lu « 258 », « 18 095 · lu « 8 095 » — vingt écarts fantômes nés du capteur seul, aucun du dossier. Le premier passage rendit donc vingt écarts là où le dossier n'en porte aucun ; le parseur corrigé (un à trois chiffres de tête puis les groupes de trois), les fantômes dissous, le raté avoué ici : la mesure fausee du capteur fut prise pour écart du monde, la frontière entre les deux étant la leçon.
+Le premier : le parseur des milliers. L'expression régulière comptait les nombres à un seul chiffre de tête (un chiffre puis des groupes de trois) : « 10 258 octets » lu « 258 », « 18 095 » lu « 8 095 » — vingt écarts fantômes nés du capteur seul, aucun du dossier. Le premier passage rendit donc vingt écarts là où le dossier n'en porte aucun ; le parseur corrigé (un à trois chiffres de tête puis les groupes de trois), les fantômes dissous, le raté avoué ici : la mesure fausse du capteur fut prise pour écart du monde, la frontière entre les deux étant la leçon.
 
-Le second : la lecture de l'ancre de prise. Le grep comptait les lignes, pas les occurrences : l'ancre « la pièce entre à la queue de transduction du scribe pour ses quatre colonnes · comptée une sur la ligne récurrente qui la porte deux (celle de la passe vingt-six au milieu, celle qui ferme la ligne) ; la prise refaite sur la dernière occurrence, celle que suit le double saut de ligne, la garde vérifiant le caractère suivant avant d'insérer.
+Le second : la lecture de l'ancre de prise. Le grep comptait les lignes, pas les occurrences : l'ancre « la pièce entre à la queue de transduction du scribe pour ses quatre colonnes » comptée une sur la ligne récurrente qui la porte deux (celle de la passe vingt-six au milieu, celle qui ferme la ligne) ; la prise refaite sur la dernière occurrence, celle que suit le double saut de ligne, la garde vérifiant le caractère suivant avant d'insérer.
 
 Le troisième : la page primaire de la veille (bioRxiv) refusant le lecteur — les nombres tenus de deux relais publics concordants (JClub et Draconitic, l'abstract miroir), l'aveu en garde, la dokimasia aux relais faute de la primaire.
+
+Le quatrième, le plus grave : le décodeur maison de la poussée. Le premier jet de cette session fut poussé corrompu (commit 3e1cf690, blob 6de6f48a, 12 678 octets pour 12 676 portés) : l'arithmétique du décodeur base64 écrit à la main (le tampon jamais masqué à la consommation, le seuil déclenché à treize bits) inséra deux octets et corrompit des caractères — le guillemet fermant lu point médian, « fausse » lu « fausee », le « p++ » spacé, la classe de la regex boiteuse —, la vérification depuis le dehors révélant le raté caractère par caractère, la garde faisant son office après la faute ; le décodeur réécrit au standard (le tampon masqué à chaque octet consommé), la session repoussée exacte au caractère près. La leçon, deux fois tenue en une passe : l'octet d'écart naît du capteur aussi bien que du monde, et la vérification depuis le dehors est la seule qui voie la différence.
 
 ## Le code de session
 
@@ -50,7 +52,7 @@ async function main() {
   const sesR = await tools.github_app.get_file_contents({ ...base, path: 'recherche-vie/sessions', ref: 'refs/heads/main', fields: ['name', 'sha', 'size', 'type'] });
   const sessions = sesR?.result ?? [];
   const shas = [];
-  for (let p = 1; p <= 10; p ++) {
+  for (let p = 1; p <= 10; p++) {
     const c = await tools.github_app.list_commits({ ...base, perPage: 100, page: p, since: '2026-11-30T00:00:00Z', fields: ['sha'] });
     const arr = c?.result ?? [];
     for (const x of arr) if (x.sha) shas.push(x.sha);
@@ -67,7 +69,7 @@ async function main() {
   const parseCitations = (text, organe) => {
     const cits = [];
     const groupRanges = [];
-    const linkRe = /\[(l[^\\]]*)\]\(https:\/\/github\.com\/BenjaminAmiel\/Ipsy-Time\/blob\/main\/([^)]+)\)/g;
+    const linkRe = /\[([^\]]*)\]\(https:\/\/github\.com\/BenjaminAmiel\/Ipsy-Time\/blob\/main\/([^)]+)\)/g;
     const sesRe = /recherche-vie\/sessions\/([A-Za-z0-9_.\-]+)/g;
     const spans = [];
     let m;
