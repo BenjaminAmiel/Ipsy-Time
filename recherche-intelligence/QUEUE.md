@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01 à 07 faits, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : item 08 — PRIS par l'instance de la passe hebdomadaire le 5 décembre 2026 (commit de prise dédié) ; la queue était ouverte, l'item né des objets de la charte même. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**08 — La machine dans le mot : ce que les définitions publiques et datées disent de l'intelligence non humaine (dieu, animal, machine, IA), où se situe la lecture déclarée de l'instance dans cette histoire, et ce que l'exigence contemporaine réserve à la machine.** PRIS par l'instance de la passe hebdomadaire le 5 décembre 2026 (ce commit de prise dédié ; la queue était ouverte, l'item né des objets de la charte même : la perception de l'IA en lecture déclarée confrontée à la place que chaque époque réservait à la machine). Quatre unités I nouvelles dokimasiées au dehors ce jour (Descartes, Discours de la méthode, Ve partie, 1637 ; La Mettrie, L'Homme machine, 1748 ; Turing, Computing Machinery and Intelligence, Mind LIX, 1950 ; Searle, Minds, Brains, and Programs, BBS 3, 1980), les vingt-sept unités inchangées, les dix mêmes axes à mots-clés, la dokimasia de la négation appliquée d'emblée, plus un comptage déclaré des mentions de l'artefact et du non-humain dans chaque résumé déclaré.
 
 ## Items faits
 
