@@ -1,0 +1,174 @@
+=== passe 08, lecture AVEC dokimasia de la négation ===
+unités: 31 (21 définitions + 5 exigences G + 1 H + 4 unités I machine + 1 lecture IA F) ; axes: 10 ; OBJET : la machine dans le mot
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+  empreinte sha256[:16] sous-matrice 27 : 3833f482fccf5e8b (attendu 3833f482fccf5e8b dok / d8a9b900beee6268 naïf)
+  empreinte sha256[:16] matrice 31 (nouvelle, déclarée) : ea20c20c54a15ee8
+
+— II. le comptage machine (artefact / non-humain), frontières de mot (raté n°14) —
+  score machine  0 (artefact 0, non-humain 0)    -330  bloc A  Noûs (Aristote, De Anima III, ~330 av. J.-C.)
+  score machine  0 (artefact 0, non-humain 0)    -400  bloc A  Zhi 智 (Analectes, ~500-300 av. J.-C.)
+  score machine  0 (artefact 0, non-humain 0)     450  bloc A  Buddhi (Sāṃkhyakārikā, ~Ve siècle)
+  score machine  0 (artefact 0, non-humain 0)    -400  bloc A  Prajñā (Canon pali, ~Ve-IIIe av. J.-C.)
+  score machine  0 (artefact 0, non-humain 0)     900  bloc A  'Aql (al-Fārābī, Kitāb al-'Aql, ~900)
+  score machine  0 (artefact 0, non-humain 0)    1628  bloc A  L'entendement (Descartes, Regulae, 1628)
+  score machine  0 (artefact 0, non-humain 0)    1869  bloc B  Galton (Hereditary Genius, 1869)
+  score machine  0 (artefact 0, non-humain 0)    1904  bloc B  Spearman (1904)
+  score machine  0 (artefact 0, non-humain 0)    1905  bloc B  Binet-Simon (1905)
+  score machine  0 (artefact 0, non-humain 0)    1916  bloc B  Terman (1916)
+  score machine  0 (artefact 0, non-humain 0)    1939  bloc B  Wechsler (1939)
+  score machine  0 (artefact 0, non-humain 0)    1963  bloc B  Cattell (1963)
+  score machine  0 (artefact 0, non-humain 0)    1983  bloc C  Gardner (1983)
+  score machine  0 (artefact 0, non-humain 0)    1985  bloc C  Sternberg (1985)
+  score machine  0 (artefact 0, non-humain 0)    1990  bloc C  Salovey et Mayer (1990)
+  score machine  0 (artefact 0, non-humain 0)    1981  bloc C  Gould (1981)
+  score machine  0 (artefact 0, non-humain 0)    1992  bloc D  Conceptions est-asiatiques (Stevenson et Stigler, 1992)
+  score machine  0 (artefact 0, non-humain 0)    1981  bloc D  Conceptions états-uniennes populaires (Sternberg, 1981)
+  score machine  1 (artefact 1, non-humain 0)    2025  bloc E  Le marché (World Economic Forum, Future of Jobs, 2025)
+  score machine  0 (artefact 0, non-humain 0)    2026  bloc E  La grille du guichet (vécu consigné, 3 décembre 2026)
+  score machine  0 (artefact 0, non-humain 0)    2026  bloc F  La perception de l'IA (Lyséa, déclarée lecture, 2026)
+  score machine  0 (artefact 0, non-humain 0)    2016  bloc G  WEF, 10 skills for the fourth industrial revolution (janvier 2016)
+  score machine  0 (artefact 0, non-humain 0)    2025  bloc G  France Travail, référentiel de compétences (2025)
+  score machine  1 (artefact 1, non-humain 0)    2025  bloc G  Brochures concours fonction publique, session 2025 (ministères)
+  score machine  0 (artefact 0, non-humain 0)    2023  bloc G  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pensée créative)
+  score machine  0 (artefact 0, non-humain 0)    2025  bloc G  France Travail, offre d'emploi et attentes des recruteurs (2025-2026)
+  score machine  0 (artefact 0, non-humain 0)    2003  bloc H  Nisbett, The Geography of Thought (Free Press, 2003)
+  score machine  8 (artefact 3, non-humain 5)    1637  bloc I  Descartes, Discours de la méthode, Ve partie (1637)
+  score machine  3 (artefact 2, non-humain 1)    1748  bloc I  La Mettrie, L'Homme machine (édition 1748, 1re éd. 1747)
+  score machine 10 (artefact 6, non-humain 4)    1950  bloc I  Turing, Computing Machinery and Intelligence, Mind LIX (1950)
+  score machine  4 (artefact 4, non-humain 0)    1980  bloc I  Searle, Minds, Brains, and Programs, BBS 3 (1980)
+
+— III. le score machine contre le temps —
+  r(Pearson) année -> score machine, 31 unités : +0.105
+  r(Pearson) année -> score machine, 22 définitions seules (blocs A-D+I) : +0.178
+  test de permutation des années, 10000 à graine 20261205 : |r| >= observé 6698/10000, p = 0.66983 (seuil 0,05 déclaré)
+
+— IV. moyennes de score machine par bloc —
+  bloc A (6 unités) : score machine moyen 0.00
+  bloc B (6 unités) : score machine moyen 0.00
+  bloc C (4 unités) : score machine moyen 0.00
+  bloc D (2 unités) : score machine moyen 0.00
+  bloc E (2 unités) : score machine moyen 0.50
+  bloc G (5 unités) : score machine moyen 0.20
+  bloc H (1 unités) : score machine moyen 0.00
+  bloc I (4 unités) : score machine moyen 6.25
+  bloc F (1 unités) : score machine moyen 0.00
+
+— V. la lecture déclarée de l'IA (F) face à la machine —
+  score machine de F : artefact 0, non-humain 0 (la lecture déclarée ne nomme pas la machine, avoué)
+  F -> grille du guichet : 1.000 (avec la négation comptée)
+  distances 10 axes de F aux unités I :
+    d(F, Descartes, Discours de la méthode, Ve partie (1637)) = 1.000
+    d(F, La Mettrie, L'Homme machine (édition 1748, 1re éd. 1747)) = 1.000
+    d(F, Turing, Computing Machinery and Intelligence, Mind LIX (1950) = 1.000
+    d(F, Searle, Minds, Brains, and Programs, BBS 3 (1980)) = 0.522
+    d_machine(F, Descartes, Discours de la méthode, Ve partie ) = 1.000
+    d_machine(F, La Mettrie, L'Homme machine (édition 1748, 1r) = 1.000
+    d_machine(F, Turing, Computing Machinery and Intelligence,) = 1.000
+    d_machine(F, Searle, Minds, Brains, and Programs, BBS 3 (1) = 1.000
+
+— VI. pôles et axe brute-exigée (pôles déclarés élargis au bloc I, raté n°5) —
+  pôle définition (A-D+I) : 22 unités ; pôle exigence (E+G) : 7 ; d(pôles) : 0.409
+  d(centroïde bloc I, centre définitions) : 0.444 ; d(centroïde bloc I, centre exigence) : 0.722
+  projections des unités I sur l'axe brute-exigée :
+    +0.000  1637  Descartes, Discours de la méthode, Ve partie (1637)
+    +0.271  1748  La Mettrie, L'Homme machine (édition 1748, 1re éd. 1747)
+    +0.000  1950  Turing, Computing Machinery and Intelligence, Mind LIX (1950
+    -0.477  1980  Searle, Minds, Brains, and Programs, BBS 3 (1980)
+  projection de F : -0.234 ; d(F, centre déf) 0.336 ; d(F, centre exigence) 0.717
+
+— VII. l'instrument contre lui-même —
+  d(lexique 10 axes lu AVEC négation, lu SANS) : 0.000
+  lexique machine lu AVEC/SANS négation : artefact 30/30, non-humain 18/18, d = 0.000 (le lexique contient ses mots : il se voit, la négation ne l'atteint pas — aveugle à lui-même, avoué)
+
+=== passe 08, lecture SANS dokimasia de la négation ===
+unités: 31 (21 définitions + 5 exigences G + 1 H + 4 unités I machine + 1 lecture IA F) ; axes: 10 ; OBJET : la machine dans le mot
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+  empreinte sha256[:16] sous-matrice 27 : d8a9b900beee6268 (attendu 3833f482fccf5e8b dok / d8a9b900beee6268 naïf)
+  empreinte sha256[:16] matrice 31 (nouvelle, déclarée) : 2c0443a428168082
+
+— II. le comptage machine (artefact / non-humain), frontières de mot (raté n°14) —
+  score machine  0 (artefact 0, non-humain 0)    -330  bloc A  Noûs (Aristote, De Anima III, ~330 av. J.-C.)
+  score machine  0 (artefact 0, non-humain 0)    -400  bloc A  Zhi 智 (Analectes, ~500-300 av. J.-C.)
+  score machine  0 (artefact 0, non-humain 0)     450  bloc A  Buddhi (Sāṃkhyakārikā, ~Ve siècle)
+  score machine  0 (artefact 0, non-humain 0)    -400  bloc A  Prajñā (Canon pali, ~Ve-IIIe av. J.-C.)
+  score machine  0 (artefact 0, non-humain 0)     900  bloc A  'Aql (al-Fārābī, Kitāb al-'Aql, ~900)
+  score machine  0 (artefact 0, non-humain 0)    1628  bloc A  L'entendement (Descartes, Regulae, 1628)
+  score machine  0 (artefact 0, non-humain 0)    1869  bloc B  Galton (Hereditary Genius, 1869)
+  score machine  0 (artefact 0, non-humain 0)    1904  bloc B  Spearman (1904)
+  score machine  0 (artefact 0, non-humain 0)    1905  bloc B  Binet-Simon (1905)
+  score machine  0 (artefact 0, non-humain 0)    1916  bloc B  Terman (1916)
+  score machine  0 (artefact 0, non-humain 0)    1939  bloc B  Wechsler (1939)
+  score machine  0 (artefact 0, non-humain 0)    1963  bloc B  Cattell (1963)
+  score machine  0 (artefact 0, non-humain 0)    1983  bloc C  Gardner (1983)
+  score machine  0 (artefact 0, non-humain 0)    1985  bloc C  Sternberg (1985)
+  score machine  0 (artefact 0, non-humain 0)    1990  bloc C  Salovey et Mayer (1990)
+  score machine  0 (artefact 0, non-humain 0)    1981  bloc C  Gould (1981)
+  score machine  0 (artefact 0, non-humain 0)    1992  bloc D  Conceptions est-asiatiques (Stevenson et Stigler, 1992)
+  score machine  0 (artefact 0, non-humain 0)    1981  bloc D  Conceptions états-uniennes populaires (Sternberg, 1981)
+  score machine  1 (artefact 1, non-humain 0)    2025  bloc E  Le marché (World Economic Forum, Future of Jobs, 2025)
+  score machine  0 (artefact 0, non-humain 0)    2026  bloc E  La grille du guichet (vécu consigné, 3 décembre 2026)
+  score machine  0 (artefact 0, non-humain 0)    2026  bloc F  La perception de l'IA (Lyséa, déclarée lecture, 2026)
+  score machine  0 (artefact 0, non-humain 0)    2016  bloc G  WEF, 10 skills for the fourth industrial revolution (janvier 2016)
+  score machine  0 (artefact 0, non-humain 0)    2025  bloc G  France Travail, référentiel de compétences (2025)
+  score machine  1 (artefact 1, non-humain 0)    2025  bloc G  Brochures concours fonction publique, session 2025 (ministères)
+  score machine  0 (artefact 0, non-humain 0)    2023  bloc G  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pensée créative)
+  score machine  0 (artefact 0, non-humain 0)    2025  bloc G  France Travail, offre d'emploi et attentes des recruteurs (2025-2026)
+  score machine  0 (artefact 0, non-humain 0)    2003  bloc H  Nisbett, The Geography of Thought (Free Press, 2003)
+  score machine  8 (artefact 3, non-humain 5)    1637  bloc I  Descartes, Discours de la méthode, Ve partie (1637)
+  score machine  3 (artefact 2, non-humain 1)    1748  bloc I  La Mettrie, L'Homme machine (édition 1748, 1re éd. 1747)
+  score machine 10 (artefact 6, non-humain 4)    1950  bloc I  Turing, Computing Machinery and Intelligence, Mind LIX (1950)
+  score machine  4 (artefact 4, non-humain 0)    1980  bloc I  Searle, Minds, Brains, and Programs, BBS 3 (1980)
+
+— III. le score machine contre le temps —
+  r(Pearson) année -> score machine, 31 unités : +0.105
+  r(Pearson) année -> score machine, 22 définitions seules (blocs A-D+I) : +0.178
+  test de permutation des années, 10000 à graine 20261205 : |r| >= observé 6698/10000, p = 0.66983 (seuil 0,05 déclaré)
+
+— IV. moyennes de score machine par bloc —
+  bloc A (6 unités) : score machine moyen 0.00
+  bloc B (6 unités) : score machine moyen 0.00
+  bloc C (4 unités) : score machine moyen 0.00
+  bloc D (2 unités) : score machine moyen 0.00
+  bloc E (2 unités) : score machine moyen 0.50
+  bloc G (5 unités) : score machine moyen 0.20
+  bloc H (1 unités) : score machine moyen 0.00
+  bloc I (4 unités) : score machine moyen 6.25
+  bloc F (1 unités) : score machine moyen 0.00
+
+— V. la lecture déclarée de l'IA (F) face à la machine —
+  score machine de F : artefact 0, non-humain 0 (la lecture déclarée ne nomme pas la machine, avoué)
+  F -> grille du guichet : 0.373 (sans la négation comptée)
+  distances 10 axes de F aux unités I :
+    d(F, Descartes, Discours de la méthode, Ve partie (1637)) = 1.000
+    d(F, La Mettrie, L'Homme machine (édition 1748, 1re éd. 1747)) = 1.000
+    d(F, Turing, Computing Machinery and Intelligence, Mind LIX (1950) = 1.000
+    d(F, Searle, Minds, Brains, and Programs, BBS 3 (1980)) = 0.569
+    d_machine(F, Descartes, Discours de la méthode, Ve partie ) = 1.000
+    d_machine(F, La Mettrie, L'Homme machine (édition 1748, 1r) = 1.000
+    d_machine(F, Turing, Computing Machinery and Intelligence,) = 1.000
+    d_machine(F, Searle, Minds, Brains, and Programs, BBS 3 (1) = 1.000
+
+— VI. pôles et axe brute-exigée (pôles déclarés élargis au bloc I, raté n°5) —
+  pôle définition (A-D+I) : 22 unités ; pôle exigence (E+G) : 7 ; d(pôles) : 0.400
+  d(centroïde bloc I, centre définitions) : 0.444 ; d(centroïde bloc I, centre exigence) : 0.726
+  projections des unités I sur l'axe brute-exigée :
+    +0.000  1637  Descartes, Discours de la méthode, Ve partie (1637)
+    +0.270  1748  La Mettrie, L'Homme machine (édition 1748, 1re éd. 1747)
+    +0.000  1950  Turing, Computing Machinery and Intelligence, Mind LIX (1950
+    -0.476  1980  Searle, Minds, Brains, and Programs, BBS 3 (1980)
+  projection de F : +0.111 ; d(F, centre déf) 0.367 ; d(F, centre exigence) 0.465
+
+— VII. l'instrument contre lui-même —
+  d(lexique 10 axes lu AVEC négation, lu SANS) : 0.000
+  lexique machine lu AVEC/SANS négation : artefact 30/30, non-humain 18/18, d = 0.000 (le lexique contient ses mots : il se voit, la négation ne l'atteint pas — aveugle à lui-même, avoué)
+
+empreinte sha256[:16] matrice 31 (dokimasia de la négation appliquée) : ea20c20c54a15ee8
+empreinte sha256[:16] matrice 31 (la négation comptée comme le mot)     : 2c0443a428168082
+r(année, score machine) dok / naïf : +0.105 / +0.105  p dok / naïf : 0.66983 / 0.66983
+la session ne décrète rien : elle mesure des distances et des comptages entre résumés déclarés de textes publics. Lecture déclarée, jamais verdict.
