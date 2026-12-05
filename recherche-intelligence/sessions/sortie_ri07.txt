@@ -1,0 +1,175 @@
+=== passe 07, lecture AVEC dokimasia de la négation ===
+unités: 27 (21 définitions + 5 exigences G + 1 comparaison interculturelle H) ; axes: 10 ; OBJET : le plan (année × axe brute-exigée), la trajectoire du mot, le test de permutation de la clause d'apoptose
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+  empreinte sha256[:16] matrice 27      : 3833f482fccf5e8b (attendu 3833f482fccf5e8b dok / d8a9b900beee6268 naïf)
+
+— II. les deux pôles et l'axe —
+  pôle définition (blocs A-D) : 18 unités ; pôle exigence (blocs E+G) : 7 unités ; H et F hors des pôles (déclaré, raté n°5 de la passe 06)
+  DISTANCE brute/exigée (1 - cosinus entre les deux centres) : 0.405
+
+— III. le plan (année × projection sur l'axe brute-exigée), coordonnées normalisées [0,1]×[0,1] (raté n°9) —
+  (0.000, 0.338)    -400  bloc A  Zhi 智 (Analectes, ~500-300 av. J.-C.)
+  (0.000, 0.000)    -400  bloc A  Prajñā (Canon pali, ~Ve-IIIe av. J.-C.)
+  (0.029, 0.060)    -330  bloc A  Noûs (Aristote, De Anima III, ~330 av. J.-C.)
+  (0.350, 0.018)     450  bloc A  Buddhi (Sāṃkhyakārikā, ~Ve siècle)
+  (0.536, 0.031)     900  bloc A  'Aql (al-Fārābī, Kitāb al-'Aql, ~900)
+  (0.836, 0.439)    1628  bloc A  L'entendement (Descartes, Regulae, 1628)
+  (0.935, 0.230)    1869  bloc B  Galton (Hereditary Genius, 1869)
+  (0.950, 0.346)    1904  bloc B  Spearman (1904)
+  (0.950, 0.231)    1905  bloc B  Binet-Simon (1905)
+  (0.955, 0.526)    1916  bloc B  Terman (1916)
+  (0.964, 0.164)    1939  bloc B  Wechsler (1939)
+  (0.974, 0.280)    1963  bloc B  Cattell (1963)
+  (0.981, 0.165)    1981  bloc C  Gould (1981)
+  (0.981, 0.308)    1981  bloc D  Conceptions états-uniennes populaires (Sternberg, 1981)
+  (0.982, 0.416)    1983  bloc C  Gardner (1983)
+  (0.983, 0.419)    1985  bloc C  Sternberg (1985)
+  (0.985, 0.525)    1990  bloc C  Salovey et Mayer (1990)
+  (0.986, 0.760)    1992  bloc D  Conceptions est-asiatiques (Stevenson et Stigler, 1992)
+  (0.991, 0.590)    2003  bloc H  Nisbett, The Geography of Thought (Free Press, 2003)
+  (0.996, 0.546)    2016  bloc G  WEF, 10 skills for the fourth industrial revolution (janvier 2016)
+  (0.999, 0.346)    2023  bloc G  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pensée créative)
+  (1.000, 0.769)    2025  bloc E  Le marché (World Economic Forum, Future of Jobs, 2025)
+  (1.000, 0.664)    2025  bloc G  France Travail, référentiel de compétences (2025)
+  (1.000, 0.840)    2025  bloc G  Brochures concours fonction publique, session 2025 (ministères)
+  (1.000, 1.000)    2025  bloc G  France Travail, offre d'emploi et attentes des recruteurs (2025-2026)
+  (1.000, 0.949)    2026  bloc E  La grille du guichet (vécu consigné, 3 décembre 2026)
+  (1.000, 0.167)    2026  bloc F  La perception de l'IA (Lyséa, déclarée lecture, 2026)
+  longueur du chemin parcouru par le mot (plan normalisé, ordre chronologique, raté n°12) : 5.483
+  vitesse par tronçon (unités de plan par siècle) :
+      -400 ->   -400 :      inf par siècle (segment 0.338)
+      -400 ->   -330 :    0.096 par siècle (segment 0.067)
+      -330 ->    450 :    0.042 par siècle (segment 0.324)
+       450 ->    900 :    0.041 par siècle (segment 0.186)
+       900 ->   1628 :    0.070 par siècle (segment 0.507)
+      1628 ->   1869 :    0.096 par siècle (segment 0.232)
+      1869 ->   1904 :    0.335 par siècle (segment 0.117)
+      1904 ->   1905 :   11.509 par siècle (segment 0.115)
+      1905 ->   1916 :    2.681 par siècle (segment 0.295)
+      1916 ->   1939 :    1.576 par siècle (segment 0.362)
+      1939 ->   1963 :    0.487 par siècle (segment 0.117)
+      1963 ->   1981 :    0.641 par siècle (segment 0.115)
+      1981 ->   1981 :      inf par siècle (segment 0.143)
+      1981 ->   1983 :    5.403 par siècle (segment 0.108)
+      1983 ->   1985 :    0.131 par siècle (segment 0.003)
+      1985 ->   1990 :    2.133 par siècle (segment 0.107)
+      1990 ->   1992 :   11.739 par siècle (segment 0.235)
+      1992 ->   2003 :    1.548 par siècle (segment 0.170)
+      2003 ->   2016 :    0.341 par siècle (segment 0.044)
+      2016 ->   2023 :    2.854 par siècle (segment 0.200)
+      2023 ->   2025 :   21.162 par siècle (segment 0.423)
+      2025 ->   2025 :      inf par siècle (segment 0.105)
+      2025 ->   2025 :      inf par siècle (segment 0.176)
+      2025 ->   2025 :      inf par siècle (segment 0.160)
+      2025 ->   2026 :    5.056 par siècle (segment 0.051)
+      2026 ->   2026 :      inf par siècle (segment 0.783)
+
+— IV. la projection contre le temps —
+  r(Pearson) année -> projection, 27 unités : +0.528
+  r(Pearson) année -> projection, 18 définitions seules : +0.557
+
+— V. la lecture IA déclarée (F) sur le plan —
+  projection de F : -0.308  position normalisée (1.000, 0.167)  d(F, centre définition) 0.336  d(F, centre exigence) 0.717
+  distance de F à la trajectoire du mot (plan normalisé, raté n°13) : 0.000
+  F -> grille du guichet : 1.000 (avec la négation comptée)
+
+— VI. le test de permutation de la clause d'apoptose (ratés n°10 et n°11) —
+  observed d(pôle déf, pôle exig) : 0.405 ; hypothèse nulle : 10000 permutations à graine fixe 20261205, 18 vs 7 unités
+  loi nulle : médiane 0.201, quantile 97,5 % 0.417, max 0.678
+  permutations >= observed : 312/10000 ; p = 0.03130
+  VERDICT (seuil 0,05 déclaré) : la séparation brute/exigée SEPARE au-dessus du hasard de l'instrument ; p = 0.03130 ; la clause d'apoptose n est pas déclenchée — le programme vit
+
+=== passe 07, lecture SANS dokimasia de la négation ===
+unités: 27 (21 définitions + 5 exigences G + 1 comparaison interculturelle H) ; axes: 10 ; OBJET : le plan (année × axe brute-exigée), la trajectoire du mot, le test de permutation de la clause d'apoptose
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+  empreinte sha256[:16] matrice 27      : d8a9b900beee6268 (attendu 3833f482fccf5e8b dok / d8a9b900beee6268 naïf)
+
+— II. les deux pôles et l'axe —
+  pôle définition (blocs A-D) : 18 unités ; pôle exigence (blocs E+G) : 7 unités ; H et F hors des pôles (déclaré, raté n°5 de la passe 06)
+  DISTANCE brute/exigée (1 - cosinus entre les deux centres) : 0.396
+
+— III. le plan (année × projection sur l'axe brute-exigée), coordonnées normalisées [0,1]×[0,1] (raté n°9) —
+  (0.000, 0.340)    -400  bloc A  Zhi 智 (Analectes, ~500-300 av. J.-C.)
+  (0.000, 0.000)    -400  bloc A  Prajñā (Canon pali, ~Ve-IIIe av. J.-C.)
+  (0.029, 0.061)    -330  bloc A  Noûs (Aristote, De Anima III, ~330 av. J.-C.)
+  (0.350, 0.018)     450  bloc A  Buddhi (Sāṃkhyakārikā, ~Ve siècle)
+  (0.536, 0.032)     900  bloc A  'Aql (al-Fārābī, Kitāb al-'Aql, ~900)
+  (0.836, 0.478)    1628  bloc A  L'entendement (Descartes, Regulae, 1628)
+  (0.935, 0.233)    1869  bloc B  Galton (Hereditary Genius, 1869)
+  (0.950, 0.351)    1904  bloc B  Spearman (1904)
+  (0.950, 0.231)    1905  bloc B  Binet-Simon (1905)
+  (0.955, 0.529)    1916  bloc B  Terman (1916)
+  (0.964, 0.166)    1939  bloc B  Wechsler (1939)
+  (0.974, 0.284)    1963  bloc B  Cattell (1963)
+  (0.981, 0.168)    1981  bloc C  Gould (1981)
+  (0.981, 0.378)    1981  bloc D  Conceptions états-uniennes populaires (Sternberg, 1981)
+  (0.982, 0.475)    1983  bloc C  Gardner (1983)
+  (0.983, 0.461)    1985  bloc C  Sternberg (1985)
+  (0.985, 0.533)    1990  bloc C  Salovey et Mayer (1990)
+  (0.986, 0.762)    1992  bloc D  Conceptions est-asiatiques (Stevenson et Stigler, 1992)
+  (0.991, 0.589)    2003  bloc H  Nisbett, The Geography of Thought (Free Press, 2003)
+  (0.996, 0.585)    2016  bloc G  WEF, 10 skills for the fourth industrial revolution (janvier 2016)
+  (0.999, 0.351)    2023  bloc G  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pensée créative)
+  (1.000, 0.812)    2025  bloc E  Le marché (World Economic Forum, Future of Jobs, 2025)
+  (1.000, 0.705)    2025  bloc G  France Travail, référentiel de compétences (2025)
+  (1.000, 0.838)    2025  bloc G  Brochures concours fonction publique, session 2025 (ministères)
+  (1.000, 1.000)    2025  bloc G  France Travail, offre d'emploi et attentes des recruteurs (2025-2026)
+  (1.000, 0.961)    2026  bloc E  La grille du guichet (vécu consigné, 3 décembre 2026)
+  (1.000, 0.435)    2026  bloc F  La perception de l'IA (Lyséa, déclarée lecture, 2026)
+  longueur du chemin parcouru par le mot (plan normalisé, ordre chronologique, raté n°12) : 5.323
+  vitesse par tronçon (unités de plan par siècle) :
+      -400 ->   -400 :      inf par siècle (segment 0.340)
+      -400 ->   -330 :    0.097 par siècle (segment 0.068)
+      -330 ->    450 :    0.042 par siècle (segment 0.324)
+       450 ->    900 :    0.041 par siècle (segment 0.186)
+       900 ->   1628 :    0.074 par siècle (segment 0.538)
+      1628 ->   1869 :    0.110 par siècle (segment 0.264)
+      1869 ->   1904 :    0.340 par siècle (segment 0.119)
+      1904 ->   1905 :   12.082 par siècle (segment 0.121)
+      1905 ->   1916 :    2.717 par siècle (segment 0.299)
+      1916 ->   1939 :    1.580 par siècle (segment 0.363)
+      1939 ->   1963 :    0.495 par siècle (segment 0.119)
+      1963 ->   1981 :    0.651 par siècle (segment 0.117)
+      1981 ->   1981 :      inf par siècle (segment 0.210)
+      1981 ->   1983 :    4.858 par siècle (segment 0.097)
+      1983 ->   1985 :    0.709 par siècle (segment 0.014)
+      1985 ->   1990 :    1.450 par siècle (segment 0.073)
+      1990 ->   1992 :   11.442 par siècle (segment 0.229)
+      1992 ->   2003 :    1.572 par siècle (segment 0.173)
+      2003 ->   2016 :    0.054 par siècle (segment 0.007)
+      2016 ->   2023 :    3.335 par siècle (segment 0.233)
+      2023 ->   2025 :   23.026 par siècle (segment 0.461)
+      2025 ->   2025 :      inf par siècle (segment 0.107)
+      2025 ->   2025 :      inf par siècle (segment 0.133)
+      2025 ->   2025 :      inf par siècle (segment 0.162)
+      2025 ->   2026 :    3.914 par siècle (segment 0.039)
+      2026 ->   2026 :      inf par siècle (segment 0.526)
+
+— IV. la projection contre le temps —
+  r(Pearson) année -> projection, 27 unités : +0.569
+  r(Pearson) année -> projection, 18 définitions seules : +0.573
+
+— V. la lecture IA déclarée (F) sur le plan —
+  projection de F : +0.031  position normalisée (1.000, 0.435)  d(F, centre définition) 0.364  d(F, centre exigence) 0.465
+  distance de F à la trajectoire du mot (plan normalisé, raté n°13) : 0.000
+  F -> grille du guichet : 0.373 (sans la négation comptée)
+
+— VI. le test de permutation de la clause d'apoptose (ratés n°10 et n°11) —
+  observed d(pôle déf, pôle exig) : 0.396 ; hypothèse nulle : 10000 permutations à graine fixe 20261205, 18 vs 7 unités
+  loi nulle : médiane 0.197, quantile 97,5 % 0.413, max 0.679
+  permutations >= observed : 337/10000 ; p = 0.03380
+  VERDICT (seuil 0,05 déclaré) : la séparation brute/exigée SEPARE au-dessus du hasard de l'instrument ; p = 0.03380 ; la clause d'apoptose n est pas déclenchée — le programme vit
+
+— VII. l'instrument contre lui-même : les deux lectures du résumé F —
+  d(F lu AVEC négation, F lu SANS négation) : 0.098
+  d(lexique lu AVEC négation, lexique lu SANS) : 0.000  (le lexique ne contient aucun marqueur de négation : aveugle à lui-même)
+
+empreinte sha256[:16] matrice 27 (dokimasia de la négation appliquée) : 3833f482fccf5e8b
+empreinte sha256[:16] matrice 27 (la négation comptée comme le mot)     : d8a9b900beee6268
+la session ne décrète rien : elle mesure des distances, des projections et une loi nulle entre résumés déclarés de textes publics. Lecture déclarée, jamais verdict.
