@@ -1,0 +1,76 @@
+zeta(0.5) EM = -1.4603545088095848 (public -1.4603545088095868129)
+zeta(2)   EM = 1.6449340668482264 (pi^2/6 = 1.6449340668482264)
+gamma_1 = 14.134725141734691 (public 14.134725141734693790)
+theta(gamma_1)/pi = -0.5502528294686914 (public -0.5502528294686908)
+EM(N=5020,K=12) vs RS1 a t=10000 : -0.341394724219 contre -0.341389829934, ecart relatif 1.434e-05
+jonction [100,160] RS1/EM : rms 1.136e-03 max 3.854e-03 sur 3001 points
+  ecart RS1/EM a t=200.3 : 4.852e-04
+  ecart RS1/EM a t=500.7 : 2.076e-04
+  ecart RS1/EM a t=2000.2 : 9.841e-05
+  ecart RS1/EM a t=5000.5 : 6.888e-05
+  ecart RS1/EM a t=9999.9 : 5.027e-06
+triangle g_1..g_6 exacts : 1, 2, 42, 24024, 701149020, 1671643033734960
+g_25 = 625! G(26)^2/G(51) = entier de 635 chiffres = 5.968546e634
+ln g_25 exact 1461.6254523416110 ; voie lgamma 1461.6254523416119 (ecart 9.09e-13) ; voie somme-log 1461.6254523416110 (ecart 0.00e+00)
+ln(625!) = 3402.7327287766457
+P_25 palindrome de degre 24 : true ; P_25[1] = 576 = (k-1)^2 ; P_25 = [1, 576, 76176, 4096576, 112911876, 1806590016, 18116083216, 119787978816, 540917591841, 1709566710016, 3846525097536, 6230734868736, 7312459672336, 6230734868736, 3846525097536, 1709566710016, 540917591841, 119787978816, 18116083216, 1806590016, 112911876, 4096576, 76176, 576, 1]
+crible : 664579 premiers sous 10^7 (pMax = 9999991)
+forme locale (1-1/p)^576 P_25(1/p) contre serie directe, 8 premiers premiers, ecart relatif max 4.70e-15
+ln(local_p)*p^2 sur p > 10^6 : de -90000.79 a -89976.06 contre l'attendu -90000 = k^2(k-1)^2/4
+ln a_25 brut -1112.413625862 a 10^7 ; correction de queue exp(-90000/(x ln x)) = 0.999441777245 a x=10^7
+ln a_25 = -1112.4141842401, soit a_25 = 10^-483.115342 (sous le flotteur, tenu en log)
+recoupement : 78498 premiers sous 10^6, ln a_25 = -1112.4145687008, ecart 3.84e-04 en log
+ln(g_25 a_25 / 625!) = -3053.5214606752, log10 = -1326.1275207443819
+max |Z| = 16.496855 a t = 9173.70 ; p99 global z* = 9.9857198
+etages objet h=0.05 (apres x h) :
+  T=25 : I_50 = 2.1466467484e+18, I_2 = 38.2316, zeros = 2 contre N(T) = 2.3909, top1% = 33.02977742 % (seuil |Z| >= 2.3368)
+  T=50 : I_50 = 7.4722727924e+27, I_2 = 115.9120, zeros = 10 contre N(T) = 9.4228, top1% = 82.03668521 % (seuil |Z| >= 3.6070)
+  T=100 : I_50 = 1.3420762620e+32, I_2 = 295.6353, zeros = 29 contre N(T) = 29.0023, top1% = 97.44472559 % (seuil |Z| >= 4.1551)
+  T=200 : I_50 = 6.4280969293e+38, I_2 = 736.9240, zeros = 79 contre N(T) = 79.1932, top1% = 100.05104659 % (seuil |Z| >= 5.1757)
+  T=500 : I_50 = 1.7966904408e+45, I_2 = 2276.6850, zeros = 269 contre N(T) = 269.5867, top1% = 99.99981011 % (seuil |Z| >= 6.1804)
+  T=1000 : I_50 = 1.5279888036e+48, I_2 = 5212.8907, zeros = 649 contre N(T) = 648.6162, top1% = 99.99879445 % (seuil |Z| >= 7.3091)
+  T=2000 : I_50 = 1.5532812749e+52, I_2 = 11830.5429, zeros = 1517 contre N(T) = 1516.9931, top1% = 99.99994334 % (seuil |Z| >= 8.1341)
+  T=5000 : I_50 = 5.8408617545e+57, I_2 = 34129.9948, zeros = 4520 contre N(T) = 4520.3312, top1% = 99.99999988 % (seuil |Z| >= 9.1743)
+  T=10000 : I_50 = 3.8050764693e+60, I_2 = 75272.7799, zeros = 10140 contre N(T) = 10142.9653, top1% = 99.99999998 % (seuil |Z| >= 9.9857)
+convergence a T=100 : I_50 h=0.05 1.3420762620e+32, h=0.1 1.3420762620e+32 (rel 6.35e-14), h=0.25 1.3443015580e+32 (rel 1.66e-03)
+serie des ordres sur la meme grille h=0.05, T=10000, avec top1% pour les ordres 2, 48, 50 :
+  I_2 = 7.527278e+04, top1% = 18.56 %
+  I_4 = 4.085668e+06
+  I_6 = 4.394995e+08
+  I_8 = 6.342502e+10
+  I_10 = 1.073911e+13
+  I_12 = 2.012183e+15
+  I_14 = 4.044916e+17
+  I_16 = 8.561174e+19
+  I_18 = 1.884116e+22
+  I_20 = 4.273689e+24
+  I_22 = 9.927110e+26
+  I_24 = 2.350072e+29
+  I_26 = 5.649356e+31
+  I_28 = 1.375204e+34
+  I_30 = 3.382610e+36
+  I_32 = 8.393125e+38
+  I_34 = 2.098014e+41
+  I_36 = 5.277760e+43
+  I_38 = 1.334998e+46
+  I_40 = 3.393155e+48
+  I_42 = 8.661146e+50
+  I_44 = 2.219185e+53
+  I_46 = 5.705442e+55
+  I_48 = 1.471363e+58, top1% = 100.00 %
+  I_50 = 3.805076e+60, top1% = 100.00 %
+recoupement I_50 : etage T=10000 3.8050764693e+60 contre serie ordre 50 3.8050764693e+60, ecart relatif 0.00e+00
+recoupement I_2 : serie 75272.7799 contre etage h=0.05 75272.7799
+recoupement I_48 : 1.4713633235e+58 contre la passe 51 (1,4713633235e58), ecart relatif 8.78e-12
+recoupement I_46 : 5.7054423283e+55 contre la passe 50 (5,7054423282e55), ecart relatif 8.83e-12
+temoin gaussien deux queues (z* = 2.5758293035489004) :
+  ordre 2 : top1% = 8.45 %, E[X^2] = 1 exact
+  ordre 4 : top1% = 24.92 %, E[X^4] = 3 exact
+  ordre 50 : top1% = 100.00 %, E[X^50] = 58435841445947272053455474390625 exact
+E[X^50] = 49!! = 58435841445947272053455474390625 exact
+rapports mesuré/KS en log10 et marche des exposants :
+  log10(I/KS) : 1025.75, 982.05, 941.73, 910.05, 872.80, 846.73, 824.48, 798.76, 780.04
+  marche des exposants : 112.66, 60.05, 109.71, 93.05, 63.79, 96.49, 112.79, 82.81
+  exposant effectif au sommet 82.81 contre ln T + 625 = 634.210340 (13.1 %)
+empreinte FNV-1a 32 bits de la sortie (hors ligne d'empreinte) : 803af61b
+lignes : 75, octets utf-8 : 4940
