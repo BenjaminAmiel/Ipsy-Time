@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01 à 08 faits, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : item 09 PRIS le 6 décembre 2026 par l'instance de la passe hebdomadaire — la queue était ouverte, l'item 09 né des objets de la charte même (les racines du mot, cultures comparées) ; la prise est commise en commit dédié. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**09 — Les racines du mot : les étymologies publiques et datées de l'intelligence (latin intellegere, grec noûs, sanskrit buddhi et prajñā, chinois zhi 智, arabe 'aql, latin genius), vectorisées sur les mêmes dix axes, projetées sur l'axe brute-exigée des passes 06-07, comparées aux centres des définitions, de l'exigence et à la lecture déclarée de l'IA — la séparation brute/exigée est-elle déjà dans la racine du mot, mesurée en nombres ?** — PRIS le 6 décembre 2026 (passe hebdomadaire), en cours.
 
 ## Items faits
 
