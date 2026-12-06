@@ -1,0 +1,75 @@
+=== passe 12, lecture AVEC dokimasia de la négation ===
+unités: 39 (38 inchangées + K Piaget 1936) ; axes complets: 10 ; OBJET : l'élargissement manquant ajouté comme unité K
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-11) —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c) OK
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef) OK
+  empreinte sha256[:16] sous-matrice 27 : 3833f482fccf5e8b (attendu 3833f482fccf5e8b) OK
+  empreinte sha256[:16] sous-matrice 31 : ea20c20c54a15ee8 (attendu ea20c20c54a15ee8) OK
+  empreinte sha256[:16] sous-matrice 38 : 267c21841473c225 (attendu 267c21841473c225) OK
+  nouvelle empreinte matrice 39 (avec K) : c5e79db1cf193e64
+
+— II. baseline 39 unités (n_perm=10000, graine 20261206) —
+  d(pôles A-D+I vs E+G) 0.409 ; d(pôles +J) 0.400 ; d(pôles +K) 0.417 ; LOO min 0.352 (retrait de K : 0.409)
+  p étiquettes 0.00160 ; r année-projection +0.370 sur 39 ; r sur les 30 définitions+racines+K +0.247 ; p années 0.02110
+
+— III. l'unité K (Piaget 1936) —
+  comptages bruts dokimasiés : {'creer': 2, 'discerner': 2, 'agir': 7, 'perfectible': 5} ; naïfs : {'mesurer': 3, 'creer': 2, 'discerner': 2, 'agir': 7, 'servir': 1, 'perfectible': 5}
+  d(K, centre définitions) 0.298 ; d(K, centre exigences) 0.671
+  d(K, lecture déclarée F) 0.213 ; d(K, grille du guichet) 1.000 ; d(K, marché 2025) 0.540 ; d(K, centre bloc C élargissements) 0.539
+  projection de K sur l'axe brute-exigée : -0.210 (année 1936)
+
+— IV. la lecture déclarée F et la grille —
+  proj F -0.234 ; d(F, grille) 1.000 ; d(F, c_def) 0.336 ; d(F, c_exi) 0.717 ; d(F, K) 0.213
+
+— V. projections extrêmes sur l'axe (39 unités) —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.482
+  Searle, Minds, Brains, and Programs, BBS 3 (1980) (1980) : -0.477
+  prajñā / paññā (pra- + jñā- 'connaître'; Canon pali, ~Ve-III (-500) : -0.477
+  Brochures concours fonction publique, session 2025 (ministèr (2025) : +0.653
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.753
+  France Travail, offre d'emploi et attentes des recruteurs (2 (2025) : +0.795
+
+— VI. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles) > 0,300 ET LOO min > 0,300 ET d(pôles+K) > 0,300) —
+  p étiquettes 0.00160 ; p années 0.02110 ; d(pôles) 0.409 ; LOO min 0.352 ; d(pôles+K) 0.417
+  -> SÉPARE : la clause d’apoptose n’est pas déclenchée, le programme vit
+
+=== passe 12, lecture SANS dokimasia de la négation ===
+unités: 39 (38 inchangées + K Piaget 1936) ; axes complets: 10 ; OBJET : l'élargissement manquant ajouté comme unité K
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-11) —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu ce0b2b30ebd193c3) OK
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 79b4370aab04545e) OK
+  empreinte sha256[:16] sous-matrice 27 : d8a9b900beee6268 (attendu d8a9b900beee6268) OK
+  empreinte sha256[:16] sous-matrice 31 : 2c0443a428168082 (attendu 2c0443a428168082) OK
+  empreinte sha256[:16] sous-matrice 38 : 8c38f54ffdc284fb (attendu 8c38f54ffdc284fb) OK
+  nouvelle empreinte matrice 39 (avec K) : cff967fa2cfe95e5
+
+— II. baseline 39 unités (n_perm=10000, graine 20261206) —
+  d(pôles A-D+I vs E+G) 0.400 ; d(pôles +J) 0.373 ; d(pôles +K) 0.394 ; LOO min 0.352 (retrait de K : 0.400)
+  p étiquettes 0.00050 ; r année-projection +0.396 sur 39 ; r sur les 30 définitions+racines+K +0.256 ; p années 0.01340
+
+— III. l'unité K (Piaget 1936) —
+  comptages bruts dokimasiés : {'creer': 2, 'discerner': 2, 'agir': 7, 'perfectible': 5} ; naïfs : {'mesurer': 3, 'creer': 2, 'discerner': 2, 'agir': 7, 'servir': 1, 'perfectible': 5}
+  d(K, centre définitions) 0.154 ; d(K, centre exigences) 0.409
+  d(K, lecture déclarée F) 0.384 ; d(K, grille du guichet) 0.727 ; d(K, marché 2025) 0.451 ; d(K, centre bloc C élargissements) 0.399
+  projection de K sur l'axe brute-exigée : -0.006 (année 1936)
+
+— IV. la lecture déclarée F et la grille —
+  proj F +0.111 ; d(F, grille) 0.373 ; d(F, c_def) 0.367 ; d(F, c_exi) 0.465 ; d(F, K) 0.384
+
+— V. projections extrêmes sur l'axe (39 unités) —
+  prajñā / paññā (pra- + jñā- 'connaître'; Canon pali, ~Ve-III (-500) : -0.516
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.481
+  Searle, Minds, Brains, and Programs, BBS 3 (1980) (1980) : -0.476
+  Brochures concours fonction publique, session 2025 (ministèr (2025) : +0.631
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.762
+  France Travail, offre d'emploi et attentes des recruteurs (2 (2025) : +0.773
+
+— VI. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles) > 0,300 ET LOO min > 0,300 ET d(pôles+K) > 0,300) —
+  p étiquettes 0.00050 ; p années 0.01340 ; d(pôles) 0.400 ; LOO min 0.352 ; d(pôles+K) 0.394
+  -> SÉPARE : la clause d’apoptose n’est pas déclenchée, le programme vit
+
+empreintes dok : {21: 'e613ddb6f64aea2c', 26: '7c6217fde5bca5ef', 27: '3833f482fccf5e8b', 31: 'ea20c20c54a15ee8', 38: '267c21841473c225', 39: 'c5e79db1cf193e64'}
+empreintes naïf : {21: 'ce0b2b30ebd193c3', 26: '79b4370aab04545e', 27: 'd8a9b900beee6268', 31: '2c0443a428168082', 38: '8c38f54ffdc284fb', 39: 'cff967fa2cfe95e5'}
+la session ne décrète rien : elle mesure des distances entre résumés déclarés de textes publics, avec une unité de plus. Lecture déclarée, jamais verdict.
