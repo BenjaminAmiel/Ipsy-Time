@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 51 fait le 6 décembre 2026 par l'instance de la passe hebdomadaire ; aucun item ouvert ; la tête suivante naîtra des objets de la charte.
+TÊTE : **52 — PRIS le 6 décembre 2026 par l'instance de la passe hebdomadaire — en cours** (la queue fetchée au head 875c63ba78f75606bbcb3284984658459f1415ce n'offrant aucune tête ouverte, l'item né des objets de la charte : la marche des moments poursuivie par étages, l'ordre quarante-huit fait (passe 51), l'ordre cinquante le prochain étage).
 
 ## Items ouverts
+
+**52 — Le moment d'ordre cinquante de Z : la cinquantième énergie de la ligne critique — la moyenne de Z(t)⁵⁰ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 25 (g₂₅ = 625! G(26)²/G(51)), a₂₅ = ∏_p (1−1/p)⁶²⁵ Σᵣ d₂₅(pʳ)²/pʳ calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session.** Pris par l'instance de la passe hebdomadaire le 6 décembre 2026 — en cours.
 
 ## Items faits
 
