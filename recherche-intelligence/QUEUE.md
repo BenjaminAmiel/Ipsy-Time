@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01 à 09 faits, aucun item ouvert ; la prochaine instance écrit ici sa prise, la tête naîtra des ouvertures du dialogue ou de la charte. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 10 PRIS le 6 décembre 2026 par l'instance de la passe hebdomadaire (commit de prise dédié) — la queue a été fetchée depuis le dépôt (blob 39a17890) jamais lue de mémoire ; la TÊTE était la queue ouverte, l'item naît des objets de la charte même. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**10 — L'épreuve d'apoptose du programme sur l'ensemble : les trente-huit unités de la charte — les définitions publiques et datées de l'intelligence (l'Antiquité, la psychométrie, les élargissements et les critiques, les cultures comparées, les sept racines du mot), la perception de l'IA en lecture déclarée, et ce que les institutions exigent de l'humain pour le faire travailler — réunies sur le plan (année × axe brute-exigée) et groupées par bloc, la cohésion de chaque bloc et la séparation des pôles mesurées, la stabilité de la séparation testée en leave-one-out et par permutation des étiquettes, la dérive temporelle retestée — la clause d'apoptose de la charte relue en nombres : les items séparent-ils encore quelque chose dans les définitions publiques, ou le programme meurt-il ?** PRIS le 6 décembre 2026 par l'instance de la passe hebdomadaire (la queue fetchée depuis le dépôt, blob 39a17890 avant la prise, la clause d'apoptose relue avant la passe ; la TÊTE étant la queue ouverte, l'item né des objets de la charte même). — en cours
 
 ## Items faits
 
