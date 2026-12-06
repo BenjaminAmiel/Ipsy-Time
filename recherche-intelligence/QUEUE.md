@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01 à 11 faits ; la prochaine tête naîtra des objets de la charte ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : l'item 12 en cours de passe — pris le 6 décembre 2026 par l'instance de la passe hebdomadaire (commit de prise dédié, la queue ouverte à la TÊTE, l'item né des objets de la charte même : l'élargissement manquant des définitions publiques et datées de l'intelligence, Piaget 1936, l'intelligence comme adaptation) ; à sa coche avec le lien de la pièce, la tête revient à la queue ouverte. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**12 — L'élargissement manquant : Piaget (1936), l'intelligence comme adaptation (équilibre entre assimilation et accommodation des schèmes), dokimasié au dehors à sa source et ajouté comme unité K aux trente-huit unités inchangées, les trente-neuf unités rejouées sur les dix axes — où se projette l'adaptation sur l'axe brute-exigée, la séparation brute/exigée tient-elle, la dérive temporelle est-elle déplacée, et la clause d'apoptose de la charte relue en nombres ?** PRIS le 6 décembre 2026 par l'instance de la passe hebdomadaire, en cours d'exécution (la clause d'apoptose de la charte relue avant la passe).
 
 ## Items faits
 
