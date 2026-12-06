@@ -1,0 +1,105 @@
+=== passe 10, lecture AVEC dokimasia de la négation ===
+unités: 38 (21 définitions + 5 exigences G + 1 H + 4 unités I + 7 racines J + 1 lecture IA F) ; axes: 10 ; OBJET : l'épreuve d'apoptose sur l'ensemble
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+  empreinte sha256[:16] sous-matrice 27 : 3833f482fccf5e8b (attendu 3833f482fccf5e8b dok / d8a9b900beee6268 naïf)
+  empreinte sha256[:16] sous-matrice 31 : ea20c20c54a15ee8 (attendu ea20c20c54a15ee8 dok / 2c0443a428168082 naïf)
+  empreinte sha256[:16] matrice 38 : 267c21841473c225 (attendu 267c21841473c225 dok / 8c38f54ffdc284fb naïf)
+
+— II. les dix blocs —
+  bloc A : 6 unités, cohésion interne 0.472, séparation 4/6, d(centroïde, centre global) 0.239
+  bloc B : 6 unités, cohésion interne 0.537, séparation 4/6, d(centroïde, centre global) 0.307
+  bloc C : 4 unités, cohésion interne 0.849, séparation 2/4, d(centroïde, centre global) 0.265
+  bloc D : 2 unités, cohésion interne 0.761, séparation 0/2, d(centroïde, centre global) 0.356
+  bloc E : 2 unités, cohésion interne 0.755, séparation 2/2, d(centroïde, centre global) 0.424
+  bloc F : 1 unités, cohésion interne 0.000, séparation 1/1, d(centroïde, centre global) 0.373
+  bloc G : 5 unités, cohésion interne 0.673, séparation 1/5, d(centroïde, centre global) 0.207
+  bloc H : 1 unités, cohésion interne 0.000, séparation 1/1, d(centroïde, centre global) 0.397
+  bloc I : 4 unités, cohésion interne 1.000, séparation 1/4, d(centroïde, centre global) 0.432
+  bloc J : 7 unités, cohésion interne 0.693, séparation 3/7, d(centroïde, centre global) 0.162
+  séparation globale (blocs >= 2 unités) : 17/36 = 0.472 (F et H, singletons, exclus du décompte, avoué)
+
+— III. pôles et axe brute-exigée (rejoué, pôles déclarés A-D+I contre E+G) —
+  pôle définition (A-D+I) : 22 unités ; pôle exigence (E+G) : 7 ; d(pôles) : 0.409 ; d(pôles A-D+I+J contre E+G) : 0.400
+  leave-one-out sur 38 retraits : d(pôles) min 0.352 (retrait de La grille du guichet (vécu consigné, 3 d), max 0.477 (retrait de OCDE, PISA 2022 (publié le 5 décembre 20)
+  permutation des étiquettes de pôles (22 vs 7 sur 36 unités), 10000 à graine 20261206 : >= observé 20/10000, p = 0.00210 (seuil 0,05 déclaré)
+  séparation des blocs observée 0.500 ; permutation des étiquettes 10000 à graine 20261206 : p = 0.32437
+
+— IV. le plan (année × projection), la trajectoire, la dérive —
+  r(Pearson) année -> projection, 38 unités : +0.386 ; sur 29 définitions+racines : +0.265
+  test de permutation des années, 10000 à graine 20261206 : |r| >= observé 165/10000, p = 0.01660 (seuil 0,05 déclaré)
+  trajectoire du mot : longueur 9.621 en plan normalisé, de -1200 (buddhi (Rig-Veda, ~XIIe-Xe siècle av. ) à 2026 (La grille du guichet (vécu consigné, 3)
+    fenêtre -1200..0 : 7 unités, vitesse 0.141 unités de plan par siècle
+    fenêtre 0..1600 : 5 unités, vitesse 0.114 unités de plan par siècle
+    fenêtre 1600..1900 : 4 unités, vitesse 0.204 unités de plan par siècle
+    fenêtre 1900..2000 : 13 unités, vitesse 2.078 unités de plan par siècle
+    fenêtre 2000..2026 : 9 unités, vitesse 9.299 unités de plan par siècle
+
+— V. la lecture déclarée F et la grille —
+  F proj -0.234 ; d(F, c_def) 0.336 ; d(F, c_exi) 0.717
+  F -> grille du guichet : 1.000 (avec la négation comptée)
+
+— VI. l'instrument contre lui-même —
+  lexique 10 axes : proj +0.231 ; d(c_def) 0.116 ; d(c_exi) 0.181 ; d(F) 0.470
+
+— VII. le verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles) > 0,300 ET leave-one-out min > 0,300) —
+  p étiquettes 0.00210, p années 0.01660, d(pôles) 0.409, LOO min 0.352 -> SÉPARE : le programme vit
+
+=== passe 10, lecture SANS dokimasia de la négation ===
+unités: 38 (21 définitions + 5 exigences G + 1 H + 4 unités I + 7 racines J + 1 lecture IA F) ; axes: 10 ; OBJET : l'épreuve d'apoptose sur l'ensemble
+
+— I. continuité de l'instrument —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu e613ddb6f64aea2c dok / ce0b2b30ebd193c3 naïf)
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 7c6217fde5bca5ef dok / 79b4370aab04545e naïf)
+  empreinte sha256[:16] sous-matrice 27 : d8a9b900beee6268 (attendu 3833f482fccf5e8b dok / d8a9b900beee6268 naïf)
+  empreinte sha256[:16] sous-matrice 31 : 2c0443a428168082 (attendu ea20c20c54a15ee8 dok / 2c0443a428168082 naïf)
+  empreinte sha256[:16] matrice 38 : 8c38f54ffdc284fb (attendu 267c21841473c225 dok / 8c38f54ffdc284fb naïf)
+
+— II. les dix blocs —
+  bloc A : 6 unités, cohésion interne 0.472, séparation 4/6, d(centroïde, centre global) 0.292
+  bloc B : 6 unités, cohésion interne 0.537, séparation 1/6, d(centroïde, centre global) 0.243
+  bloc C : 4 unités, cohésion interne 0.849, séparation 2/4, d(centroïde, centre global) 0.262
+  bloc D : 2 unités, cohésion interne 0.761, séparation 1/2, d(centroïde, centre global) 0.359
+  bloc E : 2 unités, cohésion interne 0.599, séparation 2/2, d(centroïde, centre global) 0.420
+  bloc F : 1 unités, cohésion interne 0.000, séparation 1/1, d(centroïde, centre global) 0.365
+  bloc G : 5 unités, cohésion interne 0.673, séparation 1/5, d(centroïde, centre global) 0.177
+  bloc H : 1 unités, cohésion interne 0.000, séparation 1/1, d(centroïde, centre global) 0.446
+  bloc I : 4 unités, cohésion interne 1.000, séparation 1/4, d(centroïde, centre global) 0.492
+  bloc J : 7 unités, cohésion interne 0.438, séparation 6/7, d(centroïde, centre global) 0.137
+  séparation globale (blocs >= 2 unités) : 18/36 = 0.500 (F et H, singletons, exclus du décompte, avoué)
+
+— III. pôles et axe brute-exigée (rejoué, pôles déclarés A-D+I contre E+G) —
+  pôle définition (A-D+I) : 22 unités ; pôle exigence (E+G) : 7 ; d(pôles) : 0.400 ; d(pôles A-D+I+J contre E+G) : 0.373
+  leave-one-out sur 38 retraits : d(pôles) min 0.352 (retrait de La grille du guichet (vécu consigné, 3 d), max 0.467 (retrait de OCDE, PISA 2022 (publié le 5 décembre 20)
+  permutation des étiquettes de pôles (22 vs 7 sur 36 unités), 10000 à graine 20261206 : >= observé 13/10000, p = 0.00140 (seuil 0,05 déclaré)
+  séparation des blocs observée 0.528 ; permutation des étiquettes 10000 à graine 20261206 : p = 0.19118
+
+— IV. le plan (année × projection), la trajectoire, la dérive —
+  r(Pearson) année -> projection, 38 unités : +0.402 ; sur 29 définitions+racines : +0.256
+  test de permutation des années, 10000 à graine 20261206 : |r| >= observé 133/10000, p = 0.01340 (seuil 0,05 déclaré)
+  trajectoire du mot : longueur 9.042 en plan normalisé, de -1200 (buddhi (Rig-Veda, ~XIIe-Xe siècle av. ) à 2026 (La grille du guichet (vécu consigné, 3)
+    fenêtre -1200..0 : 7 unités, vitesse 0.140 unités de plan par siècle
+    fenêtre 0..1600 : 5 unités, vitesse 0.108 unités de plan par siècle
+    fenêtre 1600..1900 : 4 unités, vitesse 0.212 unités de plan par siècle
+    fenêtre 1900..2000 : 13 unités, vitesse 2.076 unités de plan par siècle
+    fenêtre 2000..2026 : 9 unités, vitesse 7.325 unités de plan par siècle
+
+— V. la lecture déclarée F et la grille —
+  F proj +0.111 ; d(F, c_def) 0.367 ; d(F, c_exi) 0.465
+  F -> grille du guichet : 0.373 (sans la négation comptée)
+
+— VI. l'instrument contre lui-même —
+  lexique 10 axes : proj +0.255 ; d(c_def) 0.116 ; d(c_exi) 0.172 ; d(F) 0.386
+
+— VII. le verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles) > 0,300 ET leave-one-out min > 0,300) —
+  p étiquettes 0.00140, p années 0.01340, d(pôles) 0.400, LOO min 0.352 -> SÉPARE : le programme vit
+
+empreinte sha256[:16] matrice 38 (dokimasia de la négation appliquée) : 267c21841473c225
+empreinte sha256[:16] matrice 38 (la négation comptée comme le mot)     : 8c38f54ffdc284fb
+r(année, projection) dok / naïf : +0.386 / +0.402  p années dok / naïf : 0.01660 / 0.01340  p étiquettes dok / naïf : 0.00210 / 0.00140
+d(pôles) dok / naïf : 0.409 / 0.400  LOO min dok / naïf : 0.352 / 0.352
+d(F dok, F naïf) : 0.098
+d(lexique lu AVEC / SANS négation) : 0.000
+la session ne décrète rien : elle mesure des distances entre résumés déclarés de textes publics. Lecture déclarée, jamais verdict.
