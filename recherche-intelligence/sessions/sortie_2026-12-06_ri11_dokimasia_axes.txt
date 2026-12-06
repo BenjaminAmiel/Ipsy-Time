@@ -1,0 +1,115 @@
+=== passe 11, lecture AVEC dokimasia de la négation ===
+unités: 38 (inchangées) ; axes complets: 10 ; OBJET : la dokimasia des axes à mots-clés (leave-one-axe-out, leave-one-keyword-out)
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-10) —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c) OK
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef) OK
+  empreinte sha256[:16] sous-matrice 27 : 3833f482fccf5e8b (attendu 3833f482fccf5e8b) OK
+  empreinte sha256[:16] sous-matrice 31 : ea20c20c54a15ee8 (attendu ea20c20c54a15ee8) OK
+  empreinte sha256[:16] sous-matrice 38 : 267c21841473c225 (attendu 267c21841473c225) OK
+  vec2 (paramétré) == vec (global) sur les 38 unités : OK
+
+— II. baseline (10 axes, n_perm=10000, graine 20261206) —
+  d(pôles A-D+I vs E+G) 0.409 ; d(pôles A-D+I+J vs E+G) 0.400 ; LOO min 0.352
+  p étiquettes 0.00210 ; r année-projection +0.386 ; p années 0.01660
+
+— III. leave-one-axe-out (n_perm=2000 déclaré sous retrait) —
+  retrait axe 'mesurer' : d(pôles) 0.474 ; dJ 0.461 ; LOO min 0.426 ; p étiquettes 0.00200 ; r +0.363 ; p années 0.02499
+  retrait axe 'creer' : d(pôles) 0.428 ; dJ 0.412 ; LOO min 0.373 ; p étiquettes 0.00150 ; r +0.332 ; p années 0.04198
+  retrait axe 'conformer' : d(pôles) 0.376 ; dJ 0.358 ; LOO min 0.326 ; p étiquettes 0.00250 ; r +0.336 ; p années 0.04098
+  retrait axe 'discerner' : d(pôles) 0.312 ; dJ 0.240 ; LOO min 0.245 ; p étiquettes 0.04048 ; r +0.183 ; p années 0.27036
+  retrait axe 'agir' : d(pôles) 0.389 ; dJ 0.402 ; LOO min 0.337 ; p étiquettes 0.00500 ; r +0.444 ; p années 0.00800
+  retrait axe 'sentir' : d(pôles) 0.400 ; dJ 0.394 ; LOO min 0.343 ; p étiquettes 0.00250 ; r +0.400 ; p années 0.01399
+  retrait axe 'social' : d(pôles) 0.438 ; dJ 0.413 ; LOO min 0.377 ; p étiquettes 0.00100 ; r +0.373 ; p années 0.02049
+  retrait axe 'servir' : d(pôles) 0.430 ; dJ 0.467 ; LOO min 0.366 ; p étiquettes 0.00250 ; r +0.476 ; p années 0.00500
+  retrait axe 'transcender' : d(pôles) 0.426 ; dJ 0.412 ; LOO min 0.371 ; p étiquettes 0.00150 ; r +0.400 ; p années 0.01449
+  retrait axe 'perfectible' : d(pôles) 0.413 ; dJ 0.401 ; LOO min 0.359 ; p étiquettes 0.00150 ; r +0.380 ; p années 0.02049
+  min d(pôles) sur les 10 retraits d'axe : 0.312 (axe 'discerner')
+
+— IV. leave-one-keyword-out (d(pôles) seule, sans permutation, déclaré) —
+  mots-clés testés : 95
+  d(pôles) min 0.364 max 0.449 ; retraits gardant d(pôles) > 0,300 : 95/95
+    plus forte baisse : retrait de 'comprehension' (axe 'discerner') -> d(pôles) 0.364
+    plus forte baisse : retrait de 'vrai' (axe 'discerner') -> d(pôles) 0.375
+    plus forte baisse : retrait de 'disponibilite' (axe 'conformer') -> d(pôles) 0.380
+    plus forte baisse : retrait de 'sagesse' (axe 'discerner') -> d(pôles) 0.388
+    plus forte baisse : retrait de 'effort' (axe 'agir') -> d(pôles) 0.392
+
+— V. la lecture déclarée F et la grille du guichet sous chaque retrait d'axe —
+  baseline : d(F, grille) 1.000 ; proj F -0.234
+  sans axe 'mesurer' : d(F, grille) 1.000 ; proj F -0.279
+  sans axe 'creer' : d(F, grille) 1.000 ; proj F -0.496
+  sans axe 'conformer' : d(F, grille) 1.000 ; proj F -0.232
+  sans axe 'discerner' : d(F, grille) 1.000 ; proj F -0.031
+  sans axe 'agir' : d(F, grille) 1.000 ; proj F -0.170
+  sans axe 'sentir' : d(F, grille) 1.000 ; proj F -0.232
+  sans axe 'social' : d(F, grille) 1.000 ; proj F -0.195
+  sans axe 'servir' : d(F, grille) 1.000 ; proj F -0.228
+  sans axe 'transcender' : d(F, grille) 1.000 ; proj F -0.264
+  sans axe 'perfectible' : d(F, grille) 1.000 ; proj F -0.216
+
+— VI. verdict d'apoptose (critères déclarés avant exécution : baseline p étiquettes < 0,05 ET p années < 0,05 ET d(pôles) > 0,300 ET LOO min > 0,300 ; robustesse axes : pour chacun des 10 retraits d(pôles) > 0,300 ET p étiquettes < 0,05 ET p années < 0,05 à n_perm 2000 ; robustesse mots-clés : min leave-one-keyword d(pôles) > 0,300) —
+  baseline : p étiquettes 0.00210, p années 0.01660, d(pôles) 0.409, LOO min 0.352 -> OK
+  robustesse axes : min d(pôles) 0.312 (axe 'discerner'), tous les retraits à p < 0,05 : ÉCHEC (détail en III)
+  robustesse mots-clés : min d(pôles) 0.364 (retrait de 'comprehension', axe 'discerner') -> OK
+  -> NE SÉPARE PLUS sous tous les retraits : avoué en pleine lumière, la part de construction de l’instrument est rendue
+
+=== passe 11, lecture SANS dokimasia de la négation ===
+unités: 38 (inchangées) ; axes complets: 10 ; OBJET : la dokimasia des axes à mots-clés (leave-one-axe-out, leave-one-keyword-out)
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-10) —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu ce0b2b30ebd193c3) OK
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 79b4370aab04545e) OK
+  empreinte sha256[:16] sous-matrice 27 : d8a9b900beee6268 (attendu d8a9b900beee6268) OK
+  empreinte sha256[:16] sous-matrice 31 : 2c0443a428168082 (attendu 2c0443a428168082) OK
+  empreinte sha256[:16] sous-matrice 38 : 8c38f54ffdc284fb (attendu 8c38f54ffdc284fb) OK
+  vec2 (paramétré) == vec (global) sur les 38 unités : OK
+
+— II. baseline (10 axes, n_perm=10000, graine 20261206) —
+  d(pôles A-D+I vs E+G) 0.400 ; d(pôles A-D+I+J vs E+G) 0.373 ; LOO min 0.352
+  p étiquettes 0.00140 ; r année-projection +0.402 ; p années 0.01340
+
+— III. leave-one-axe-out (n_perm=2000 déclaré sous retrait) —
+  retrait axe 'mesurer' : d(pôles) 0.464 ; dJ 0.424 ; LOO min 0.424 ; p étiquettes 0.00150 ; r +0.369 ; p années 0.02449
+  retrait axe 'creer' : d(pôles) 0.428 ; dJ 0.390 ; LOO min 0.373 ; p étiquettes 0.00150 ; r +0.356 ; p années 0.02999
+  retrait axe 'conformer' : d(pôles) 0.362 ; dJ 0.326 ; LOO min 0.325 ; p étiquettes 0.00200 ; r +0.339 ; p années 0.04148
+  retrait axe 'discerner' : d(pôles) 0.303 ; dJ 0.270 ; LOO min 0.245 ; p étiquettes 0.02299 ; r +0.257 ; p années 0.11644
+  retrait axe 'agir' : d(pôles) 0.377 ; dJ 0.378 ; LOO min 0.337 ; p étiquettes 0.00250 ; r +0.465 ; p années 0.00350
+  retrait axe 'sentir' : d(pôles) 0.390 ; dJ 0.366 ; LOO min 0.343 ; p étiquettes 0.00250 ; r +0.416 ; p années 0.01199
+  retrait axe 'social' : d(pôles) 0.431 ; dJ 0.384 ; LOO min 0.377 ; p étiquettes 0.00200 ; r +0.385 ; p années 0.01799
+  retrait axe 'servir' : d(pôles) 0.421 ; dJ 0.441 ; LOO min 0.366 ; p étiquettes 0.00250 ; r +0.497 ; p années 0.00250
+  retrait axe 'transcender' : d(pôles) 0.418 ; dJ 0.384 ; LOO min 0.371 ; p étiquettes 0.00150 ; r +0.413 ; p années 0.01349
+  retrait axe 'perfectible' : d(pôles) 0.406 ; dJ 0.378 ; LOO min 0.359 ; p étiquettes 0.00200 ; r +0.396 ; p années 0.01599
+  min d(pôles) sur les 10 retraits d'axe : 0.303 (axe 'discerner')
+
+— IV. leave-one-keyword-out (d(pôles) seule, sans permutation, déclaré) —
+  mots-clés testés : 95
+  d(pôles) min 0.355 max 0.440 ; retraits gardant d(pôles) > 0,300 : 95/95
+    plus forte baisse : retrait de 'comprehension' (axe 'discerner') -> d(pôles) 0.355
+    plus forte baisse : retrait de 'vrai' (axe 'discerner') -> d(pôles) 0.366
+    plus forte baisse : retrait de 'disponibilite' (axe 'conformer') -> d(pôles) 0.373
+    plus forte baisse : retrait de 'sagesse' (axe 'discerner') -> d(pôles) 0.380
+    plus forte baisse : retrait de 'effort' (axe 'agir') -> d(pôles) 0.381
+
+— V. la lecture déclarée F et la grille du guichet sous chaque retrait d'axe —
+  baseline : d(F, grille) 0.373 ; proj F +0.111
+  sans axe 'mesurer' : d(F, grille) 0.373 ; proj F +0.067
+  sans axe 'creer' : d(F, grille) 0.490 ; proj F -0.062
+  sans axe 'conformer' : d(F, grille) 0.479 ; proj F -0.094
+  sans axe 'discerner' : d(F, grille) 0.305 ; proj F +0.369
+  sans axe 'agir' : d(F, grille) 0.305 ; proj F +0.218
+  sans axe 'sentir' : d(F, grille) 0.373 ; proj F +0.110
+  sans axe 'social' : d(F, grille) 0.373 ; proj F +0.153
+  sans axe 'servir' : d(F, grille) 0.308 ; proj F +0.169
+  sans axe 'transcender' : d(F, grille) 0.373 ; proj F +0.076
+  sans axe 'perfectible' : d(F, grille) 0.373 ; proj F +0.122
+
+— VI. verdict d'apoptose (critères déclarés avant exécution : baseline p étiquettes < 0,05 ET p années < 0,05 ET d(pôles) > 0,300 ET LOO min > 0,300 ; robustesse axes : pour chacun des 10 retraits d(pôles) > 0,300 ET p étiquettes < 0,05 ET p années < 0,05 à n_perm 2000 ; robustesse mots-clés : min leave-one-keyword d(pôles) > 0,300) —
+  baseline : p étiquettes 0.00140, p années 0.01340, d(pôles) 0.400, LOO min 0.352 -> OK
+  robustesse axes : min d(pôles) 0.303 (axe 'discerner'), tous les retraits à p < 0,05 : ÉCHEC (détail en III)
+  robustesse mots-clés : min d(pôles) 0.355 (retrait de 'comprehension', axe 'discerner') -> OK
+  -> NE SÉPARE PLUS sous tous les retraits : avoué en pleine lumière, la part de construction de l’instrument est rendue
+
+empreintes dok : {21: 'e613ddb6f64aea2c', 26: '7c6217fde5bca5ef', 27: '3833f482fccf5e8b', 31: 'ea20c20c54a15ee8', 38: '267c21841473c225'}
+empreintes naïf : {21: 'ce0b2b30ebd193c3', 26: '79b4370aab04545e', 27: 'd8a9b900beee6268', 31: '2c0443a428168082', 38: '8c38f54ffdc284fb'}
+la session ne décrète rien : elle mesure des distances entre résumés déclarés de textes publics, sous retrait d'un organe de l'instrument. Lecture déclarée, jamais verdict.
