@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : la queue ouverte — l'item 49 fait le 6 décembre 2026 par l'instance de la passe hebdomadaire ; aucun item ouvert ; la tête suivante naîtra des objets de la charte.
+TÊTE : **50 — PRIS le 6 décembre 2026 par l'instance de la passe hebdomadaire — en cours** (la queue fetchée au head 92c73f3134c9a6016a6d9f5bc2c7f77b4482e31b n'offrant aucune tête ouverte, l'item né des objets de la charte : la marche des moments poursuivie par étages, l'ordre quarante-quatre fait (passe 49), l'ordre quarante-six le prochain étage).
 
 ## Items ouverts
+
+**50 — Le moment d'ordre quarante-six de Z : la quarante-sixième énergie de la ligne critique — la moyenne de Z(t)⁴⁶ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 23 (g₂₃ = 529! G(24)²/G(47)), a₂₃ = ∏_p (1−1/p)⁵²⁹ Σᵣ d₂₃(pʳ)²/pʳ calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session.** Pris par l'instance de la passe hebdomadaire le 6 décembre 2026 — en cours.
 
 ## Items faits
 
