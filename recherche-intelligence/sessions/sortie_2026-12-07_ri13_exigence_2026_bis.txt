@@ -1,0 +1,115 @@
+=== passe 13, lecture AVEC dokimasia de la négation ===
+unités: 42 (39 inchangées des passes 01-12 + bloc L de 3 unités 2026) ; axes complets: 10 ; OBJET : l'exigence de 2026, l'ère de la machine, ajoutée comme bloc L
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-12) —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c) OK
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef) OK
+  empreinte sha256[:16] sous-matrice 27 : 3833f482fccf5e8b (attendu 3833f482fccf5e8b) OK
+  empreinte sha256[:16] sous-matrice 31 : ea20c20c54a15ee8 (attendu ea20c20c54a15ee8) OK
+  empreinte sha256[:16] sous-matrice 38 : 267c21841473c225 (attendu 267c21841473c225) OK
+  empreinte sha256[:16] sous-matrice 39 : c5e79db1cf193e64 (attendu c5e79db1cf193e64) OK
+  nouvelle empreinte matrice 42 (avec L) : 69efe116447f57fc
+
+— II. baseline —
+  sur 39 unités (sans L) : d(pôles) 0.409 ; p étiquettes 0.00070 ; p années 0.01950 ; LOO min 0.352
+  sur 42 unités (avec L dans le pôle exigence, n_perm=10000, graine 20261207) : d(pôles) 0.372 ; d(pôles +J) 0.357 ; d(pôles +K) 0.375 ; LOO min 0.331 (retrait de La grille du guichet (vécu consigné, 3 d)
+  p étiquettes 0.00110 ; r année-projection +0.384 sur 42 ; r sur les 30 définitions+racines+K +0.215 ; p années 0.01100
+
+— III. le bloc L (l'exigence de 2026) —
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juillet 2024 ;  (2026) : projection +0.605 ; comptages bruts dok {'mesurer': 2, 'creer': 1, 'conformer': 3, 'agir': 1, 'social': 3, 'servir': 1, 'perfectible': 1}
+    d(L, centre machine I) 0.677 ; d(L, F) 0.606 ; d(L, grille) 0.444 ; d(L, marché 2025) 0.284 ; d(L, centre exigence 42) 0.066 ; d(L, centre définitions) 0.326
+  France Travail, enquête BMO 2026 et actualité 2026 (francetravail.fr) (2026) : projection +0.437 ; comptages bruts dok {'agir': 1, 'servir': 3, 'perfectible': 1}
+    d(L, centre machine I) 1.000 ; d(L, F) 0.761 ; d(L, grille) 0.670 ; d(L, marché 2025) 0.368 ; d(L, centre exigence 42) 0.335 ; d(L, centre définitions) 0.528
+  Baromètre PwC juin 2026 relayé par la presse (QZ, 20 Minutes, LaGazett (2026) : projection +0.566 ; comptages bruts dok {'creer': 1, 'conformer': 2, 'discerner': 1, 'servir': 4}
+    d(L, centre machine I) 0.709 ; d(L, F) 0.500 ; d(L, grille) 0.253 ; d(L, marché 2025) 0.495 ; d(L, centre exigence 42) 0.226 ; d(L, centre définitions) 0.516
+  centre L : d(cL, cI) 0.752 contre d(cEG, cI) 0.722 (l'ancienne exigence E+G face à la machine)
+  d(cL, cEG) 0.098 ; d(cL, cG) 0.147 ; d(cL, cE) 0.109 ; d(cL, c_def) 0.342 ; d(cL, F) 0.543
+
+— IV. la dérive du pôle exigence lui-même (E+G+L, 8 unités, année -> projection) —
+  WEF, 10 skills for the fourth industrial revolution (ja (2016) : +0.300
+  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pe (2023) : -0.038
+  Le marché (World Economic Forum, Future of Jobs, 2025) (2025) : +0.586
+  France Travail, référentiel de compétences (2025) (2025) : +0.450
+  Brochures concours fonction publique, session 2025 (min (2025) : +0.669
+  France Travail, offre d'emploi et attentes des recruteu (2025) : +0.815
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.781
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12  (2026) : +0.605
+  France Travail, enquête BMO 2026 et actualité 2026 (fra (2026) : +0.437
+  Baromètre PwC juin 2026 relayé par la presse (QZ, 20 Mi (2026) : +0.566
+  r année-projection DANS le pôle exigence (2016-2026) : +0.492
+
+— V. la lecture déclarée F et la grille —
+  proj F -0.135 ; d(F, grille) 1.000 ; d(F, c_def) 0.336 ; d(F, c_exi) 0.650 ; d(F, cL) 0.543 ; d(F, centre I) 0.662
+
+— VI. projections extrêmes sur l'axe (42 unités) —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.426
+  'Aql (al-Fārābī, Kitāb al-'Aql, ~900) (900) : -0.412
+  Searle, Minds, Brains, and Programs, BBS 3 (1980) (1980) : -0.405
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juill (2026) : +0.605
+  Brochures concours fonction publique, session 2025 (ministèr (2025) : +0.669
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.781
+  France Travail, offre d'emploi et attentes des recruteurs (2 (2025) : +0.815
+
+— VII. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles) > 0,300 ET LOO min > 0,300, sur les 42 unités) —
+  p étiquettes 0.00110 ; p années 0.01100 ; d(pôles) 0.372 ; LOO min 0.331
+  -> SÉPARE : la clause d’apoptose n’est pas déclenchée, le programme vit
+
+=== passe 13, lecture SANS dokimasia de la négation ===
+unités: 42 (39 inchangées des passes 01-12 + bloc L de 3 unités 2026) ; axes complets: 10 ; OBJET : l'exigence de 2026, l'ère de la machine, ajoutée comme bloc L
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-12) —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu ce0b2b30ebd193c3) OK
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 79b4370aab04545e) OK
+  empreinte sha256[:16] sous-matrice 27 : d8a9b900beee6268 (attendu d8a9b900beee6268) OK
+  empreinte sha256[:16] sous-matrice 31 : 2c0443a428168082 (attendu 2c0443a428168082) OK
+  empreinte sha256[:16] sous-matrice 38 : 8c38f54ffdc284fb (attendu 8c38f54ffdc284fb) OK
+  empreinte sha256[:16] sous-matrice 39 : cff967fa2cfe95e5 (attendu cff967fa2cfe95e5) OK
+  nouvelle empreinte matrice 42 (avec L) : a7ca35a7f16ea5d5
+
+— II. baseline —
+  sur 39 unités (sans L) : d(pôles) 0.400 ; p étiquettes 0.00070 ; p années 0.01140 ; LOO min 0.352
+  sur 42 unités (avec L dans le pôle exigence, n_perm=10000, graine 20261207) : d(pôles) 0.367 ; d(pôles +J) 0.340 ; d(pôles +K) 0.357 ; LOO min 0.331 (retrait de La grille du guichet (vécu consigné, 3 d)
+  p étiquettes 0.00050 ; r année-projection +0.408 sur 42 ; r sur les 30 définitions+racines+K +0.230 ; p années 0.00600
+
+— III. le bloc L (l'exigence de 2026) —
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juillet 2024 ;  (2026) : projection +0.618 ; comptages bruts dok {'mesurer': 2, 'creer': 1, 'conformer': 3, 'agir': 1, 'social': 3, 'servir': 1, 'perfectible': 1}
+    d(L, centre machine I) 0.677 ; d(L, F) 0.447 ; d(L, grille) 0.359 ; d(L, marché 2025) 0.284 ; d(L, centre exigence 42) 0.063 ; d(L, centre définitions) 0.326
+  France Travail, enquête BMO 2026 et actualité 2026 (francetravail.fr) (2026) : projection +0.430 ; comptages bruts dok {'agir': 1, 'servir': 3, 'perfectible': 1}
+    d(L, centre machine I) 1.000 ; d(L, F) 0.784 ; d(L, grille) 0.701 ; d(L, marché 2025) 0.368 ; d(L, centre exigence 42) 0.346 ; d(L, centre définitions) 0.528
+  Baromètre PwC juin 2026 relayé par la presse (QZ, 20 Minutes, LaGazett (2026) : projection +0.583 ; comptages bruts dok {'creer': 1, 'conformer': 2, 'discerner': 1, 'servir': 4}
+    d(L, centre machine I) 0.709 ; d(L, F) 0.329 ; d(L, grille) 0.149 ; d(L, marché 2025) 0.495 ; d(L, centre exigence 42) 0.219 ; d(L, centre définitions) 0.516
+  centre L : d(cL, cI) 0.752 contre d(cEG, cI) 0.726 (l'ancienne exigence E+G face à la machine)
+  d(cL, cEG) 0.096 ; d(cL, cG) 0.147 ; d(cL, cE) 0.122 ; d(cL, c_def) 0.342 ; d(cL, F) 0.419
+
+— IV. la dérive du pôle exigence lui-même (E+G+L, 8 unités, année -> projection) —
+  WEF, 10 skills for the fourth industrial revolution (ja (2016) : +0.327
+  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pe (2023) : -0.038
+  Le marché (World Economic Forum, Future of Jobs, 2025) (2025) : +0.612
+  France Travail, référentiel de compétences (2025) (2025) : +0.477
+  Brochures concours fonction publique, session 2025 (min (2025) : +0.653
+  France Travail, offre d'emploi et attentes des recruteu (2025) : +0.799
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.795
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12  (2026) : +0.618
+  France Travail, enquête BMO 2026 et actualité 2026 (fra (2026) : +0.430
+  Baromètre PwC juin 2026 relayé par la presse (QZ, 20 Mi (2026) : +0.583
+  r année-projection DANS le pôle exigence (2016-2026) : +0.475
+
+— V. la lecture déclarée F et la grille —
+  proj F +0.171 ; d(F, grille) 0.373 ; d(F, c_def) 0.367 ; d(F, c_exi) 0.437 ; d(F, cL) 0.419 ; d(F, centre I) 0.695
+
+— VI. projections extrêmes sur l'axe (42 unités) —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.425
+  'Aql (al-Fārābī, Kitāb al-'Aql, ~900) (900) : -0.410
+  prajñā / paññā (pra- + jñā- 'connaître'; Canon pali, ~Ve-III (-500) : -0.410
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juill (2026) : +0.618
+  Brochures concours fonction publique, session 2025 (ministèr (2025) : +0.653
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.795
+  France Travail, offre d'emploi et attentes des recruteurs (2 (2025) : +0.799
+
+— VII. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles) > 0,300 ET LOO min > 0,300, sur les 42 unités) —
+  p étiquettes 0.00050 ; p années 0.00600 ; d(pôles) 0.367 ; LOO min 0.331
+  -> SÉPARE : la clause d’apoptose n’est pas déclenchée, le programme vit
+
+empreintes dok : {21: 'e613ddb6f64aea2c', 26: '7c6217fde5bca5ef', 27: '3833f482fccf5e8b', 31: 'ea20c20c54a15ee8', 38: '267c21841473c225', 39: 'c5e79db1cf193e64', 42: '69efe116447f57fc'}
+empreintes naïf : {21: 'ce0b2b30ebd193c3', 26: '79b4370aab04545e', 27: 'd8a9b900beee6268', 31: '2c0443a428168082', 38: '8c38f54ffdc284fb', 39: 'cff967fa2cfe95e5', 42: 'a7ca35a7f16ea5d5'}
+la session ne décrète rien : elle mesure des distances entre résumés déclarés de textes publics, avec un bloc de plus. Lecture déclarée, jamais verdict.
