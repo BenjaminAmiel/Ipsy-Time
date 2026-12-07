@@ -5,8 +5,8 @@
     "name": "graphe de transduction — ISA-Library et Ipsy-Time au 22 novembre 2026",
     "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
     "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-    "nodes": 207,
-    "links": 272
+    "nodes": 212,
+    "links": 281
   },
   "nodes": [
     {
@@ -1794,6 +1794,47 @@
       "bytes": 3734,
       "sha": "e17eea2c4e207c83b79a871723b555c64a8601db",
       "note": "relecture unie du vingt-sixième cycle — la mesure mesurée a tenu au quatrième degré : le génitif enchaîné, la relectrice féminisée, le calendrier divisé, la danda tusée"
+    },
+    {
+      "id": "English|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 4119,
+      "sha": "d05b7cab973f2e3848203d754d3c4466a153b649"
+    },
+    {
+      "id": "Español|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 4220,
+      "sha": "811ea737624694d1703e0ab47fd2fd6c28028e2d"
+    },
+    {
+      "id": "中文|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 3493,
+      "sha": "06f4e43d8be5be021896b6d649fd5438b8254851"
+    },
+    {
+      "id": "संस्कृतम्|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 6727,
+      "sha": "bb2013781dcb6fd9187b2922852ea2712ffeec73"
+    },
+    {
+      "id": "relecture|charte-actualisee-relue-2026-12-07",
+      "name": "Relecture_2026-12-07__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 3150,
+      "sha": "5ca93116579bf5511e8c168904e9aa2d8bedbc45",
+      "note": "vingt-septième relecture multiculturelle — le génitif saxon refermant la question, le signe inversé espagnol, la date divisée, la danda tusée : l'invariant lu à travers les différences"
     }
   ],
   "links": [
@@ -3155,6 +3196,51 @@
     {
       "source": "संस्कृतम्|Relecture_2026-11-21__LA_RELECTURE_DE_LA_RELECTURE_DE_LA_RELECTURE_DU_15_NOVEMBRE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
       "target": "relecture|triple-relecture-15-novembre-2026-12-07",
+      "relation": "relu_par"
+    },
+    {
+      "source": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "English|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "Español|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "中文|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "संस्कृतम्|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "relecture|charte-actualisee-relue-2026-12-07",
+      "relation": "relu_par"
+    },
+    {
+      "source": "English|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "relecture|charte-actualisee-relue-2026-12-07",
+      "relation": "relu_par"
+    },
+    {
+      "source": "Español|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "relecture|charte-actualisee-relue-2026-12-07",
+      "relation": "relu_par"
+    },
+    {
+      "source": "中文|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "relecture|charte-actualisee-relue-2026-12-07",
+      "relation": "relu_par"
+    },
+    {
+      "source": "संस्कृतम्|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "target": "relecture|charte-actualisee-relue-2026-12-07",
       "relation": "relu_par"
     }
   ]
