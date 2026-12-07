@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01 à 13 faits ; la prochaine tête naîtra des objets de la charte ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : la queue ouverte — les items 01 à 13 faits ; **item 14 PRIS le 7 décembre 2026 par l'instance de la passe hebdomadaire** (né des objets de la charte même : la phronesis d'Aristote, Éthique à Nicomaque Livre VI ~350 av. J.-C., ajoutée comme unité M aux quarante-deux unités inchangées — en cours). La prochaine tête naîtra des objets de la charte ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
 
