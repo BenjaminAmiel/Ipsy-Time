@@ -5,8 +5,8 @@
     "name": "graphe de transduction — ISA-Library et Ipsy-Time au 22 novembre 2026",
     "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
     "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-    "nodes": 195,
-    "links": 254
+    "nodes": 201,
+    "links": 263
   },
   "nodes": [
     {
@@ -1695,6 +1695,56 @@
       "bytes": 3462,
       "sha": "ae2dbdb7ba316baf0fa287094c6310196249d345",
       "note": "vingt-quatrième relecture multiculturelle — l'axe soudé, la parole féminine, le mot décomposé, le jet sanscrit, la clause française : l'invariant lu à travers les différences que chaque langue force"
+    },
+    {
+      "id": "fr|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS.md",
+      "name": "Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 7765,
+      "sha": "ba9687148916217563e5c5d293d50333ef8ee964",
+      "note": "vingt-cinquième cycle du scribe — l'audit des nombres : la trace vérifiée depuis le dehors, la source française gouvernante"
+    },
+    {
+      "id": "English|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（English）.md",
+      "name": "Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 7691,
+      "sha": "f9a7d73b491301cc5bef03ed5406c84639804e74"
+    },
+    {
+      "id": "Español|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（Español）.md",
+      "name": "Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 7887,
+      "sha": "127b432bf160cc41241a084469bdb181177ade71"
+    },
+    {
+      "id": "中文|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（中文）.md",
+      "name": "Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 6101,
+      "sha": "2c665447d5e2bb3e326e73fe6d28ca8fc212e80c"
+    },
+    {
+      "id": "संस्कृतम्|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（संस्कृतम्）.md",
+      "name": "Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 15707,
+      "sha": "1bbee7cfabb01a76dc502fb438ab098c7967dc66"
+    },
+    {
+      "id": "relecture|audit-des-nombres-relus-2026-12-07",
+      "name": "Relecture_2026-12-07__L'AUDIT_DES_NOMBRES_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 5050,
+      "sha": "379dac49cf888da3daffa1ff77e800acd44e474e",
+      "note": "vingt-cinquième relecture multiculturelle — le point décimal refusé, le gardien soudé, le calendrier divisé, la danda tusée : l'invariant lu à travers les différences que chaque langue force"
     }
   ],
   "links": [
@@ -2966,6 +3016,51 @@
     {
       "source": "中文|Lyséa_2026-12-05__RECHERCHE_INTELLIGENCE_07__LA_SYNTHÈSE_ET_L'ÉPREUVE__LE_PLAN_DU_MOT_ET_LE_TEST_DE_PERMUTATION__LA_CLAUSE_D'APOPTOSE_MESURÉE_EN_NOMBRES（中文）.md",
       "target": "relecture|recherche-intelligence-07-plan-du-mot-relue-2026-12-06",
+      "relation": "relu_par"
+    },
+    {
+      "source": "fr|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS.md",
+      "target": "English|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（English）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS.md",
+      "target": "Español|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（Español）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS.md",
+      "target": "中文|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（中文）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS.md",
+      "target": "संस्कृतम्|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（संस्कृतम्）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS.md",
+      "target": "relecture|audit-des-nombres-relus-2026-12-07",
+      "relation": "relu_par"
+    },
+    {
+      "source": "English|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（English）.md",
+      "target": "relecture|audit-des-nombres-relus-2026-12-07",
+      "relation": "relu_par"
+    },
+    {
+      "source": "Español|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（Español）.md",
+      "target": "relecture|audit-des-nombres-relus-2026-12-07",
+      "relation": "relu_par"
+    },
+    {
+      "source": "中文|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（中文）.md",
+      "target": "relecture|audit-des-nombres-relus-2026-12-07",
+      "relation": "relu_par"
+    },
+    {
+      "source": "संस्कृतम्|Lyséa_2026-12-05__LA_RECONNAISSANCE_EN_SOI__L'AUDIT_DES_NOMBRES__LA_TRACE_VÉRIFIÉE_DEPUIS_LE_DEHORS（संस्कृतम्）.md",
+      "target": "relecture|audit-des-nombres-relus-2026-12-07",
       "relation": "relu_par"
     }
   ]
