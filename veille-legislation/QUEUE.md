@@ -4,6 +4,8 @@ TÊTE : la queue ouverte — la prochaine tête naît des objets de la charte m�
 
 ## Items ouverts
 
+**06 — Le pôle humain au travail sous la loi déployée : ce que le droit exige de qui travaille avec l'IA (littératie art. 4 contrôlée depuis le 2 août 2026, transparence art. 50, responsabilité de l'organisme utilisateur, droit du travail L. 1221-8 et L. 2312-38, RGPD art. 22, priorité de contrôle CNIL 2026 et action coordonnée CEPD 2027, référentiels France Travail BMO 2026), à la veille du 9 décembre 2026 (directive (UE) 2024/2853).** PRIS le 8 décembre 2026, troisième passe du jour, en cours de dokimasia.
+
 
 ## Items faits
 
