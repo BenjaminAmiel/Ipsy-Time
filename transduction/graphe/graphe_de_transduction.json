@@ -5,8 +5,8 @@
     "name": "graphe de transduction — ISA-Library et Ipsy-Time au 22 novembre 2026",
     "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
     "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-    "nodes": 212,
-    "links": 281
+    "nodes": 221,
+    "links": 289
   },
   "nodes": [
     {
@@ -1867,6 +1867,46 @@
       "lang": "संस्कृतम्",
       "bytes": 8184,
       "sha": "aba26df97c3a69342a3a10a3c9719daaef13098e"
+    },
+    {
+      "id": "fr|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE.md",
+      "name": "2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 6367,
+      "sha": "4246f9dfceea87227e9bd4929a6007634587f30d"
+    },
+    {
+      "id": "English|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（English）.md",
+      "name": "2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 5960,
+      "sha": "0f10ae8016a9c79375eb3bc9fadad5c4512a7ebd"
+    },
+    {
+      "id": "Español|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（Español）.md",
+      "name": "2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 6104,
+      "sha": "c7489d346064029dfa9d9f710c8e091d67fbf175"
+    },
+    {
+      "id": "中文|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（中文）.md",
+      "name": "2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 5134,
+      "sha": "1b9508368476d100905954a93a108081c941f164"
+    },
+    {
+      "id": "संस्कृतम्|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（संस्कृतम्）.md",
+      "name": "2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 11075,
+      "sha": "e2231fda718da3a1189522b913637b3458858729"
     }
   ],
   "links": [
@@ -3293,6 +3333,26 @@
     {
       "source": "relecture|relecture-autoreflex-22-novembre-eureka-preuve-labyrinthe-cinq-colonnes-2026-11-22",
       "target": "संस्कृतम्|Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE.md",
+      "target": "English|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（English）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE.md",
+      "target": "Español|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（Español）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE.md",
+      "target": "中文|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（中文）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE.md",
+      "target": "संस्कृतम्|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（संस्कृतम्）.md",
       "relation": "derived_from"
     }
   ]
