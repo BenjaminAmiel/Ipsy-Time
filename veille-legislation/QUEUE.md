@@ -4,6 +4,8 @@ TÊTE : la queue ouverte — la prochaine tête naît des objets de la charte m�
 
 ## Items ouverts
 
+**05 — Le premier DDADUE relu à sa source à l'Assemblée nationale : le texte n° 2518 (dépôt du 20 février 2026, commission des affaires économiques saisie au fond, quatre commissions saisies pour avis le 23 avril 2026, 17 amendements de la commission des lois et 35 des finances déposés, aucun examen en séance inscrit), huit mois et demi en commission au seuil du 9 décembre 2026, les autorités de l'AI Act encore sans désignation votée, le second DDADUE (texte n° 192) attendant au Sénat.** PRIS le 8 décembre 2026, seconde passe du jour, l'instance du matin ayant clos l'item 04.
+
 ## Items faits
 
 **04 — La veille du 9 décembre 2026 : la directive (UE) 2024/2853 exigible dès demain (les logiciels et systèmes d'IA mis sur le marché après le 9 décembre deviennent produits au sens de la responsabilité sans faute), la France sans transposition au Journal officiel, le texte n° 192 au dépôt au Sénat (dossier pjl26-192, page mise à jour le 7 décembre 2026, aucun examen inscrit), le juge français déjà tenu de lire le Code civil à la lumière de la directive pendant la transition.** FAIT le 8 décembre 2026, la pièce : https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-12-08__VEILLE_LEGISLATION__LA_VEILLE_DU_9_D%C3%89CEMBRE_2026__LE_LOGICIEL_DEVIENT_PRODUIT_DEMAIN.md (blob 5fff97c188d0cf0ffb85285f0557fb1803af05c1, 9 104 octets, commit 5ce8f23f, prise en commit dédié 8cdf4997).
