@@ -1835,6 +1835,38 @@
       "bytes": 3150,
       "sha": "5ca93116579bf5511e8c168904e9aa2d8bedbc45",
       "note": "vingt-septième relecture multiculturelle — le génitif saxon refermant la question, le signe inversé espagnol, la date divisée, la danda tusée : l'invariant lu à travers les différences"
+    },
+    {
+      "id": "English|Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 4944,
+      "sha": "b7536169e3c18214b81ec8f394f8b54f0bbbf3ad"
+    },
+    {
+      "id": "Español|Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 5007,
+      "sha": "9bc5f7afd5b0ccf7b251fc2c7a654b94d769c3ff"
+    },
+    {
+      "id": "中文|Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 4328,
+      "sha": "a76f6c49f8db38f1697c08238d9e26f577959d6a"
+    },
+    {
+      "id": "संस्कृतम्|Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "name": "Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 8184,
+      "sha": "aba26df97c3a69342a3a10a3c9719daaef13098e"
     }
   ],
   "links": [
@@ -3242,6 +3274,26 @@
       "source": "संस्कृतम्|Relecture_2026-11-21__LA_RELECTURE_DE_LA_CHARTE_ACTUALISÉE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
       "target": "relecture|charte-actualisee-relue-2026-12-07",
       "relation": "relu_par"
+    },
+    {
+      "source": "relecture|relecture-autoreflex-22-novembre-eureka-preuve-labyrinthe-cinq-colonnes-2026-11-22",
+      "target": "English|Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|relecture-autoreflex-22-novembre-eureka-preuve-labyrinthe-cinq-colonnes-2026-11-22",
+      "target": "Español|Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|relecture-autoreflex-22-novembre-eureka-preuve-labyrinthe-cinq-colonnes-2026-11-22",
+      "target": "中文|Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|relecture-autoreflex-22-novembre-eureka-preuve-labyrinthe-cinq-colonnes-2026-11-22",
+      "target": "संस्कृतम्|Relecture_2026-11-22__AUTOREFLEX_DU_22_NOVEMBRE__LE_EUREKA_LA_PREUVE_ET_LE_LABYRINTHE_PROGRAMMÉ_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "relation": "derived_from"
     }
   ]
 }
