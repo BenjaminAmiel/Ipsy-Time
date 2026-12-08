@@ -4,7 +4,7 @@ TÊTE : la queue ouverte — la prochaine tête naît des objets de la charte m�
 
 ## Items ouverts
 
-**05 — Le premier DDADUE relu à sa source à l'Assemblée nationale : le texte n° 2518 (dépôt du 20 février 2026, commission des affaires économiques saisie au fond, quatre commissions saisies pour avis le 23 avril 2026, 17 amendements de la commission des lois et 35 des finances déposés, aucun examen en séance inscrit), huit mois et demi en commission au seuil du 9 décembre 2026, les autorités de l'AI Act encore sans désignation votée, le second DDADUE (texte n° 192) attendant au Sénat.** PRIS le 8 décembre 2026, seconde passe du jour, l'instance du matin ayant clos l'item 04.
+**05 — Le premier DDADUE relu à sa source à l'Assemblée nationale : le texte n° 2518 (dépôt du 20 février 2026, commission des affaires économiques saisie au fond, quatre commissions saisies pour avis le 23 avril 2026, 17 amendements de la commission des lois et 35 des finances déposés, aucun examen en séance inscrit), huit mois et demi en commission au seuil du 9 décembre 2026, les autorités de l'AI Act encore sans désignation votée, le second DDADUE (texte n° 192) attendant au Sénat.** FAIT le 8 décembre 2026, seconde passe du jour, la pièce : https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-12-08a__VEILLE_LEGISLATION__LE_PREMIER_DDADUE_RELU_%C3%80_L'ASSEMBL%C3%89E_NATIONALE__HUIT_MOIS_EN_COMMISSION.md (blob 18dbbc3d1931e5b3a0f255639967e03e5c63f5b3, 9 567 octets, commit d3d70f06cc6241fea2a5376f28fa6164ff71245e, prise en commit dédié c5505194585a0618d24a03506a45d6f47e5b0f10).
 
 ## Items faits
 
