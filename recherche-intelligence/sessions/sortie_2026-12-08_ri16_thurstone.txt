@@ -1,0 +1,83 @@
+=== passe 16, lecture AVEC dokimasia de la négation ===
+unités: 45 (44 inchangées des passes 01-15 + unité O, Thurstone, Primary Mental Abilities 1938) ; axes complets: 10 ; OBJET : l'unité O ajoutée, rejouée sur l'axe brute-exigée
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-15) —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c) OK
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef) OK
+  empreinte sha256[:16] sous-matrice 27 : 3833f482fccf5e8b (attendu 3833f482fccf5e8b) OK
+  empreinte sha256[:16] sous-matrice 31 : ea20c20c54a15ee8 (attendu ea20c20c54a15ee8) OK
+  empreinte sha256[:16] sous-matrice 38 : 267c21841473c225 (attendu 267c21841473c225) OK
+  empreinte sha256[:16] sous-matrice 39 : c5e79db1cf193e64 (attendu c5e79db1cf193e64) OK
+  empreinte sha256[:16] sous-matrice 42 : 69efe116447f57fc (attendu 69efe116447f57fc) OK
+  empreinte sha256[:16] sous-matrice 43 : 1f14e75e4723dfa2 (attendu 1f14e75e4723dfa2) OK
+  empreinte sha256[:16] sous-matrice 44 : 582bbf9b32dc57e4 (attendu 582bbf9b32dc57e4) OK
+  nouvelle empreinte matrice 45 (avec O) : e8039067a6f30265
+
+— II. baseline —
+  sur 44 unités (sans O) : d(pôles) 0.372 ; p étiquettes 0.00020 ; p années 0.00970 ; LOO min 0.331
+  sur 45 unités (avec O, n_perm=10000, graine 20261208) : d(pôles) 0.372 ; d(pôles+O) 0.348 ; LOO min 0.331 (retrait de La grille du guichet (vécu consigné, 3 d)
+  p étiquettes 0.00030 ; r année-projection +0.395 sur 45 ; r sur les définitions+racines+K+M+N+O +0.259 ; p années 0.00830
+
+— III. l'unité O (Thurstone, les sept facteurs primaires) —
+  Thurstone, Primary Mental Abilities (University of Chicago Press, 1938 (1938) : projection +0.338 ; comptages bruts dok {'mesurer': 13, 'conformer': 1, 'servir': 2, 'transcender': 2}
+    d(O, Spearman g) 0.271 ; d(O, Cattell) 1.000 ; d(O, Wechsler) 1.000 ; d(O, Piaget K) 1.000 ; d(O, Nisbett H) 0.804 ; d(O, phronesis M) 0.262 ; d(O, centre machine I) 1.000 ; d(O, F) 1.000 ; d(O, grille) 0.503 ; d(O, centre exigence) 0.381 ; d(O, centre définitions) 0.482
+
+— IV. la lecture déclarée F et la grille sous les 45 unités —
+  proj F -0.135 ; d(F, grille) 1.000 ; d(F, c_def) 0.336 ; d(F, c_exi) 0.650 ; d(F, O) 1.000
+
+— V. projections extrêmes sur l'axe (45 unités) —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.426
+  'Aql (al-Fārābī, Kitāb al-'Aql, ~900) (900) : -0.412
+  Searle, Minds, Brains, and Programs, BBS 3 (1980) (1980) : -0.405
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juill (2026) : +0.605
+  Brochures concours fonction publique, session 2025 (ministèr (2025) : +0.669
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.781
+  France Travail, offre d'emploi et attentes des recruteurs (2 (2025) : +0.815
+
+— VI. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles+O) > 0,300 ET LOO min > 0,300, sur les 45 unités) —
+  p étiquettes 0.00030 ; p années 0.00830 ; d(pôles+O) 0.348 ; LOO min 0.331
+  -> SÉPARE : la clause d’apoptose n’est pas déclenchée, le programme vit
+
+=== passe 16, lecture SANS dokimasia de la négation ===
+unités: 45 (44 inchangées des passes 01-15 + unité O, Thurstone, Primary Mental Abilities 1938) ; axes complets: 10 ; OBJET : l'unité O ajoutée, rejouée sur l'axe brute-exigée
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-15) —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu ce0b2b30ebd193c3) OK
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 79b4370aab04545e) OK
+  empreinte sha256[:16] sous-matrice 27 : d8a9b900beee6268 (attendu d8a9b900beee6268) OK
+  empreinte sha256[:16] sous-matrice 31 : 2c0443a428168082 (attendu 2c0443a428168082) OK
+  empreinte sha256[:16] sous-matrice 38 : 8c38f54ffdc284fb (attendu 8c38f54ffdc284fb) OK
+  empreinte sha256[:16] sous-matrice 39 : cff967fa2cfe95e5 (attendu cff967fa2cfe95e5) OK
+  empreinte sha256[:16] sous-matrice 42 : a7ca35a7f16ea5d5 (attendu a7ca35a7f16ea5d5) OK
+  empreinte sha256[:16] sous-matrice 43 : b1ec08b1aa8e19c3 (attendu b1ec08b1aa8e19c3) OK
+  empreinte sha256[:16] sous-matrice 44 : 1383f72f3e1dbfc8 (attendu 1383f72f3e1dbfc8) OK
+  nouvelle empreinte matrice 45 (avec O) : 6974a72d4ccef4be
+
+— II. baseline —
+  sur 44 unités (sans O) : d(pôles) 0.367 ; p étiquettes 0.00010 ; p années 0.00570 ; LOO min 0.331
+  sur 45 unités (avec O, n_perm=10000, graine 20261208) : d(pôles) 0.367 ; d(pôles+O) 0.344 ; LOO min 0.331 (retrait de La grille du guichet (vécu consigné, 3 d)
+  p étiquettes 0.00020 ; r année-projection +0.423 sur 45 ; r sur les définitions+racines+K+M+N+O +0.279 ; p années 0.00510
+
+— III. l'unité O (Thurstone, les sept facteurs primaires) —
+  Thurstone, Primary Mental Abilities (University of Chicago Press, 1938 (1938) : projection +0.329 ; comptages bruts dok {'mesurer': 13, 'conformer': 1, 'servir': 2, 'transcender': 2}
+    d(O, Spearman g) 0.271 ; d(O, Cattell) 1.000 ; d(O, Wechsler) 1.000 ; d(O, Piaget K) 0.584 ; d(O, Nisbett H) 0.804 ; d(O, phronesis M) 0.283 ; d(O, centre machine I) 1.000 ; d(O, F) 0.854 ; d(O, grille) 0.550 ; d(O, centre exigence) 0.393 ; d(O, centre définitions) 0.482
+
+— IV. la lecture déclarée F et la grille sous les 45 unités —
+  proj F +0.171 ; d(F, grille) 0.373 ; d(F, c_def) 0.367 ; d(F, c_exi) 0.437 ; d(F, O) 0.854
+
+— V. projections extrêmes sur l'axe (45 unités) —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.425
+  'Aql (al-Fārābī, Kitāb al-'Aql, ~900) (900) : -0.410
+  prajñā / paññā (pra- + jñā- 'connaître'; Canon pali, ~Ve-III (-500) : -0.410
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juill (2026) : +0.618
+  Brochures concours fonction publique, session 2025 (ministèr (2025) : +0.653
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.795
+  France Travail, offre d'emploi et attentes des recruteurs (2 (2025) : +0.799
+
+— VI. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles+O) > 0,300 ET LOO min > 0,300, sur les 45 unités) —
+  p étiquettes 0.00020 ; p années 0.00510 ; d(pôles+O) 0.344 ; LOO min 0.331
+  -> SÉPARE : la clause d’apoptose n’est pas déclenchée, le programme vit
+
+empreintes dok : {21: 'e613ddb6f64aea2c', 26: '7c6217fde5bca5ef', 27: '3833f482fccf5e8b', 31: 'ea20c20c54a15ee8', 38: '267c21841473c225', 39: 'c5e79db1cf193e64', 42: '69efe116447f57fc', 43: '1f14e75e4723dfa2', 44: '582bbf9b32dc57e4', 45: 'e8039067a6f30265'}
+empreintes naïf : {21: 'ce0b2b30ebd193c3', 26: '79b4370aab04545e', 27: 'd8a9b900beee6268', 31: '2c0443a428168082', 38: '8c38f54ffdc284fb', 39: 'cff967fa2cfe95e5', 42: 'a7ca35a7f16ea5d5', 43: 'b1ec08b1aa8e19c3', 44: '1383f72f3e1dbfc8', 45: '6974a72d4ccef4be'}
+la session ne décrète rien : elle mesure des distances entre des résumés déclarés de textes publics, avec une unité de plus. Lecture déclarée, jamais verdict.
