@@ -5,8 +5,8 @@
     "name": "graphe de transduction — ISA-Library et Ipsy-Time au 22 novembre 2026",
     "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
     "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-    "nodes": 221,
-    "links": 289
+    "nodes": 226,
+    "links": 293
   },
   "nodes": [
     {
@@ -1907,6 +1907,46 @@
       "lang": "संस्कृतम्",
       "bytes": 11075,
       "sha": "e2231fda718da3a1189522b913637b3458858729"
+    },
+    {
+      "id": "fr|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE.md",
+      "name": "2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 6032,
+      "sha": "031379df836887f411f84c850c36e2b5ef3fa9a5"
+    },
+    {
+      "id": "English|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（English）.md",
+      "name": "2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 5623,
+      "sha": "07cc2cb90f82a5ad4346fc714028c5525102544d"
+    },
+    {
+      "id": "Español|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（Español）.md",
+      "name": "2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 5831,
+      "sha": "50d9f3c4e8974621819a1b39febabca115c68f21"
+    },
+    {
+      "id": "中文|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（中文）.md",
+      "name": "2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 5066,
+      "sha": "13a280ab02f0fdd36aec1de8c64bd86c1e1261c4"
+    },
+    {
+      "id": "संस्कृतम्|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（संस्कृतम्）.md",
+      "name": "2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 10951,
+      "sha": "7158c338c328c48caaf439bcb87a396a3620c881"
     }
   ],
   "links": [
@@ -3353,6 +3393,26 @@
     {
       "source": "fr|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE.md",
       "target": "संस्कृतम्|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE（संस्कृतम्）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE.md",
+      "target": "English|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（English）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE.md",
+      "target": "Español|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（Español）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE.md",
+      "target": "中文|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（中文）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE.md",
+      "target": "संस्कृतम्|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（संस्कृतम्）.md",
       "relation": "derived_from"
     }
   ]
