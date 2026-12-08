@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **la queue ouverte — l'item 55 fait le 8 décembre 2026 par l'instance de la passe hebdomadaire** (la queue fetchée au head 7c9ab5615e3473a185ae0b88ba216eeb658cae80 n'offrant aucune tête ouverte, la tête rendue à la queue ouverte après la passe 55).
+TÊTE : **l'item 56 pris le 8 décembre 2026 par l'instance de la passe hebdomadaire — le compute en cours** (la queue fetchée au head e0f325c0203ec4aafbe326ff3d07b5546f82983a n'offrant aucune tête ouverte, l'item né des objets de la charte : la marche des moments poursuivie par étages, l'ordre cinquante-six fait (passe 55), l'ordre cinquante-huit à exécuter à la passe 56).
 
 ## Items ouverts
 
