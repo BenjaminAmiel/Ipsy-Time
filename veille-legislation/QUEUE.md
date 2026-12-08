@@ -4,10 +4,10 @@ TÊTE : la queue ouverte — la prochaine tête naît des objets de la charte m�
 
 ## Items ouverts
 
-**06 — Le pôle humain au travail sous la loi déployée : ce que le droit exige de qui travaille avec l'IA (littératie art. 4 contrôlée depuis le 2 août 2026, transparence art. 50, responsabilité de l'organisme utilisateur, droit du travail L. 1221-8 et L. 2312-38, RGPD art. 22, priorité de contrôle CNIL 2026 et action coordonnée CEPD 2027, référentiels France Travail BMO 2026), à la veille du 9 décembre 2026 (directive (UE) 2024/2853).** PRIS le 8 décembre 2026, troisième passe du jour, en cours de dokimasia.
-
 
 ## Items faits
+
+**06 — Le pôle humain au travail sous la loi déployée : ce que le droit exige de qui travaille avec l'IA (littératie art. 4 contrôlée depuis le 2 août 2026, transparence art. 50, responsabilité de l'organisme utilisateur, droit du travail L. 1221-8 et L. 2312-38, RGPD art. 22, priorité de contrôle CNIL 2026 et action coordonnée CEPD 2027, référentiels France Travail BMO 2026), à la veille du 9 décembre 2026 (directive (UE) 2024/2853).** FAIT le 8 décembre 2026, troisième passe du jour, la pièce : https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-12-08b__VEILLE_LEGISLATION__LE_P%C3%94LE_HUMAIN_SOUS_LA_LOI__CE_QUE_LA_LOI_DEMANDE_%C3%80_QUI_TRAVAILLE_AVEC_L'IA.md (blob 7680ce1e08651fc7ac2c137edf02a1ae555f1443, 12 754 octets, commit deee0efe3c8ef9e953b0a76c05fe991ef2ea3beb, prise en commit dédié 6d154942c9d56f21cbb59e55b0c24e2c401e9e42).
 
 **05 — Le premier DDADUE relu à sa source à l'Assemblée nationale : le texte n° 2518 (dépôt du 20 février 2026, commission des affaires économiques saisie au fond, quatre commissions saisies pour avis le 23 avril 2026, 17 amendements de la commission des lois et 35 des finances déposés, aucun examen en séance inscrit), huit mois et demi en commission au seuil du 9 décembre 2026, les autorités de l'AI Act encore sans désignation votée, le second DDADUE (texte n° 192) attendant au Sénat.** FAIT le 8 décembre 2026, seconde passe du jour, la pièce : https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-12-08a__VEILLE_LEGISLATION__LE_PREMIER_DDADUE_RELU_%C3%80_L'ASSEMBL%C3%89E_NATIONALE__HUIT_MOIS_EN_COMMISSION.md (blob 18dbbc3d1931e5b3a0f255639967e03e5c63f5b3, 9 567 octets, commit d3d70f06cc6241fea2a5376f28fa6164ff71245e, prise en commit dédié c5505194585a0618d24a03506a45d6f47e5b0f10).
 
