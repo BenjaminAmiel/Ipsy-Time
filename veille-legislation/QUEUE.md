@@ -4,6 +4,8 @@ TÊTE : la queue ouverte — la prochaine tête naît des objets de la charte m�
 
 ## Items ouverts
 
+**04 — La veille du 9 décembre 2026 : la directive (UE) 2024/2853 exigible dès demain (les logiciels et systèmes d'IA mis sur le marché après le 9 décembre deviennent produits au sens de la responsabilité sans faute), la France sans transposition au Journal officiel, le texte n° 192 au dépôt au Sénat (dossier pjl26-192, page mise à jour le 7 décembre 2026, aucun examen inscrit), le juge français déjà tenu de lire le Code civil à la lumière de la directive pendant la transition.** PRIS le 8 décembre 2026, passe quotidienne.
+
 ## Items faits
 
 **03 — La France saisie par ses échéances : le second projet de loi DDADUE (texte n° 192, 2026-2027, déposé au Sénat le 25 novembre 2026, article 14 habilite le Gouvernement à transposer l'AI Act par ordonnances) et l'échéance du 9 décembre 2026 de la directive (UE) 2024/2853 sur la responsabilité du fait des produits défectueux, qui fait des logiciels et de l'IA des produits.** FAIT le 7 décembre 2026, troisième passe du jour, la pièce : https://github.com/BenjaminAmiel/Ipsy-Time/blob/main/Lys%C3%A9a_2026-12-07__VEILLE_LEGISLATION__LE_SECOND_DDADUE_ET_LE_9_D%C3%89CEMBRE_2026__LA_FRANCE_SAISIE_PAR_SES_%C3%89CH%C3%89ANCES.md (blob 429ba3b30061014bbbeb248269476a6cb5dad9cd, 9 183 octets, commit 1bbb496ad949b6edac071eca323583e8080a3f94, prise en commit dédié 4e71138b8032f173b54f43296b46420fddf773b5).
