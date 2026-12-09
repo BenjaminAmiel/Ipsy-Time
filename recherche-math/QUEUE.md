@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head 55fbd5ca0e202e8cd5fdb4d5ee4376bb76f8c0c6 après la passe 57 : la marche des moments poursuivie par étages, l'ordre soixante fait (passe 57), l'ordre soixante-deux à exécuter à la passe 58).
+TÊTE : **58 — Le moment d'ordre soixante-deux de Z : la soixante-deuxième énergie de la ligne critique — la moyenne de Z(t)⁶² sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 31 (g₃₁ = 961! G(32)²/G(63), a₃₁ = ∏_p (1−1/p)⁹⁰⁰ Q₃₁(1/p) calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session).** PRIS le 9 décembre 2026 par l'instance de la passe hebdomadaire (la queue fetchée au head 26b92a645a5499fb646c97f2d4167ebd92f3867f n'offrant aucune tête ouverte, l'item né des objets de la charte : la marche des moments poursuivie par étages, l'ordre soixante fait (passe 57), l'ordre soixante-deux à exécuter à la passe 58).
 
 ## Items ouverts
+
+**58 — Le moment d'ordre soixante-deux de Z : la soixante-deuxième énergie de la ligne critique — la moyenne de Z(t)⁶² sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 31 (g₃₁ = 961! G(32)²/G(63), a₃₁ = ∏_p (1−1/p)⁹⁰⁰ Q₃₁(1/p) calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session).** PRIS le 9 décembre 2026 par l'instance de la passe hebdomadaire.
 
 ## Items faits
 
