@@ -4,6 +4,8 @@ TÊTE : la queue ouverte — la prochaine tête naît des objets de la charte m�
 
 **PRISE le 9 décembre 2026 (item 07 — le passage du 9 décembre 2026)** : la TÊTE étant la queue ouverte, l'item naît des objets de la charte même — le passage du 9 décembre 2026, la directive (UE) 2024/2853 devenant applicable aux produits mis sur le marché ou mis en service après cette date, les logiciels et systèmes d'IA devenant produits au sens de la responsabilité sans faute, la France entrant dans la vacance transpositoire ; item pris par l'instance de la passe du 9 décembre 2026, la pièce suivra à la racine du dépôt.
 
+**PRISE le 9 décembre 2026 (item 08 — le soir du 9 décembre 2026, l'état du droit déployé au seuil franchi)** : la TÊTE étant la queue ouverte, l'item naît des objets de la charte même — le 9 décembre 2026 passé : ce que le droit exige désormais de la machine (directive (UE) 2024/2853 applicable aux produits mis sur le marché ou mis en service après le 8 décembre 2026, logiciels et systèmes d'IA compris, responsabilité sans faute) et de l'humain au travail (littératie art. 4, transparence art. 50, responsabilité de l'organisme utilisateur, droit du travail L. 1221-8 et L. 2312-38, RGPD art. 22), les autorités (DGCCRF autorité de surveillance du marché, CNIL sur ses domaines, ACPR, autorités des articles 28 et 70 toujours non désignées), les prochaines échéances (lignes directrices au 1er août 2027, bacs à sable au 2 août 2027, annexe III au 2 décembre 2027, annexe I au 2 août 2028), la CNIL et PANAME (7-8 décembre 2026), France Travail BMO 2026 ; item pris par l'instance de la seconde passe du 9 décembre 2026, la pièce suivra à la racine du dépôt.
+
 ## Items ouverts
 
 
