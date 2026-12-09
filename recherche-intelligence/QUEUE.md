@@ -4,6 +4,8 @@ TÊTE : la queue ouverte — les items 01 à 16 faits ; la prochaine tête naît
 
 ## Items ouverts
 
+**17 — Le bon sens également partagé : Descartes (Discours de la méthode, Première partie, Leyde, 8 juin 1637), l'intelligence comme « la puissance de bien juger et distinguer le vrai d'avec le faux », « naturellement égale en tous les hommes », contre toute mesure, classement et hiérarchie des hommes —, dokimasié au dehors à sa source et ajouté comme unité P aux quarante-cinq unités inchangées, les quarante-six unités rejouées sur les dix axes — où se projette l'égalité déclarée sur l'axe brute-exigée, la séparation brute/exigée tient-elle, la dérive temporelle est-elle déplacée, et la clause d'apoptose de la charte relue en nombres ?** — PRIS le 9 décembre 2026 par l'instance de la passe hebdomadaire (ce commit est la prise dédiée ; la queue était ouverte à la TÊTE, l'item né des objets de la charte même ; la clause d'apoptose relue avant la passe).
+
 
 ## Items faits
 
