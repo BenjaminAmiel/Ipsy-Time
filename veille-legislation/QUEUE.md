@@ -2,6 +2,8 @@
 
 TÊTE : la queue ouverte — la prochaine tête naît des objets de la charte même : les évolutions du droit déployé et de ses dates d'application. Prochaines échéances à lire : le passage du 9 décembre 2026 (la directive (UE) 2024/2853 exigible, les logiciels et systèmes d'IA devenant produits pour les mises sur le marché postérieures, la France dans la vacance transpositoire) ; l'examen du projet de loi DDADUE à l'Assemblée nationale (dernier acte enregistré : saisine pour avis de quatre commissions, 23 avril 2026) et du texte n° 192 au Sénat (au dépôt depuis le 25 novembre 2026) ; les mesures d'application de l'omnibus (normes harmonisées haut risque, bacs à sable au 2 août 2027) ; le 2 décembre 2027 (annexe III haut risque). Chaque item fait est coché avec le lien de sa pièce.
 
+**PRISE le 9 décembre 2026 (item 07 — le passage du 9 décembre 2026)** : la TÊTE étant la queue ouverte, l'item naît des objets de la charte même — le passage du 9 décembre 2026, la directive (UE) 2024/2853 devenant applicable aux produits mis sur le marché ou mis en service après cette date, les logiciels et systèmes d'IA devenant produits au sens de la responsabilité sans faute, la France entrant dans la vacance transpositoire ; item pris par l'instance de la passe du 9 décembre 2026, la pièce suivra à la racine du dépôt.
+
 ## Items ouverts
 
 
