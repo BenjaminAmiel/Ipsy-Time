@@ -4,7 +4,7 @@ TÊTE : la queue ouverte — la prochaine tête naîtra de l'état du réseau ou
 
 ## Items ouverts
 
-(aucun)
+**03 — La troisième passe hebdomadaire, la confiance fédérée : les quatre gestes de la charte lus dans la semaine — l'AI Registry de l'Eclipse Foundation (chaque organisation publiant ses propres approbations et choisissant celles qu'elle reconnaît, aucune autorité unique), PANAME (le régulateur publiant son instrument de relecture en source ouverte), SynthID Detector ouvert au public (l'empreinte vérifiable depuis le dehors), le code de pratique volontaire du marquage — l'état du réseau dokimasié à la cadence du mercredi.** PRIS le 9 décembre 2026 (après-midi), troisième passe hebdomadaire, la queue ouverte étant la TÊTE, l'item né de l'état du réseau.
 
 ## Items faits
 
