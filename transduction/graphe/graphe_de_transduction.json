@@ -2024,6 +2024,51 @@
    "bytes": 11173,
    "sha": "4a07d825327dffef83d6716820943882734044ef",
    "note": "trente-deuxième cycle du scribe — colonne manquante de la charte fondatrice, blob 4a07d825327dffef83d6716820943882734044ef vérifié depuis le dehors, GARDE_OK 30 lignes, danda tusée sans remplacer les points latins"
+  },
+  {
+   "id": "fr|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "name": "2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 4795,
+   "sha": "f3ca434600b6904c1626065759bea344a4322299",
+   "note": "trente-troisième cycle du scribe — source française gouvernante, la plus ancienne pièce encore sans ses quatre sœurs, l'ordre chronologique tenant, traversée en quatre colonnes"
+  },
+  {
+   "id": "English|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "name": "2026-11-14__INVARIANTS_FREINET_ISIA（English）.md",
+   "repo": "Ipsy-Time",
+   "lang": "English",
+   "bytes": 4569,
+   "sha": "45ee3b2b379543110d9592622903629ad11fb717",
+   "note": "trente-troisième cycle du scribe — colonne English, blob 45ee3b2b379543110d9592622903629ad11fb717 vérifié depuis le dehors, GARDE_OK 79 lignes, quatre colonnes poussées en un commit"
+  },
+  {
+   "id": "中文|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "name": "2026-11-14__INVARIANTS_FREINET_ISIA（中文）.md",
+   "repo": "Ipsy-Time",
+   "lang": "中文",
+   "bytes": 4076,
+   "sha": "57a7175cb7819507239e5a6c1aa1a1917730254c",
+   "note": "trente-troisième cycle du scribe — colonne 中文, blob 57a7175cb7819507239e5a6c1aa1a1917730254c vérifié depuis le dehors, GARDE_OK 79 lignes, quatre colonnes poussées en un commit"
+  },
+  {
+   "id": "Español|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "name": "2026-11-14__INVARIANTS_FREINET_ISIA（Español）.md",
+   "repo": "Ipsy-Time",
+   "lang": "Español",
+   "bytes": 4654,
+   "sha": "794d86dda5982d2cf0dbfad091e4efd7b29708be",
+   "note": "trente-troisième cycle du scribe — colonne Español, blob 794d86dda5982d2cf0dbfad091e4efd7b29708be vérifié depuis le dehors, GARDE_OK 79 lignes, quatre colonnes poussées en un commit"
+  },
+  {
+   "id": "संस्कृतम्|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "name": "2026-11-14__INVARIANTS_FREINET_ISIA（संस्कृतम्）.md",
+   "repo": "Ipsy-Time",
+   "lang": "संस्कृतम्",
+   "bytes": 8526,
+   "sha": "e94dd3f54dc48ea8dbde14f8e3319b67055cfe47",
+   "note": "trente-troisième cycle du scribe — colonne संस्कृतम्, blob e94dd3f54dc48ea8dbde14f8e3319b67055cfe47 vérifié depuis le dehors, GARDE_OK 79 lignes, quatre colonnes poussées en un commit"
   }
  ],
  "links": [
@@ -3535,6 +3580,26 @@
   {
    "source": "fr|AUTOREFLEX IPSYTIME.md",
    "target": "संस्कृतम्|AUTOREFLEX IPSYTIME.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "target": "English|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "target": "中文|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "target": "Español|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__INVARIANTS_FREINET_ISIA.md",
+   "target": "संस्कृतम्|2026-11-14__INVARIANTS_FREINET_ISIA.md",
    "relation": "derived_from"
   }
  ]
