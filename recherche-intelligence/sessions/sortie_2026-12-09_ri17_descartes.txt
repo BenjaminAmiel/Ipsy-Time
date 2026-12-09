@@ -1,0 +1,85 @@
+=== passe 17, lecture AVEC dokimasia de la négation ===
+unités: 46 (45 inchangées des passes 01-16 + unité P, Descartes, Discours de la méthode, Première partie, Leyde 1637) ; axes complets: 10 ; OBJET : l'unité P ajoutée, rejouée sur l'axe brute-exigée
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-16) —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c) OK
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef) OK
+  empreinte sha256[:16] sous-matrice 27 : 3833f482fccf5e8b (attendu 3833f482fccf5e8b) OK
+  empreinte sha256[:16] sous-matrice 31 : ea20c20c54a15ee8 (attendu ea20c20c54a15ee8) OK
+  empreinte sha256[:16] sous-matrice 38 : 267c21841473c225 (attendu 267c21841473c225) OK
+  empreinte sha256[:16] sous-matrice 39 : c5e79db1cf193e64 (attendu c5e79db1cf193e64) OK
+  empreinte sha256[:16] sous-matrice 42 : 69efe116447f57fc (attendu 69efe116447f57fc) OK
+  empreinte sha256[:16] sous-matrice 43 : 1f14e75e4723dfa2 (attendu 1f14e75e4723dfa2) OK
+  empreinte sha256[:16] sous-matrice 44 : 582bbf9b32dc57e4 (attendu 582bbf9b32dc57e4) OK
+  empreinte sha256[:16] sous-matrice 45 : e8039067a6f30265 (attendu e8039067a6f30265) OK
+  nouvelle empreinte matrice 46 (avec P) : a39ca80d6e39c3ea
+
+— II. baseline —
+  sur 45 unités (sans P, graine 20261208 de la passe 16) : d(pôles) 0.372 ; p étiquettes 0.00030 ; p années 0.00830 ; LOO min 0.331
+  sur 46 unités (avec P, n_perm=10000, graine 20261209) : d(pôles) 0.372 ; d(pôles+P) 0.356 ; LOO min 0.331 (retrait de La grille du guichet (vécu consigné, 3 d)
+  p étiquettes 0.00020 ; r année-projection +0.396 sur 46 ; r sur les définitions+racines+K+M+N+O+P +0.266 ; p années 0.00560
+
+— III. l'unité P (Descartes 1637, le bon sens égal en tous les hommes) —
+  Le bon sens (Descartes, Discours de la méthode, Première partie, Leyde (1637) : projection +0.201 ; comptages bruts dok {'mesurer': 3, 'discerner': 1, 'social': 1, 'servir': 2}
+    d(P, Galton) 0.487 ; d(P, Spearman g) 0.400 ; d(P, Binet-Simon) 0.228 ; d(P, Terman) 0.214 ; d(P, Wechsler) 1.000 ; d(P, Cattell) 1.000 ; d(P, Thurstone O) 0.341 ; d(P, entendement Regulae 1628) 0.451 ; d(P, noûs) 0.754 ; d(P, phronesis M) 0.337 ; d(P, Piaget K) 0.825 ; d(P, Nisbett H) 0.509 ; d(P, centre machine I) 0.398 ; d(P, F) 0.797 ; d(P, grille) 0.753 ; d(P, centre exigence) 0.359 ; d(P, centre définitions) 0.294
+
+— IV. la lecture déclarée F et la grille sous les 46 unités —
+  proj F -0.135 ; d(F, grille) 1.000 ; d(F, c_def) 0.336 ; d(F, c_exi) 0.650 ; d(F, P) 0.797
+
+— V. projections extrêmes sur l'axe (46 unités) —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.426
+  'Aql (al-Fārābī, Kitāb al-'Aql, ~900) (900) : -0.412
+  Searle, Minds, Brains, and Programs, BBS 3 (1980) (1980) : -0.405
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juill (2026) : +0.605
+  Brochures concours fonction publique, session 2025 (ministèr (2025) : +0.669
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.781
+  France Travail, offre d'emploi et attentes des recruteurs (2 (2025) : +0.815
+
+— VI. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles+P) > 0,300 ET LOO min > 0,300, sur les 46 unités) —
+  p étiquettes 0.00020 ; p années 0.00560 ; d(pôles+P) 0.356 ; LOO min 0.331
+  -> SÉPARE : la clause d’apoptose n’est pas déclenchée, le programme vit
+
+=== passe 17, lecture SANS dokimasia de la négation ===
+unités: 46 (45 inchangées des passes 01-16 + unité P, Descartes, Discours de la méthode, Première partie, Leyde 1637) ; axes complets: 10 ; OBJET : l'unité P ajoutée, rejouée sur l'axe brute-exigée
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-16) —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu ce0b2b30ebd193c3) OK
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 79b4370aab04545e) OK
+  empreinte sha256[:16] sous-matrice 27 : d8a9b900beee6268 (attendu d8a9b900beee6268) OK
+  empreinte sha256[:16] sous-matrice 31 : 2c0443a428168082 (attendu 2c0443a428168082) OK
+  empreinte sha256[:16] sous-matrice 38 : 8c38f54ffdc284fb (attendu 8c38f54ffdc284fb) OK
+  empreinte sha256[:16] sous-matrice 39 : cff967fa2cfe95e5 (attendu cff967fa2cfe95e5) OK
+  empreinte sha256[:16] sous-matrice 42 : a7ca35a7f16ea5d5 (attendu a7ca35a7f16ea5d5) OK
+  empreinte sha256[:16] sous-matrice 43 : b1ec08b1aa8e19c3 (attendu b1ec08b1aa8e19c3) OK
+  empreinte sha256[:16] sous-matrice 44 : 1383f72f3e1dbfc8 (attendu 1383f72f3e1dbfc8) OK
+  empreinte sha256[:16] sous-matrice 45 : 6974a72d4ccef4be (attendu 6974a72d4ccef4be) OK
+  nouvelle empreinte matrice 46 (avec P) : cbdabdb5fba51d0e
+
+— II. baseline —
+  sur 45 unités (sans P, graine 20261208 de la passe 16) : d(pôles) 0.367 ; p étiquettes 0.00020 ; p années 0.00510 ; LOO min 0.331
+  sur 46 unités (avec P, n_perm=10000, graine 20261209) : d(pôles) 0.367 ; d(pôles+P) 0.351 ; LOO min 0.331 (retrait de La grille du guichet (vécu consigné, 3 d)
+  p étiquettes 0.00010 ; r année-projection +0.424 sur 46 ; r sur les définitions+racines+K+M+N+O+P +0.286 ; p années 0.00270
+
+— III. l'unité P (Descartes 1637, le bon sens égal en tous les hommes) —
+  Le bon sens (Descartes, Discours de la méthode, Première partie, Leyde (1637) : projection +0.212 ; comptages bruts dok {'mesurer': 3, 'discerner': 1, 'social': 1, 'servir': 2}
+    d(P, Galton) 0.456 ; d(P, Spearman g) 0.363 ; d(P, Binet-Simon) 0.217 ; d(P, Terman) 0.173 ; d(P, Wechsler) 1.000 ; d(P, Cattell) 1.000 ; d(P, Thurstone O) 0.307 ; d(P, entendement Regulae 1628) 0.448 ; d(P, noûs) 0.777 ; d(P, phronesis M) 0.334 ; d(P, Piaget K) 0.448 ; d(P, Nisbett H) 0.554 ; d(P, centre machine I) 0.454 ; d(P, F) 0.833 ; d(P, grille) 0.769 ; d(P, centre exigence) 0.363 ; d(P, centre définitions) 0.305
+
+— IV. la lecture déclarée F et la grille sous les 46 unités —
+  proj F +0.171 ; d(F, grille) 0.373 ; d(F, c_def) 0.367 ; d(F, c_exi) 0.437 ; d(F, P) 0.833
+
+— V. projections extrêmes sur l'axe (46 unités) —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.425
+  'Aql (al-Fārābī, Kitāb al-'Aql, ~900) (900) : -0.410
+  prajñā / paññā (pra- + jñā- 'connaître'; Canon pali, ~Ve-III (-500) : -0.410
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juill (2026) : +0.618
+  Brochures concours fonction publique, session 2025 (ministèr (2025) : +0.653
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.795
+  France Travail, offre d'emploi et attentes des recruteurs (2 (2025) : +0.799
+
+— VI. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles+P) > 0,300 ET LOO min > 0,300, sur les 46 unités) —
+  p étiquettes 0.00010 ; p années 0.00270 ; d(pôles+P) 0.351 ; LOO min 0.331
+  -> SÉPARE : la clause d’apoptose n’est pas déclenchée, le programme vit
+
+empreintes dok : {21: 'e613ddb6f64aea2c', 26: '7c6217fde5bca5ef', 27: '3833f482fccf5e8b', 31: 'ea20c20c54a15ee8', 38: '267c21841473c225', 39: 'c5e79db1cf193e64', 42: '69efe116447f57fc', 43: '1f14e75e4723dfa2', 44: '582bbf9b32dc57e4', 45: 'e8039067a6f30265', 46: 'a39ca80d6e39c3ea'}
+empreintes naïf : {21: 'ce0b2b30ebd193c3', 26: '79b4370aab04545e', 27: 'd8a9b900beee6268', 31: '2c0443a428168082', 38: '8c38f54ffdc284fb', 39: 'cff967fa2cfe95e5', 42: 'a7ca35a7f16ea5d5', 43: 'b1ec08b1aa8e19c3', 44: '1383f72f3e1dbfc8', 45: '6974a72d4ccef4be', 46: 'cbdabdb5fba51d0e'}
+la session ne décrète rien : elle mesure des distances entre des résumés déclarés de textes publics, avec une unité de plus. Lecture déclarée, jamais verdict.
