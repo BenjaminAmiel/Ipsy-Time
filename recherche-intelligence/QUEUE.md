@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01 à 17 faits ; la prochaine tête naîtra des objets de la charte ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : la queue ouverte — les items 01 à 17 faits ; **item 18 PRIS le 9 décembre 2026** par l'instance de la passe hebdomadaire (né des objets de la charte même : Carroll, Human Cognitive Abilities, Cambridge University Press, 1993, la synthèse factorielle des trois strates, dokimasiée au dehors ce jour, ajoutée comme unité Q aux quarante-six unités inchangées ; la clause d'apoptose relue avant la passe) ; la prochaine tête naîtra des objets de la charte ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
 
