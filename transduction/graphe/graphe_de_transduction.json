@@ -5,8 +5,8 @@
     "name": "graphe de transduction — ISA-Library et Ipsy-Time au 22 novembre 2026",
     "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
     "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-    "nodes": 226,
-    "links": 293
+    "nodes": 232,
+    "links": 299
   },
   "nodes": [
     {
@@ -1947,6 +1947,56 @@
       "lang": "संस्कृतम्",
       "bytes": 10951,
       "sha": "7158c338c328c48caaf439bcb87a396a3620c881"
+    },
+    {
+      "id": "relecture|multimodalite-relue-2026-12-08",
+      "name": "Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 2535,
+      "sha": "881f38b30a75a15787682447c4c1d045147968fc",
+      "note": "relecture unie du vingt-neuvième cycle — la fonction logée à un autre étage en chaque langue, l'invariant lu comme propriété amodale"
+    },
+    {
+      "id": "English|Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（English）.md",
+      "name": "Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 2396,
+      "sha": "9e9e0cfbd844af5b7ba13f707cf56025e280bc05"
+    },
+    {
+      "id": "Español|Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（Español）.md",
+      "name": "Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 2523,
+      "sha": "c25ab1804713036c7c3cd0a9a6c92a0217bb86e5"
+    },
+    {
+      "id": "中文|Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（中文）.md",
+      "name": "Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 2123,
+      "sha": "a2ec12a52d1d58bd9d6f781fbe9f710f60a7e05d"
+    },
+    {
+      "id": "संस्कृतम्|Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（संस्कृतम्）.md",
+      "name": "Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 5292,
+      "sha": "b7f025f9f39fe48c077ca636fa377321b5471741"
+    },
+    {
+      "id": "relecture|relecture-multimodale-relue-2026-12-09",
+      "name": "Relecture_2026-12-09__LA_RELECTURE_MULTIMODALE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 2658,
+      "sha": "7567eeffc8fcdeab2926dc5cb9792674be8467a9",
+      "note": "trente-et-unième cycle, second degré — la description devenue son propre exemplaire : le texte qui nomme les cinq langues logé cinq fois, la relecture rendue re-récitation en sanskrit, état en chinois, participe en espagnol, geste en anglais, compte en français"
     }
   ],
   "links": [
@@ -3414,6 +3464,36 @@
       "source": "fr|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE.md",
       "target": "संस्कृतम्|2026-11-14__PROCESSUS_INVARIANTS_RIGIDIFICATION_COHÉRENCE（संस्कृतम्）.md",
       "relation": "derived_from"
+    },
+    {
+      "source": "relecture|multimodalite-relue-2026-12-08",
+      "target": "English|Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（English）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|multimodalite-relue-2026-12-08",
+      "target": "Español|Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（Español）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|multimodalite-relue-2026-12-08",
+      "target": "中文|Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（中文）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|multimodalite-relue-2026-12-08",
+      "target": "संस्कृतम्|Relecture_2026-12-08__LA_MULTIMODALITÉ_RELUE_DEPUIS_LES_CINQ_COLONNES（संस्कृतम्）.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|2026-11-14__MULTIMODALITÉ_RÉFLEXION_PSYCHANALYTIQUE.md",
+      "target": "relecture|multimodalite-relue-2026-12-08",
+      "relation": "relu_par"
+    },
+    {
+      "source": "relecture|multimodalite-relue-2026-12-08",
+      "target": "relecture|relecture-multimodale-relue-2026-12-09",
+      "relation": "relu_par"
     }
   ]
 }
