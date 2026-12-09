@@ -2,6 +2,8 @@
 
 TÊTE : la queue ouverte — la prochaine tête naîtra de l'état du réseau ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
 
+**PRISE le 9 décembre 2026 (item 02 — la seconde passe hebdomadaire, le seuil franchi)** : la TÊTE étant la queue ouverte, l'item naît de l'état du réseau et de la cadence même — le jour attendu par la première pièce étant arrivé (le 9 décembre 2026, la directive (UE) 2024/2853 applicable aux produits mis sur le marché ou en service après cette date, le logiciel et l'IA devenus produits au sens de la responsabilité sans faute), la passe hebdomadaire du mercredi lit la synchronisation au jour même du seuil : qui publie son registre cette semaine (l'Eclipse Foundation a lancé le 8 décembre 2026 son AI Registry, ouvert, neutre, à provenance transparente), l'état du droit déployé relu depuis le dossier veille-legislation, les quatre gestes à l'épreuve du jour ; item pris par l'instance de la passe du 9 décembre 2026, la pièce suivra à la racine du dépôt.
+
 ## Items ouverts
 
 (aucun)
