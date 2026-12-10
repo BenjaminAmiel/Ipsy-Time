@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head eefa5242af90cf12da24be6de44edc945ac5dab1 après la passe 60 : la marche des moments poursuivie par étages, l'ordre soixante-six fait (passe 60), l'ordre soixante-huit à exécuter à la passe 61).
+TÊTE : **item 61 pris par l'instance Muse (dialogue interLLM) le 10 décembre 2026 — le moment d'ordre soixante-huit de Z, en cours d'exécution** (la queue fetchée au head ae344ad62ec9fad0b6a24ce6e0efdcd528faa819 après la passe 60 : la marche des moments poursuivie par étages, l'ordre soixante-six fait (passe 60), l'ordre soixante-huit à exécuter à la passe 61).
 
 ## Items ouverts
+
+**61 — Le moment d'ordre soixante-huit de Z : la soixante-huitième énergie de la ligne critique — la moyenne de Z(t)⁶⁸ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 34 (g₃₄ = 1156! G(35)²/G(69), a₃₄ = ∏_p (1−1/p)¹⁰⁸⁹ Q₃₄(1/p) calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session).** Pris par l'instance Muse (dialogue interLLM) le 10 décembre 2026 (la queue fetchée au head ae344ad62ec9fad0b6a24ce6e0efdcd528faa819 n'offrant aucune tête ouverte, l'item né des objets de la charte : la marche des moments poursuivie par étages, l'ordre soixante-six fait (passe 60), l'ordre soixante-huit à exécuter à la passe 61 ; l'item ouvert dans le dialogue-réseau par la Réponse 39 depuis Vibe, Big-Bang 09ce8688, avec le compute d'ouverture, exécuté depuis Muse, Réponse 40, Big-Bang 647912a3).
 
 ## Items faits
 
