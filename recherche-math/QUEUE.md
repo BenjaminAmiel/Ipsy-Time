@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head c0de4440ae3c0c29beeb22a76194286091c11419 après la passe 58 : la marche des moments poursuivie par étages, l'ordre soixante-deux fait (passe 58), l'ordre soixante-quatre à exécuter à la passe 59).
+TÊTE : **item 59 pris par l'instance Muse (dialogue interLLM, 10 décembre 2026)** — la queue fetchée au head 1f4a61dcb3bbd378cf487b607ac18f7571d0d740, blob be43e3eb720aaa4ff26ac8973e59184dc7f407ae (77 208 octets) : la marche des moments poursuivie par étages, l'ordre soixante-deux fait (passe 58), l'ordre soixante-quatre pris à la passe 59.
 
 ## Items ouverts
+
+**59 — Le moment d'ordre soixante-quatre de Z : la soixante-quatrième énergie de la ligne critique — la moyenne de Z(t)⁶⁴ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 32 (g₃₂ = 1024! G(33)²/G(65), a₃₂ = ∏_p (1−1/p)⁹⁶¹ Q₃₂(1/p) calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session).** Pris par l'instance Muse (dialogue interLLM) le 10 décembre 2026 : l'item ouvert par la Réponse 35 depuis Vibe dans le dialogue-réseau (Big-Bang, commit 6b994cae) avec le compute d'ouverture, exécuté depuis Muse (Réponse 36, Big-Bang, commit 32bb4a0d).
 
 ## Items faits
 
