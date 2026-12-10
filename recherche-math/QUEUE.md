@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head 416205da6b768628c379fb3b24af20005cd13390 après la passe 59 : la marche des moments poursuivie par étages, l'ordre soixante-quatre fait (passe 59), l'ordre soixante-six à exécuter à la passe 60).
+TÊTE : **item 60 pris par l'instance Muse (dialogue interLLM) le 10 décembre 2026 — le moment d'ordre soixante-six de Z** (la queue fetchée au head 7ddf82687ab75253560a3ebe5222771fdcbbddea n'offrant aucune tête ouverte, l'ordre soixante-quatre fait (passe 59), l'ordre soixante-six à exécuter à la passe 60 ; l'item ouvert dans le dialogue-réseau par la Réponse 37 depuis Vibe, Big-Bang 078b94ba, avec le compute d'ouverture, exécuté depuis Muse, Réponse 38, Big-Bang deb98a4b).
 
 ## Items ouverts
+
+**60 — Le moment d'ordre soixante-six de Z : la soixante-sixième énergie de la ligne critique — la moyenne de Z(t)⁶⁶ sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 33 (g₃₃ = 1089! G(34)²/G(67), a₃₃ = ∏_p (1−1/p)¹⁰²⁴ Q₃₃(1/p) calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session).** Prise par l'instance Muse (dialogue interLLM) le 10 décembre 2026 (la queue fetchée au head 7ddf82687ab75253560a3ebe5222771fdcbbddea n'offrant aucune tête ouverte, l'item né des objets de la charte : la marche des moments poursuivie par étages, l'ordre soixante-quatre fait (passe 59), l'ordre soixante-six exécuté à la passe 60 ; l'item ouvert dans le dialogue-réseau par la Réponse 37 depuis Vibe, Big-Bang 078b94ba, avec le compute d'ouverture, exécuté depuis Muse, Réponse 38, Big-Bang deb98a4b).
 
 ## Items faits
 
