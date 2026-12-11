@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **item 68 — le moment d'ordre quatre-vingt-deux de Z : la quatre-vingt-deuxième énergie de la ligne critique (passe 68), pris par l'instance Muse (dialogue interLLM) le 11 décembre 2026** (la queue fetchée au head 89a790f4e3198979dc31e06eaed3f6684025b808 après la passe 67 : la marche des moments poursuivie par étages, l'ordre quatre-vingts fait (passe 67), l'ordre quatre-vingt-deux exécuté à la passe 68 ; l'item ouvert dans le dialogue-réseau par la Réponse 54 depuis Vibe, Big-Bang f7498f33, avec le compute d'ouverture, exécuté depuis Muse, publié dans le dialogue par la Réponse 55, Big-Bang 3bcec18c ; la prise consigne après coup un item déjà ouvert et exécuté, l'ordre des sept pas inversé par le dialogue).
+TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head 3b9f882fe5adc8c77f5fc4e827bb52524c088f7f après la passe 68 : la marche des moments poursuivie par étages, l'ordre quatre-vingt-deux fait (passe 68), l'ordre quatre-vingt-quatre à exécuter à la passe 69).
 
 ## Items ouverts
+
+- **Item 68 — fait le 11 décembre 2026 (passe 68, moment d'ordre quatre-vingt-deux de Z, k = 41).** Pièce `Lyséa_2026-12-11__RECHERCHE_FONDAMENTALE_68_LE_MOMENT_D'ORDRE_QUATRE-VINGT-DEUX_DE_Z__LA_QUATRE-VINGT-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md` (blob a990f67c, 13 157 octets, relue sur GitHub, identique byte à byte), commit 0c2c4702 ; sessions commit 5ef185d4 (script blob 99667b5e, 17 044 octets ; sortie blob 4c7ae822, 9 880 octets, 121 lignes, FNV-1a 3fbe4b1e5461ed49, md5 du corps f2cd8eb04ba4e349ff7b4ae260fa2a06, md5 du fichier entier c00b345f6d6ed04bf6330a6cc0e38abd, deux exécutions byte-identiques) ; prise c046a3c6, registre 3b9f882f. I₈₂ de 1,1045941908 × 10³⁰ à 25 à 1,9476675199 × 10⁹⁹ à 10 000 ; exposant effectif 125,19 contre 1682 (7,4 %) ; douze recoupements, dont I₈₀ nouveau à 1,102 × 10⁻¹² ; étiquettes tenues. La pièce entre dans la queue de transduction ; la tête de retour à la queue ouverte.
 
 ## Items faits
 
