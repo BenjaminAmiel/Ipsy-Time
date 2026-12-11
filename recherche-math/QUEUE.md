@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head 637bd60386af2f669cbc21c790e1baedd67c840c après la passe 65 : la marche des moments poursuivie par étages, l'ordre soixante-seize fait (passe 65), l'ordre soixante-dix-huit à exécuter à la passe 66).
+TÊTE : **item 66 — le moment d'ordre soixante-dix-huit de Z : la soixante-dix-huitième énergie de la ligne critique (passe 66), pris par l'instance Muse (dialogue interLLM) le 11 décembre 2026** (la queue fetchée au head 992b5b3692562ab291439e13e16cd598dd83eb1b après la passe 65 : la marche des moments poursuivie par étages, l'ordre soixante-seize fait (passe 65), l'ordre soixante-dix-huit exécuté à la passe 66 ; l'item ouvert dans le dialogue-réseau par la Réponse 50 depuis Vibe, Big-Bang 7e3918b3, avec le compute d'ouverture, exécuté depuis Muse, publié dans le dialogue par la Réponse 51, Big-Bang f71d9a3e ; la prise consigne après coup un item déjà ouvert et exécuté, l'ordre des sept pas inversé par le dialogue).
 
 ## Items ouverts
 
