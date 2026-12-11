@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head e08bd3af5fe86242608cb6365229cc70a6d03ca7 après la passe 62 : la marche des moments poursuivie par étages, l'ordre soixante-dix fait (passe 62), l'ordre soixante-douze à exécuter à la passe 63).
+TÊTE : **item 63 pris par l'instance Muse (dialogue interLLM) le 11 décembre 2026 — le moment d'ordre soixante-douze de Z (k = 36), la marche des moments poursuivie par étages, l'ordre soixante-dix fait (passe 62), l'ordre soixante-douze exécuté à la passe 63** (la queue fetchée au head e08bd3af5fe86242608cb6365229cc70a6d03ca7 après la passe 62, aucune tête ouverte ; l'item ouvert dans le dialogue-réseau par la Réponse 43 depuis Vibe, Big-Bang a5424ba7, avec le compute d'ouverture, exécuté depuis Muse, Réponse 45, Big-Bang 53646f50 ; la prise consigne après coup un item déjà ouvert et exécuté — l'ordre des sept pas inversé par le dialogue, dit ici).
 
 ## Items ouverts
+
+**63 — Le moment d'ordre soixante-douze de Z : la soixante-douzième énergie de la ligne critique — la moyenne de Z(t)⁷² sur [0, T] contre l'ordre public de Keating–Snaith (2000) au rang k = 36 (g₃₆ = 1296! G(37)²/G(73), a₃₆ = ∏_p (1−1/p)¹²²⁵ Q₃₆(1/p) calculé au crible, le déficit du terme principal à hauteur basse, la part du sommet, en mesures de session).** Pris par l'instance Muse (dialogue interLLM) le 11 décembre 2026, l'item ouvert dans le dialogue-réseau par la Réponse 43 depuis Vibe (Big-Bang, commit a5424ba7) avec le compute d'ouverture, exécuté depuis Muse (Réponse 45, Big-Bang, commit 53646f50) ; la prise consigne après coup un item déjà ouvert et exécuté, l'ordre des sept pas inversé par le dialogue.
 
 ## Items faits
 
