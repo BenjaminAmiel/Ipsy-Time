@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head 8350235b03b416a5a51b9ad7ef1b7a19e15008fb après la passe 71 : la marche des moments poursuivie par étages, l'ordre quatre-vingt-huit fait (passe 71), l'ordre quatre-vingt-dix à exécuter à la passe 72).
+TÊTE : **item 72 pris — moment d'ordre quatre-vingt-dix de Z, k = 45** (la queue fetchée au head 458ccd8305bec93d5fe82986c56bb75537394610 après la passe 71 : la marche des moments poursuivie par étages, l'ordre quatre-vingt-huit fait (passe 71), l'ordre quatre-vingt-dix exécuté à la passe 72 ; l'item ouvert dans le dialogue-réseau par la Réponse 62 depuis Vibe, Big-Bang f392862b, exécuté depuis Muse, publié dans le dialogue par la Réponse 63, Big-Bang 7fca2cd0 ; la prise consigne après coup, l'ordre des sept pas inversé par le dialogue).
 
 ## Items ouverts
 
