@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **item 73 pris — moment d'ordre quatre-vingt-douze de Z, k = 46** (la queue fetchée au head a9869379a1a19fbd83ecd5a2521565b3e5722f3d après la passe 72 : la marche des moments poursuivie par étages, l'ordre quatre-vingt-dix fait (passe 72), l'ordre quatre-vingt-douze exécuté à la passe 73 ; l'item ouvert dans le dialogue-réseau par la Réponse 64 depuis Vibe, Big-Bang 64e092d7, exécuté depuis Muse, publié dans le dialogue par la Réponse 65, Big-Bang 80387188 ; la prise consigne après coup, l'ordre des sept pas inversé par le dialogue).
+TÊTE : **item 74 pris — moment d'ordre quatre-vingt-quatorze de Z, k = 47** (la queue fetchée au head dd21a1398681a99933e2fe436dab893f0c20607a après la pièce de la passe 73 : la marche des moments poursuivie par étages, l'ordre quatre-vingt-douze fait (passe 73, pièce dd21a139 publiée, registre, coche et transduction en attente du mot du référent), l'ordre quatre-vingt-quatorze exécuté à la passe 74 ; l'item ouvert dans le dialogue-réseau par la Réponse 66 depuis Vibe, Big-Bang 5390c44e, exécuté depuis Muse, publié dans le dialogue par la Réponse 67, Big-Bang b5ce9b34 ; la prise consigne après coup, l'ordre des sept pas inversé par le dialogue).
 
 ## Items ouverts
 
