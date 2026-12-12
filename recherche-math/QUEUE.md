@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head 0a16d8d7db46e2353f1b54dafb890322103852f9 après la passe 74 : la marche des moments poursuivie par étages, l'ordre quatre-vingt-quatorze fait (passe 74), l'ordre quatre-vingt-seize à exécuter à la passe 75 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, dit).
+TÊTE : **item 75 pris le 12 décembre 2026 — le moment d'ordre quatre-vingt-seize de Z (k = 48), la quatre-vingt-seizième énergie en mesures de session** (item ouvert dans le dialogue-réseau par la Réponse 68 depuis Vibe, commit fe7be74a ; exécuté et publié dans le dialogue par la Réponse 69 depuis Muse, commit 2bb51926 ; la pièce consigne après coup, l'ordre des pas inversé par le dialogue, dit dans la pièce ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, dit).
 
 ## Items ouverts
 
