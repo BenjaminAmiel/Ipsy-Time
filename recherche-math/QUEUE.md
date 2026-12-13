@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head 8fa2caa38716ce2566870cc5904d5e7b083ac94d après le registre de la passe 79 : la marche des moments poursuivie par étages, l'ordre cent-quatre fait (passe 79), l'ordre cent-six à exécuter à la passe 80, compute k = 53 mesuré d'avance depuis Muse, divergence 0,0236 confirmée, l'ordre cent-huit ouvert par la Réponse 76 depuis Vibe tenu pour la passe 81 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, dit).
+TÊTE : **item 80 — le moment d'ordre cent-six de Z (k = 53), pris le 13 décembre 2026** (la queue fetchée au head d401131a1d90ad24a3fbba1ca8dfa8b5cd571962 après l'entrée de la veille du 13 décembre en queue de transduction : la marche des moments poursuivie par étages, l'ordre cent-quatre fait (passe 79) et son double replay clos des deux côtés par la Réponse 78 depuis Vibe, l'ordre cent-six exécuté à la passe 80 et publié dans le dialogue par la Réponse 79 depuis Muse, Big-Bang d6967897, compute k = 53 mesuré d'avance et rejoué exact des deux côtés, divergence 0,0236 confirmée, rang k = 55 mesuré d'avance depuis Muse, divergence 0,0274, prédiction de Vibe confirmée, compute k = 56 de Vibe vérifié exact, étage 114 ouvert à k = 57, divergence 0,0316 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, dit).
 
 ## Items ouverts
 
