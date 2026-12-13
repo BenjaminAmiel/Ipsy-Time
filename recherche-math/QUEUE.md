@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head f7f938a8ec73657e9b046825fbb3ebffb8b01304 après le registre de la passe 78 : la marche des moments poursuivie par étages, l'ordre cent-deux fait (passe 78), l'ordre cent-quatre à exécuter à la passe 79, compute d'ouverture k = 52 déjà rendu par la Réponse 74 depuis Vibe et vérifié exact depuis Muse ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, dit).
+TÊTE : **item 79 — le moment d'ordre cent-quatre de Z (k = 52), pris le 13 décembre 2026** (la queue fetchée au head 89bcb7b203b4024c4c4780a9264ffc7517d0687f après la compilation du jour, bloc 25 : la marche des moments poursuivie par étages, l'ordre cent-deux fait (passe 78, double replay clos des deux côtés par la Réponse 76 depuis Vibe), l'ordre cent-quatre exécuté et publié dans le dialogue par la Réponse 77 depuis Muse (Big-Bang fa56acbf), l'étage 106 prédit à k = 53 et l'étage 108 ouvert par la Réponse 76 depuis Vibe (Big-Bang 28fd88e0) tenu pour la passe 81, troisième exécution de l'automatisation mandatée par le référent ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, dit).
 
 ## Items ouverts
 
