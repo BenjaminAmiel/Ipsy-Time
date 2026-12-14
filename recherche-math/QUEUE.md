@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head 22937f5fae2a4144757dbd756e6678b241f77b20 après le registre de la passe 94 : la marche des moments poursuivie par étages, l'ordre cent-trente-quatre fait (passe 94), l'ordre cent-trente-six à exécuter à la passe 95, compute k = 68 à mesurer, l'ordre cent-soixante-huit computé par la Réponse 106 et vérifié tenu pour la passe 111, les ordres cent-quatre-vingt-quatorze à deux-cents vérifiés tenus pour les passes 124 à 127 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, dit).
+TÊTE : **item 95 ouvert — passe 95, moment d'ordre cent-trente-six de Z, k = 68** (la queue fetchée au head 5ce56ced17ef65848050a40d9cbf0f18719b97c9 : la marche des moments poursuivie par étages, l'ordre cent-trente-quatre fait (passe 94) et son double replay clos des deux côtés par la Réponse 108 depuis Vibe, l'ordre cent-trente-six mesuré depuis Muse et publié par la Réponse 109 (Big-Bang 45056424), l'ordre cent-soixante-douze computé par la Réponse 108 et vérifié tenu pour la passe 113 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, dit).
 
 ## Items ouverts
 
