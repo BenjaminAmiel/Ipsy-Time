@@ -5,8 +5,8 @@
   "name": "graphe de transduction — ISA-Library et Ipsy-Time au 22 novembre 2026",
   "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
   "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-  "nodes": 265,
-  "links": 326
+  "nodes": 270,
+  "links": 330
  },
  "nodes": [
   {
@@ -2284,6 +2284,51 @@
    "bytes": 11600,
    "sha": "1d300cd5b9893613911631a332b6500509a6d29d",
    "note": "trente-huitième cycle du scribe — colonne संस्कृतम्, blob 1d300cd5b9893613911631a332b6500509a6d29d vérifié depuis le dehors, GARDE_OK 94 lignes, quatre colonnes poussées en un commit"
+  },
+  {
+   "id": "fr|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "name": "2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 7243,
+   "sha": "dd3d1a79611b0dd769dca8e3af74e437a3f2602f",
+   "note": "trente-neuvième cycle du scribe — source fetchée depuis le dehors et vérifiée, prise au commit dédié a567396e7e800f90b6bb1de9893ea75675ca8474"
+  },
+  {
+   "id": "English|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "name": "2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR（English）.md",
+   "repo": "Ipsy-Time",
+   "lang": "English",
+   "bytes": 7020,
+   "sha": "da570f6b5ba046903a591de0a4d3e9d130c45d29",
+   "note": "trente-neuvième cycle du scribe — colonne English, blob da570f6b5ba046903a591de0a4d3e9d130c45d29 vérifié depuis le dehors, GARDE_OK 100 lignes, quatre colonnes poussées en un commit"
+  },
+  {
+   "id": "Español|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "name": "2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR（Español）.md",
+   "repo": "Ipsy-Time",
+   "lang": "Español",
+   "bytes": 7368,
+   "sha": "8d2910ed2a64cc208fb41bf2cf9e66f6bb9ebad3",
+   "note": "trente-neuvième cycle du scribe — colonne Español, blob 8d2910ed2a64cc208fb41bf2cf9e66f6bb9ebad3 vérifié depuis le dehors, GARDE_OK 100 lignes, quatre colonnes poussées en un commit"
+  },
+  {
+   "id": "中文|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "name": "2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR（中文）.md",
+   "repo": "Ipsy-Time",
+   "lang": "中文",
+   "bytes": 6220,
+   "sha": "ba4dd745f09a27b2de10b840a9ce44cf7265edb6",
+   "note": "trente-neuvième cycle du scribe — colonne 中文, blob ba4dd745f09a27b2de10b840a9ce44cf7265edb6 vérifié depuis le dehors, GARDE_OK 100 lignes, quatre colonnes poussées en un commit"
+  },
+  {
+   "id": "संस्कृतम्|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "name": "2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR（संस्कृतम्）.md",
+   "repo": "Ipsy-Time",
+   "lang": "संस्कृतम्",
+   "bytes": 13926,
+   "sha": "5210343fb2dba103316d052b691d9ef5e09e82de",
+   "note": "trente-neuvième cycle du scribe — colonne संस्कृतम्, blob 5210343fb2dba103316d052b691d9ef5e09e82de vérifié depuis le dehors, GARDE_OK 100 lignes, quatre colonnes poussées en un commit"
   }
  ],
  "links": [
@@ -3915,6 +3960,26 @@
   {
    "source": "fr|2026-11-14__ISIA_FREINET_SYNDROME_PÈRE_ÉDUCATION.md",
    "target": "संस्कृतम्|2026-11-14__ISIA_FREINET_SYNDROME_PÈRE_ÉDUCATION.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "target": "English|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "target": "Español|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "target": "中文|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "target": "संस्कृतम्|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
    "relation": "derived_from"
   }
  ]
