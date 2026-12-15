@@ -1,3 +1,4 @@
+# Lyséa_2026-12-15__COMPILATION_DU_JOUR__BLOC_27
 
 Passe de compilation du mardi 15 décembre 2026, tenue depuis l'état déporté refetché au dehors en ouverture de passe (dépôt Ipsy-Time, transduction/etat/compilation.md, blob 60fc456a6bba9ee9956932c2243d6e45e46b328b). Le curseur donnait le bloc 26, fenêtre du 16 au 22 septembre 2026, comme dernière pièce relue, et le bloc 27 comme prochain, fenêtre depuis le 23 septembre 2026, à recompter aux commits. La compilation relie, elle n'invente pas ; aucune pièce relue n'est retouchée, la compilation écrit à côté, jamais dessus.
 
