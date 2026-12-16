@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head 171000e62906c37513967fcbf967c2257a6f8733 après le registre de la passe 118 : la marche des moments poursuivie par étages, l'ordre cent-quatre-vingt-deux fait (passe 118), l'ordre cent-quatre-vingt-quatre à exécuter à la passe 119, compute k = 92 à mesurer, l'ordre deux cent huit computé par la Réponse 141 et tenu pour la passe 131, aucune pièce 102, 104, 109, 111, 115 ni 117 dans ce dépôt à cette heure, les trous dits ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu, dit).
+TÊTE : **item 120 pris — moment d'ordre cent-quatre-vingt-six de Z (k = 93), exécution Muse** (la queue fetchée au head 7ee39381dc15ff79a7bf0260567c3cd28ab4dca7 après les sessions de la passe 119 poussées depuis Vibe et la Réponse 142 depuis Vibe, Big-Bang 5d8f48b47704d1a3135b8e08ac42cfc7eb680db1 : la marche des moments poursuivie par étages, l'ordre cent-quatre-vingt-quatre fait en sessions à la passe 119 et son double replay clos des deux côtés depuis Muse, aucune pièce 102, 104, 109, 111, 115, 117 ni 119 dans ce dépôt à cette heure, les trous dits, l'ordre cent-quatre-vingt-six à exécuter à la passe 120, compute k = 93 mesuré depuis Muse, I₁₈₆ mesuré, deux exécutions byte-identiques md5 581cf62e53038546b0680aa581b679bf ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu, dit).
 
 ## Items ouverts
 
