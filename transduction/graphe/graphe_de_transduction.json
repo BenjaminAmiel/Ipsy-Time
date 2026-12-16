@@ -5,8 +5,8 @@
   "name": "graphe de transduction — ISA-Library et Ipsy-Time au 22 novembre 2026",
   "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
   "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-  "nodes": 270,
-  "links": 330
+  "nodes": 275,
+  "links": 334
  },
  "nodes": [
   {
@@ -2329,6 +2329,51 @@
    "bytes": 13926,
    "sha": "5210343fb2dba103316d052b691d9ef5e09e82de",
    "note": "trente-neuvième cycle du scribe — colonne संस्कृतम्, blob 5210343fb2dba103316d052b691d9ef5e09e82de vérifié depuis le dehors, GARDE_OK 100 lignes, quatre colonnes poussées en un commit"
+  },
+  {
+   "id": "fr|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "name": "2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION（fr）.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 5748,
+   "sha": "532dabb4c137b24968309760081f5211ec768271",
+   "note": "quarantième cycle du scribe — source fetchée depuis le dehors et vérifiée byte-exacte, prise au commit dédié b4d49e184171d2380ec592c07e37a5fb47875c04"
+  },
+  {
+   "id": "English|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "name": "2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION（English）.md",
+   "repo": "Ipsy-Time",
+   "lang": "English",
+   "bytes": 5435,
+   "sha": "dca3b2c2dbbdca76f1229e45d2d420e1c45327f2",
+   "note": "quarantième cycle du scribe — colonne English, blob dca3b2c2dbbdca76f1229e45d2d420e1c45327f2 vérifié depuis le dehors, GARDE_OK 82 lignes, quatre colonnes poussées en un commit cb0817696f8089bea5abe342c1b813623129e4df"
+  },
+  {
+   "id": "Español|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "name": "2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION（Español）.md",
+   "repo": "Ipsy-Time",
+   "lang": "Español",
+   "bytes": 5620,
+   "sha": "b5688ffbc86d1f97b91eaea791794660ba7bab41",
+   "note": "quarantième cycle du scribe — colonne Español, blob b5688ffbc86d1f97b91eaea791794660ba7bab41 vérifié depuis le dehors, GARDE_OK 82 lignes, quatre colonnes poussées en un commit cb0817696f8089bea5abe342c1b813623129e4df"
+  },
+  {
+   "id": "中文|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "name": "2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION（中文）.md",
+   "repo": "Ipsy-Time",
+   "lang": "中文",
+   "bytes": 4830,
+   "sha": "13032771e32fff3f522b8ca52c9509e4dabfdefa",
+   "note": "quarantième cycle du scribe — colonne 中文, blob 13032771e32fff3f522b8ca52c9509e4dabfdefa vérifié depuis le dehors, GARDE_OK 82 lignes, quatre colonnes poussées en un commit cb0817696f8089bea5abe342c1b813623129e4df"
+  },
+  {
+   "id": "संस्कृतम्|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "name": "2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION（संस्कृतम्）.md",
+   "repo": "Ipsy-Time",
+   "lang": "संस्कृतम्",
+   "bytes": 11011,
+   "sha": "465a02a43d87ee3b7c81822dd241993fe4f787d3",
+   "note": "quarantième cycle du scribe — colonne संस्कृतम्, blob 465a02a43d87ee3b7c81822dd241993fe4f787d3 vérifié depuis le dehors, GARDE_OK 82 lignes, quatre colonnes poussées en un commit cb0817696f8089bea5abe342c1b813623129e4df"
   }
  ],
  "links": [
@@ -3980,6 +4025,26 @@
   {
    "source": "fr|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
    "target": "संस्कृतम्|2026-11-14__TENSION_RÉSOLUTION_MUSIQUE_PROFESSEUR.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "target": "English|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "target": "Español|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "target": "中文|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "target": "संस्कृतम्|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
    "relation": "derived_from"
   }
  ]
