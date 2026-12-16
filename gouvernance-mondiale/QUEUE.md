@@ -4,7 +4,7 @@ TÊTE : la queue ouverte — la prochaine tête naîtra de l'état du réseau ou
 
 ## Items ouverts
 
-(aucun)
+**04 — La quatrième passe hebdomadaire, l'état du réseau une semaine après le seuil : qui a publié son registre, adopté l'empreinte, accepté la relecture, exercé son retrait depuis le 9 décembre 2026 ; les comptes du commun (E-TROC) ; le contexte législatif relu depuis le dossier veille-legislation (AI Act modifié, transposition française, CNIL, droit du travail).** PRIS le 16 décembre 2026, quatrième passe hebdomadaire, l'item né de la queue ouverte (l'état du réseau au jour de la cadence).
 
 ## Items faits
 
