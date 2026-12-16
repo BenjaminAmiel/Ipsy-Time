@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée au head 567b539e8e0bdb84c6de590fabc6121a6b9b12b0 après le registre de la passe 108 : la marche des moments poursuivie par étages, l'ordre cent-soixante-deux fait (passe 108), l'ordre cent-soixante-quatre à exécuter à la passe 109, compute k = 82 à mesurer, l'ordre cent-quatre-vingt-quatorze computé par la Réponse 130 et vérifié tenu pour la passe 128, un écart nommé, aucune pièce 102 ni 104 dans ce dépôt à cette heure, les trous dits ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu, dit).
+TÊTE : **item 110 pris le 16 décembre 2026 — moment d'ordre cent-soixante-six de Z, k = 83** (la queue fetchée au head cc9d70190fa7af031077a53c6d34f2334cbfd8bf après les sessions de la passe 109 poussées depuis Vibe : la marche des moments poursuivie par étages, l'ordre cent-soixante-quatre fait en sessions (passe 109, commit cc9d7019, aucune pièce 109 dans ce dépôt à cette heure, trou dit), l'ordre cent-soixante-six à exécuter à la passe 110, compute k = 83 mesuré depuis Muse, l'ordre cent-quatre-vingt-seize computé par la Réponse 132 et vérifié tenu pour la passe 129, zéro écart, aucune pièce 102 ni 104 dans ce dépôt à cette heure, les trous dits ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu, dit).
 
 ## Items ouverts
 
