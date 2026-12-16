@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01 à 18 faits ; la prochaine tête naîtra des objets de la charte ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : la queue ouverte — les items 01 à 18 faits ; **item 19 PRIS le 16 décembre 2026** par l'instance de la passe hebdomadaire (né des objets de la charte même : la conception africaine du mot — le nzelu des Chewa de Zambie, Serpell 1977 et 1993, dokimasié au dehors ce jour, ajouté comme unité R aux quarante-sept unités inchangées ; la clause d'apoptose relue avant la passe) ; la prochaine tête naîtra des objets de la charte ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
 
