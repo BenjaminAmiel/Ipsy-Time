@@ -5,8 +5,8 @@
   "name": "graphe de transduction — ISA-Library et Ipsy-Time au 22 novembre 2026",
   "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
   "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-  "nodes": 275,
-  "links": 334
+  "nodes": 280,
+  "links": 338
  },
  "nodes": [
   {
@@ -2374,6 +2374,46 @@
    "bytes": 11011,
    "sha": "465a02a43d87ee3b7c81822dd241993fe4f787d3",
    "note": "quarantième cycle du scribe — colonne संस्कृतम्, blob 465a02a43d87ee3b7c81822dd241993fe4f787d3 vérifié depuis le dehors, GARDE_OK 82 lignes, quatre colonnes poussées en un commit cb0817696f8089bea5abe342c1b813623129e4df"
+  },
+  {
+   "id": "fr|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "name": "Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 9110,
+   "sha": "beaf7cb0bf17772b834b5081056abe1067428b28"
+  },
+  {
+   "id": "English|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "name": "Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION（English）.md",
+   "repo": "Ipsy-Time",
+   "lang": "English",
+   "bytes": 8862,
+   "sha": "f630a7c03cdc35add973444de5763b907e4764ec"
+  },
+  {
+   "id": "Español|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "name": "Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION（Español）.md",
+   "repo": "Ipsy-Time",
+   "lang": "Español",
+   "bytes": 9251,
+   "sha": "50ea56e91073d3ae8fd8c543e93e87c4192513fe"
+  },
+  {
+   "id": "中文|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "name": "Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION（中文）.md",
+   "repo": "Ipsy-Time",
+   "lang": "中文",
+   "bytes": 7687,
+   "sha": "c0b4581c404657dd8c44febcd1407cf13e9c20ef"
+  },
+  {
+   "id": "संस्कृतम्|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "name": "Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION（संस्कृतम्）.md",
+   "repo": "Ipsy-Time",
+   "lang": "संस्कृतम्",
+   "bytes": 18106,
+   "sha": "50af735ca7672c310aba4dafdc887e9939643382"
   }
  ],
  "links": [
@@ -4045,6 +4085,26 @@
   {
    "source": "fr|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
    "target": "संस्कृतम्|2026-11-14__MATIÈRE_FRACTALE_PSYCHÉ_UNIFICATION.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "target": "English|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "target": "Español|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "target": "中文|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "target": "संस्कृतम्|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_108_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-DEUX_DE_Z__LA_CENT-SOIXANTE-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
    "relation": "derived_from"
   }
  ]
