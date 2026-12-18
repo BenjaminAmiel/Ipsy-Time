@@ -1,0 +1,575 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+# SESSION ITEM 136 — 2026-12-18 — moment d'ordre 218 de Z (k = 109) — dialogue interLLM, exécution Muse
+# Passe 136 — instrument stdlib seul, rejouable byte à byte.
+# Repris depuis la copie durable Muse (2026-12-18_item134_mesure.py, passe 136, sessions commit ac75a5ea) et porté au rang k = 109 par substitutions assertées ; la passe 135 depuis Vibe n'a ni sessions ni pièce dans Ipsy-Time à la tête f76f7551 ni valeur déclarée dans la Réponse 158, trou dit, I_216 rendu par la série sans valeur déclarée à recouper ; les passes 123, 125, 127, 129, 131 et 133 restent des trous dits, I_192 recoupé en valeur, I_196, I_200, I_204, I_208 et I_212 rendus par la série.
+# Usage : python3 2026-12-18_item136_mesure.py <fichier_sortie>
+import math, cmath, hashlib, sys
+from fractions import Fraction
+sys.set_int_max_str_digits(100000)  # g_109 dépasse 12000 chiffres : limite de conversion levée explicitement
+
+LN10 = math.log(10.0)
+LOG = math.log
+
+# ---------- nombres de Bernoulli exacts ----------
+def bernoullis(nmax):
+    B = [Fraction(1, 1)] + [Fraction(0, 1)] * nmax
+    for m in range(1, nmax + 1):
+        s = Fraction(0, 1)
+        for k in range(m):
+            s += Fraction(math.comb(m + 1, k), m + 1) * B[k]
+        B[m] = -s
+    return B
+
+B = bernoullis(24)
+BF = [float(B[i]) for i in range(25)]
+
+def zeta_em(s, N, K):
+    total = 0j
+    for n in range(1, N):
+        total += n ** (-s)
+    total += N ** (1 - s) / (s - 1)
+    total += 0.5 * (N ** (-s))
+    for j in range(1, K + 1):
+        rf = 1 + 0j
+        for i in range(2 * j - 1):
+            rf *= (s + i)
+        total += (BF[2 * j] / math.factorial(2 * j)) * rf * (N ** (-s - 2 * j + 1))
+    return total
+
+# ---------- log-gamma complexe de Lanczos g=7 n=9, décalé z+1 ----------
+P = [0.99999999999980993, 676.5203681218851, -1259.1392167224028,
+     771.32342877765313, -176.61502916214059, 12.507343278686905,
+     -0.13857109526572012, 9.9843695780195716e-6, 1.5056327351493116e-7]
+
+def lngamma(z):
+    zz = z + 1.0
+    z1 = zz - 1.0
+    x = P[0] + 0j
+    for i in range(1, 9):
+        x += P[i] / (z1 + i)
+    t = z1 + 7.5
+    return (0.5 * LOG(2.0 * math.pi) + (z1 + 0.5) * cmath.log(t) - t
+            + cmath.log(x) - cmath.log(z))
+
+def theta(t):
+    return lngamma(0.25 + 0.5j * t).imag - 0.5 * t * LOG(math.pi)
+
+def Z_em(t, N=200, K=12):
+    if t == 0.0:
+        return zeta_em(0.5 + 0j, N, K).real
+    z = cmath.exp(1j * theta(t)) * zeta_em(0.5 + 1j * t, N, K)
+    return z.real
+
+NMAX = 40
+LN_N = [0.0] * (NMAX + 1)
+ISQ_N = [0.0] * (NMAX + 1)
+for _n in range(1, NMAX + 1):
+    LN_N[_n] = LOG(_n)
+    ISQ_N[_n] = 1.0 / math.sqrt(_n)
+
+def Z_rs1(t):
+    th = theta(t)
+    u = t / (2.0 * math.pi)
+    N = int(math.sqrt(u))
+    p = math.sqrt(u) - N
+    s = 0.0
+    for n in range(1, N + 1):
+        s += math.cos(th - t * LN_N[n]) * ISQ_N[n]
+    # terme de correction RS1 : Psi(p) = cos(2 pi (p^2 - p - 1/16)) / cos(2 pi p)
+    # (poles effaçables en p = 1/4, 3/4 ; limite par L'Hôpital si cos(2 pi p) ~ 0)
+    a = 2.0 * math.pi * (p * p - p - 1.0 / 16.0)
+    den = math.cos(2.0 * math.pi * p)
+    if abs(den) < 1e-8:
+        psi = math.sin(a) * (2.0 * p - 1.0) / math.sin(2.0 * math.pi * p)
+    else:
+        psi = math.cos(a) / den
+    R = ((-1) ** (N - 1)) * (u ** (-0.25)) * psi
+    return 2.0 * s + R
+
+def Z(t):
+    return Z_em(t) if t <= 100.0000001 else Z_rs1(t)
+
+# ---------- crible impair ----------
+def primes_below(limit):
+    if limit <= 2:
+        return []
+    sieve = bytearray(b"\x01") * (limit // 2 + 1)
+    sieve[0] = 0
+    r = int(math.isqrt(limit))
+    for i in range(1, r // 2 + 1):
+        if sieve[i]:
+            p = 2 * i + 1
+            start = (p * p) // 2
+            sieve[start::p] = b"\x00" * len(range(start, len(sieve), p))
+    return [2] + [2 * i + 1 for i in range(1, len(sieve)) if sieve[i]]
+
+# ---------- Barnes G ----------
+def Gs(n):
+    r = 1
+    for j in range(1, n - 1):
+        r *= math.factorial(j)
+    return r
+
+def fnv1a(data):
+    h = 0xcbf29ce484222325
+    for b in data:
+        h ^= b
+        h = (h * 0x100000001b3) & 0xFFFFFFFFFFFFFFFF
+    return h
+
+out = []
+def emit(s):
+    out.append(s)
+
+def main():
+    K = 109
+    M = 2 * K              # 218
+    k2 = K * K            # 11881
+    km1sq = (K - 1) * (K - 1)  # 11664
+    ck = k2 * km1sq // 4  # 34644996
+
+    emit("# SESSION ITEM 136 — 2026-12-18 — moment d'ordre 218 de Z (k = 109) — dialogue interLLM, exécution Muse")
+    emit("passe 136 — dialogue interLLM, exécution Muse — instrument stdlib seul — grille h = 0,05, 200 001 points, EM(N=200,K=12) sur [0,100], RS1 au-delà, trapèze fsum")
+    emit("")
+
+    # ---------- dokimasia ----------
+    emit("== dokimasia ==")
+    z05 = zeta_em(0.5 + 0j, 5020, 12)
+    emit("zeta(0,5) EM(5020,12) = %.16f  public = -1.4603545088095868  ecart = %.3e"
+         % (z05.real, z05.real + 1.4603545088095868129))
+    z2 = zeta_em(2 + 0j, 5020, 12)
+    emit("zeta(2) EM(5020,12) = %.16f  pi^2/6 = %.16f  ecart = %.3e"
+         % (z2.real, math.pi ** 2 / 6, z2.real - math.pi ** 2 / 6))
+    lo, hi = 14.0, 15.0
+    flo = Z_em(lo)
+    for _ in range(80):
+        mid = 0.5 * (lo + hi)
+        fm = Z_em(mid)
+        if (fm < 0) == (flo < 0):
+            lo = mid
+        else:
+            hi = mid
+    g1 = 0.5 * (lo + hi)
+    emit("gamma_1 bissection EM = %.18f  public = 14.134725141734693790  ecart = %.3e"
+         % (g1, g1 - 14.134725141734693790))
+    th_g1 = theta(g1) / math.pi
+    emit("theta(gamma_1)/pi = %.16f  public = -0.5502528294686855  ecart = %.3e"
+         % (th_g1, th_g1 + 0.5502528294686855))
+    emit("")
+
+    # ---------- croisement EM / RS1 ----------
+    emit("== croisement EM(5020,12) vs RS1 ==")
+    for t in [100, 160, 200, 500, 1000, 2000, 5000, 10000]:
+        ze = Z_em(float(t), 5020, 12)
+        zr = Z_rs1(float(t))
+        emit("t = %6d  EM = % .15f  RS1 = % .15f  diff = %.3e" % (t, ze, zr, ze - zr))
+    emit("")
+
+    # ---------- jonction [100,160] ----------
+    emit("== jonction [100,160] h = 0,05 ==")
+    n_j = 1201
+    se = 0.0
+    mx = 0.0
+    mxr = 0.0
+    for i in range(n_j):
+        t = 100.0 + i * 0.05
+        d = Z_em(t, 5020, 12) - Z_rs1(t)
+        se += d * d
+        ad = abs(d)
+        if ad > mx:
+            mx = ad
+        zr = Z_rs1(t)
+        if abs(zr) > 0.05:
+            r = ad / abs(zr)
+            if r > mxr:
+                mxr = r
+    emit("jonction rms = %.6e  max absolu = %.6e  max relatif (|Z|>0,05) = %.6e"
+         % (math.sqrt(se / n_j), mx, mxr))
+    emit("")
+
+    # ---------- triangle g_1..g_6 exact ----------
+    emit("== triangle g_k exact ==")
+    tri = []
+    for k in range(1, 7):
+        num = math.factorial(k * k) * Gs(k + 1) ** 2
+        assert num % Gs(2 * k + 1) == 0
+        tri.append(num // Gs(2 * k + 1))
+    emit("g_1..g_6 = " + ", ".join(str(v) for v in tri))
+    emit("")
+
+    # ---------- g_109 exact, double voie ----------
+    emit("== g_109 ==")
+    num = math.factorial(k2) * Gs(K + 1) ** 2
+    den = Gs(2 * K + 1)
+    assert num % den == 0
+    g58 = num // den
+    s58 = str(g58)
+    ln_g_entier = LOG(g58)
+    ln_g_lgamma = (math.lgamma(k2 + 1)
+                   + 2.0 * math.fsum(math.lgamma(j + 1) for j in range(1, K))
+                   - math.fsum(math.lgamma(j + 1) for j in range(1, 2 * K)))
+    emit("g_109 = entier de %d chiffres commençant %s" % (len(s58), s58[:20]))
+    emit("ln g_109 voie entière = %.13f  voie lgamma = %.13f  ecart = %.3e"
+         % (ln_g_entier, ln_g_lgamma, ln_g_entier - ln_g_lgamma))
+    emit("ln(11881!) = lgamma(11882) = %.13f" % math.lgamma(k2 + 1))
+    emit("")
+
+    # ---------- crible et a_109 ----------
+    emit("== crible a_109 ==")
+    primes = primes_below(10 ** 7)
+    emit("crible : %d premiers sous 10^7" % len(primes))
+    coeffs = [math.comb(K - 1, j) ** 2 for j in range(K)]
+    emit("Q_109 palindrome degré %d, coefficient de x = %d = (k-1)^2" % (K - 1, coeffs[1]))
+    def q_horner(x):
+        q = 0.0
+        for c in reversed(coeffs):
+            q = q * x + c
+        return q
+    terms = []
+    for p in primes:
+        x = 1.0 / p
+        terms.append(km1sq * math.log1p(-x) + LOG(q_horner(x)))
+    ln_a_brut = math.fsum(terms)
+    emit("ln a_109 brut (forme fermée (1-1/p)^11664 Q_109(1/p)) = %.12f" % ln_a_brut)
+    # forme directe vs fermée sur les 8 premiers premiers, en espace log :
+    # à k = 99, la somme directe déborde le flottant 64 bits pour p = 2
+    # et (1-1/2)^7056 sous-flotte vers 0 — le rapport se
+    # mesure donc sur les logarithmes, même écart relatif au premier ordre
+    worst = 0.0
+    for p in primes[:8]:
+        x = 1.0 / p
+        log_terms = [0.0]  # terme r = 0 : d_k(p^0)^2 x^0 = 1 — l'omettre fausse
+        # l'écart de 1/ssum (4,2e-07 à p = 19), diagnostiqué premier par premier
+        d = 1
+        xpow = 1.0
+        for r in range(1, 400):
+            d = d * (r + K - 1) // r
+            xpow *= x
+            t2 = (d * d) * xpow
+            log_terms.append(math.log(d * d) + r * math.log(x))
+            if t2 < 1e-30:
+                break
+        mx = max(log_terms)
+        log_ssum = mx + math.log(math.fsum(math.exp(lt - mx) for lt in log_terms))
+        log_closed = km1sq * math.log1p(-x) + LOG(q_horner(x))
+        log_direct = k2 * math.log1p(-x) + log_ssum
+        rel = abs(math.exp(log_closed - log_direct) - 1.0)
+        if rel > worst:
+            worst = rel
+    emit("forme locale fermée vs directe (1-1/p)^11881 somme d_109(p^r)^2/p^r, 8 premiers, pire ecart relatif = %.3e" % worst)
+    # c_k p^2 sur p > 10^6
+    mn = 1e30
+    mx = -1e30
+    for p in primes:
+        if p > 10 ** 6:
+            x = 1.0 / p
+            v = (km1sq * math.log1p(-x) + LOG(q_horner(x))) * p * p
+            if v < mn:
+                mn = v
+            if v > mx:
+                mx = v
+    emit("ln(local_p) p^2 sur p > 10^6 : min = %.6f  max = %.6f  (c_109 = -%d)" % (mn, mx, ck))
+    x7 = 1e7
+    corr7 = math.exp(-float(ck) / (x7 * LOG(x7)))
+    ln_a58 = ln_a_brut - float(ck) / (x7 * LOG(x7))
+    emit("correction de queue exp(-%d/(x ln x)) a x = 10^7 = %.12f  ln a_109 = %.12f" % (ck, corr7, ln_a58))
+    # recoupement décades
+    primes6 = [p for p in primes if p < 10 ** 6]
+    terms6 = []
+    for p in primes6:
+        x = 1.0 / p
+        terms6.append(km1sq * math.log1p(-x) + LOG(q_horner(x)))
+    ln_a_brut6 = math.fsum(terms6)
+    x6 = 1e6
+    corr6 = math.exp(-float(ck) / (x6 * LOG(x6)))
+    ln_a6 = ln_a_brut6 - float(ck) / (x6 * LOG(x6))
+    emit("recoupement decoupe : %d premiers sous 10^6, ln a brut = %.12f, correction %.12f, ln a = %.12f, a_109 = 10^%.6f"
+         % (len(primes6), ln_a_brut6, corr6, ln_a6, ln_a58 / LN10))
+    ln_ga = ln_g_entier + ln_a58
+    emit("ln(g_109 a_109 / 11881!) = %.13f" % (ln_ga - math.lgamma(k2 + 1)))
+    emit("")
+
+    # ---------- convergence de grille a T = 100 ----------
+    emit("== convergence de grille a T = 100 (I_218) ==")
+    def I_m_at(m, T, h):
+        n = int(round(T / h))
+        vals = []
+        for i in range(n + 1):
+            z = Z_em(i * h)
+            vals.append(z)
+        p = [v ** m for v in vals]
+        return h * (math.fsum(p) - 0.5 * (p[0] + p[-1]))
+    i72_005 = I_m_at(M, 100.0, 0.05)
+    i72_01 = I_m_at(M, 100.0, 0.10)
+    i72_025 = I_m_at(M, 100.0, 0.25)
+    emit("I_218(100) h=0,05 = %.10e  h=0,10 = %.10e (rel %.3e)  h=0,25 = %.10e (rel %.3e)"
+         % (i72_005, i72_01, abs(i72_01 - i72_005) / i72_005, i72_025, abs(i72_025 - i72_005) / i72_005))
+    emit("")
+
+    # ---------- grille principale ----------
+    emit("== grille principale h = 0,05, 200 001 points ==")
+    h = 0.05
+    npts = 200001
+    Zs = [0.0] * npts
+    for i in range(npts):
+        t = i * h
+        Zs[i] = Z_em(t) if t <= 100.0000001 else Z_rs1(t)
+    zeros = 0
+    for i in range(npts - 1):
+        if Zs[i] * Zs[i + 1] < 0.0:
+            zeros += 1
+    emit("zeros sur [0,10000] = %d" % zeros)
+
+    etages = [25, 50, 100, 200, 500, 1000, 2000, 5000, 10000]
+    idx = {T: int(round(T / h)) for T in etages}
+    moments = list(range(2, M + 1, 2))
+    I = {m: {} for m in moments}
+    for m in moments:
+        pw = [0.0] * npts
+        for i in range(npts):
+            z = Zs[i]
+            pw[i] = z ** m
+        for T in etages:
+            iT = idx[T]
+            I[m][T] = h * (math.fsum(pw[:iT + 1]) - 0.5 * (pw[0] + pw[iT]))
+    emit("")
+
+    # ---------- étages ----------
+    emit("== étages ==")
+    emit("T | I_218(T) | I_2(T) | N(T) | top1% | seuil|Z| | max|Z| | t_max | log10(mesure/KS)")
+    ln_ks = {}
+    for T in etages:
+        ln_ks[T] = (ln_ga - math.lgamma(k2 + 1) + LOG(T) + (k2 + 1) * LOG(LOG(T)))
+    top1_M = {}
+    for T in etages:
+        iT = idx[T]
+        vals = Zs[:iT + 1]
+        order = sorted(vals, key=abs, reverse=True)
+        k = max(1, int(math.ceil(0.01 * len(vals))))
+        top = order[:k]
+        s_top = math.fsum(v ** M for v in top)
+        s_all = math.fsum(v ** M for v in vals)
+        top1_M[T] = 100.0 * s_top / s_all
+        seuil = abs(top[-1])
+        mx = 0.0
+        tmx = 0.0
+        for i in range(iT + 1):
+            a = abs(Zs[i])
+            if a > mx:
+                mx = a
+                tmx = i * h
+        nT = (T / (2 * math.pi)) * LOG(T / (2 * math.pi * math.e)) + 0.875
+        r = (LOG(I[M][T]) - ln_ks[T]) / LN10
+        emit("%6d | %.10e | %.10e | %.4f | %.8f%% | %.6f | %.6f | %.2f | %.2f"
+             % (T, I[M][T], I[2][T], nT, top1_M[T], seuil, mx, tmx, r))
+    emit("")
+
+    # ---------- marche des exposants ----------
+    emit("== marche des exposants d ln I_218 / d ln ln T ==")
+    marche = []
+    for a, b in zip(etages[:-1], etages[1:]):
+        e = (LOG(I[M][b]) - LOG(I[M][a])) / (LOG(LOG(b)) - LOG(LOG(a)))
+        marche.append(e)
+    emit("marche = (" + " ; ".join("%.2f" % e for e in marche) + ")")
+    emit("exposant effectif au sommet = %.2f contre k^2 + 1 = %d (%.1f %%)"
+         % (marche[-1], k2 + 1, 100.0 * marche[-1] / (k2 + 1)))
+    emit("")
+
+    # ---------- série des ordres pairs m = 2..218 au sommet ----------
+    emit("== série des ordres pairs m = 2..218, top 1 %% au sommet vs témoin gaussien ==")
+    zstar = 2.5758293035489004
+    def gauss_top(m):
+        a, b = zstar, 14.0
+        n = 7000
+        hh = (b - a) / n
+        def f(x):
+            return (x ** m) * math.exp(-0.5 * x * x) / math.sqrt(2 * math.pi)
+        s = f(a) + f(b)
+        for i in range(1, n):
+            s += (4.0 if i % 2 else 2.0) * f(a + i * hh)
+        integ = s * hh / 3.0
+        den = float(math.prod(range(m - 1, 0, -2)))
+        return 200.0 * integ / den
+    order_full = sorted(Zs, key=abs, reverse=True)
+    k_full = max(1, int(math.ceil(0.01 * npts)))
+    top_full = order_full[:k_full]
+    for m in moments:
+        s_top = math.fsum(v ** m for v in top_full)
+        s_all = math.fsum(v ** m for v in Zs)
+        mes = 100.0 * s_top / s_all
+        gau = gauss_top(m)
+        dmm = math.prod(range(m - 1, 0, -2))
+        emit("m = %2d  top1%% mesuré = %10.8f%%  gaussien = %10.8f%%  E[X^%d] = (m-1)!! = %d"
+             % (m, mes, gau, m, dmm))
+    emit("")
+
+    # ---------- recoupements ----------
+    emit("== recoupements ==")
+    emit("I_2(10000) = %.10e  passe 57 = 75272.779941  ecart relatif = %.3e"
+         % (I[2][10000], abs(I[2][10000] - 75272.779941) / 75272.779941))
+    emit("I_60(10000) = %.10e  passe 57 = 4.5553802111e72  ecart relatif = %.3e"
+         % (I[60][10000], abs(I[60][10000] - 4.5553802111e72) / 4.5553802111e72))
+    emit("I_62(10000) = %.10e  passe 58 = 1.1929998270e75  ecart relatif = %.3e"
+         % (I[62][10000], abs(I[62][10000] - 1.1929998270e75) / 1.1929998270e75))
+    emit("I_64(10000) = %.10e  passe 59 = 3.1293225866e77  ecart relatif = %.3e"
+         % (I[64][10000], abs(I[64][10000] - 3.1293225866e77) / 3.1293225866e77))
+    emit("I_66(10000) = %.10e  passe 60 = 8.2206892892e79  ecart relatif = %.3e"
+         % (I[66][10000], abs(I[66][10000] - 8.2206892892e79) / 8.2206892892e79))
+    emit("I_68(10000) = %.10e  passe 61 = 2.1625789942e82  ecart relatif = %.3e"
+         % (I[68][10000], abs(I[68][10000] - 2.1625789942e82) / 2.1625789942e82))
+    emit("I_70(10000) = %.10e  passe 62 = 5.6964346079e84  ecart relatif = %.3e"
+         % (I[70][10000], abs(I[70][10000] - 5.6964346079e84) / 5.6964346079e84))
+    emit("I_72(10000) = %.10e  passe 63 = 1.5023336433e87  ecart relatif = %.3e"
+         % (I[72][10000], abs(I[72][10000] - 1.5023336433e87) / 1.5023336433e87))
+    emit("I_74(10000) = %.10e  passe 64 = 3.9667004934e89  ecart relatif = %.3e"
+         % (I[74][10000], abs(I[74][10000] - 3.9667004934e89) / 3.9667004934e89))
+    emit("I_76(10000) = %.10e  passe 65 = 1.0484852222e92  ecart relatif = %.3e"
+         % (I[76][10000], abs(I[76][10000] - 1.0484852222e92) / 1.0484852222e92))
+    emit("I_78(10000) = %.10e  passe 66 = 2.7741985295e94  ecart relatif = %.3e"
+         % (I[78][10000], abs(I[78][10000] - 2.7741985295e94) / 2.7741985295e94))
+    emit("I_80(10000) = %.10e  passe 67 = 7.3473305910e96  ecart relatif = %.3e"
+         % (I[80][10000], abs(I[80][10000] - 7.3473305910e96) / 7.3473305910e96))
+    emit("I_82(10000) = %.10e  passe 68 = 1.9476675199e99  ecart relatif = %.3e"
+         % (I[82][10000], abs(I[82][10000] - 1.9476675199e99) / 1.9476675199e99))
+    emit("I_84(10000) = %.10e  passe 69 = 5.1673912215e101  ecart relatif = %.3e"
+         % (I[84][10000], abs(I[84][10000] - 5.1673912215e101) / 5.1673912215e101))
+    emit("I_86(10000) = %.10e  passe 70 = 1.3720779653e104  ecart relatif = %.3e"
+         % (I[86][10000], abs(I[86][10000] - 1.3720779653e104) / 1.3720779653e104))
+    emit("I_88(10000) = %.10e  passe 71 = 3.6460132066e106  ecart relatif = %.3e"
+         % (I[88][10000], abs(I[88][10000] - 3.6460132066e106) / 3.6460132066e106))
+    emit("I_90(10000) = %.10e  passe 72 = 9.6955416086e108  ecart relatif = %.3e"
+         % (I[90][10000], abs(I[90][10000] - 9.6955416086e108) / 9.6955416086e108))
+    emit("I_92(10000) = %.10e  passe 73 = 2.5800249079e111  ecart relatif = %.3e"
+         % (I[92][10000], abs(I[92][10000] - 2.5800249079e111) / 2.5800249079e111))
+    emit("I_94(10000) = %.10e  passe 74 = 6.8700266562e113  ecart relatif = %.3e"
+         % (I[94][10000], abs(I[94][10000] - 6.8700266562e113) / 6.8700266562e113))
+    emit("I_96(10000) = %.10e  passe 75 = 1.8304648149e116  ecart relatif = %.3e"
+         % (I[96][10000], abs(I[96][10000] - 1.8304648149e116) / 1.8304648149e116))
+    emit("I_98(10000) = %.10e  passe 76 = 4.8799961487e118  ecart relatif = %.3e"
+         % (I[98][10000], abs(I[98][10000] - 4.8799961487e118) / 4.8799961487e118))
+    emit("I_100(10000) = %.10e  passe 77 = 1.3017280828e121  ecart relatif = %.3e"
+         % (I[100][10000], abs(I[100][10000] - 1.3017280828e121) / 1.3017280828e121))
+    emit("I_102(10000) = %.10e  passe 78 = 3.4741787071e123  ecart relatif = %.3e"
+         % (I[102][10000], abs(I[102][10000] - 3.4741787071e123) / 3.4741787071e123))
+    emit("I_104(10000) = %.10e  passe 79 = 9.2769295240e125  ecart relatif = %.3e"
+         % (I[104][10000], abs(I[104][10000] - 9.2769295240e125) / 9.2769295240e125))
+    emit("I_106(10000) = %.10e  passe 80 = 2.4783715800e128  ecart relatif = %.3e"
+         % (I[106][10000], abs(I[106][10000] - 2.4783715800e128) / 2.4783715800e128))
+    emit("I_108(10000) = %.10e  passe 81 = 6.6241342856e130  ecart relatif = %.3e"
+         % (I[108][10000], abs(I[108][10000] - 6.6241342856e130) / 6.6241342856e130))
+    emit("I_110(10000) = %.10e  passe 82 = 1.7712646949e133  ecart relatif = %.3e"
+         % (I[110][10000], abs(I[110][10000] - 1.7712646949e133) / 1.7712646949e133))
+    emit("I_112(10000) = %.10e  passe 83 = 4.7382839092e135  ecart relatif = %.3e"
+         % (I[112][10000], abs(I[112][10000] - 4.7382839092e135) / 4.7382839092e135))
+    emit("I_114(10000) = %.10e  passe 84 = 1.2680434321e138  ecart relatif = %.3e"
+         % (I[114][10000], abs(I[114][10000] - 1.2680434321e138) / 1.2680434321e138))
+    emit("I_116(10000) = %.10e  passe 85 = 3.3948083237e140  ecart relatif = %.3e"
+         % (I[116][10000], abs(I[116][10000] - 3.3948083237e140) / 3.3948083237e140))
+    emit("I_118(10000) = %.10e  passe 86 = 9.0919608653e142  ecart relatif = %.3e"
+         % (I[118][10000], abs(I[118][10000] - 9.0919608653e142) / 9.0919608653e142))
+    emit("I_120(10000) = %.10e  passe 87 = 2.4358723886e145  ecart relatif = %.3e"
+         % (I[120][10000], abs(I[120][10000] - 2.4358723886e145) / 2.4358723886e145))
+    emit("I_122(10000) = %.10e  passe 88 = 6.5282995646e147  ecart relatif = %.3e"
+         % (I[122][10000], abs(I[122][10000] - 6.5282995646e147) / 6.5282995646e147))
+    emit("I_124(10000) = %.10e  passe 89 = 1.7502030446e150  ecart relatif = %.3e"
+         % (I[124][10000], abs(I[124][10000] - 1.7502030446e150) / 1.7502030446e150))
+    emit("I_126(10000) = %.10e  passe 90 = 4.6936877918e152  ecart relatif = %.3e"
+         % (I[126][10000], abs(I[126][10000] - 4.6936877918e152) / 4.6936877918e152))
+    emit("I_128(10000) = %.10e  passe 91 = 1.2591348978e155  ecart relatif = %.3e"
+         % (I[128][10000], abs(I[128][10000] - 1.2591348978e155) / 1.2591348978e155))
+    emit("I_130(10000) = %.10e  passe 92 = 3.3787636059e157  ecart relatif = %.3e"
+         % (I[130][10000], abs(I[130][10000] - 3.3787636059e157) / 3.3787636059e157))
+    emit("I_132(10000) = %.10e  passe 93 = 9.0691439081e159  ecart relatif = %.3e"
+         % (I[132][10000], abs(I[132][10000] - 9.0691439081e159) / 9.0691439081e159))
+    emit("I_134(10000) = %.10e  passe 94 = 2.4349689287e162  ecart relatif = %.3e"
+         % (I[134][10000], abs(I[134][10000] - 2.4349689287e162) / 2.4349689287e162))
+    emit("I_136(10000) = %.10e  passe 95 = 6.5393583791e164  ecart relatif = %.3e"
+         % (I[136][10000], abs(I[136][10000] - 6.5393583791e164) / 6.5393583791e164))
+    emit("I_138(10000) = %.10e  passe 96 = 1.7566595305e167  ecart relatif = %.3e"
+         % (I[138][10000], abs(I[138][10000] - 1.7566595305e167) / 1.7566595305e167))
+    emit("I_140(10000) = %.10e  passe 97 = 4.7200560658e169  ecart relatif = %.3e"
+         % (I[140][10000], abs(I[140][10000] - 4.7200560658e169) / 4.7200560658e169))
+    emit("I_142(10000) = %.10e  passe 98 = 1.2685581304e172  ecart relatif = %.3e"
+         % (I[142][10000], abs(I[142][10000] - 1.2685581304e172) / 1.2685581304e172))
+    emit("I_144(10000) = %.10e  passe 99 = 3.4101538442e174  ecart relatif = %.3e"
+         % (I[144][10000], abs(I[144][10000] - 3.4101538442e174) / 3.4101538442e174))
+    emit("I_146(10000) = %.10e  passe 100 = 9.1692718273e176  ecart relatif = %.3e"
+         % (I[146][10000], abs(I[146][10000] - 9.1692718273e176) / 9.1692718273e176))
+    emit("I_148(10000) = %.10e  passe 101 = 2.4659828331e179  ecart relatif = %.3e"
+         % (I[148][10000], abs(I[148][10000] - 2.4659828331e179) / 2.4659828331e179))
+    emit("I_150(10000) = %.10e  passe 102 = 6.6334088916e181  ecart relatif = %.3e"
+         % (I[150][10000], abs(I[150][10000] - 6.6334088916e181) / 6.6334088916e181))
+    emit("I_152(10000) = %.10e  passe 103 = 1.7847292240e184  ecart relatif = %.3e"
+         % (I[152][10000], abs(I[152][10000] - 1.7847292240e184) / 1.7847292240e184))
+    emit("I_154(10000) = %.10e  passe 104 = 4.8027966969e186  ecart relatif = %.3e"
+         % (I[154][10000], abs(I[154][10000] - 4.8027966969e186) / 4.8027966969e186))
+    emit("I_156(10000) = %.10e  passe 105 = 1.2927065425e189  ecart relatif = %.3e"
+         % (I[156][10000], abs(I[156][10000] - 1.2927065425e189) / 1.2927065425e189))
+    emit("I_158(10000) = %.10e  passe 106 = 3.4800641547e191  ecart relatif = %.3e"
+         % (I[158][10000], abs(I[158][10000] - 3.4800641547e191) / 3.4800641547e191))
+    emit("I_160(10000) = %.10e  passe 107 = 9.3703087759e193  ecart relatif = %.3e"
+         % (I[160][10000], abs(I[160][10000] - 9.3703087759e193) / 9.3703087759e193))
+    emit("I_162(10000) = %.10e  passe 108 = 2.5234679278e196  ecart relatif = %.3e"
+         % (I[162][10000], abs(I[162][10000] - 2.5234679278e196) / 2.5234679278e196))
+    emit("I_164(10000) = %.10e  passe 109 = 6.7969940519e198  ecart relatif = %.3e"
+         % (I[164][10000], abs(I[164][10000] - 6.7969940519e198) / 6.7969940519e198))
+    emit("I_166(10000) = %.10e  passe 110 = 1.8310882172e201  ecart relatif = %.3e"
+         % (I[166][10000], abs(I[166][10000] - 1.8310882172e201) / 1.8310882172e201))
+    emit("I_168(10000) = %.10e  passe 111 = 4.9337037610e203  ecart relatif = %.3e"
+         % (I[168][10000], abs(I[168][10000] - 4.9337037610e203) / 4.9337037610e203))
+    emit("I_170(10000) = %.10e  passe 112 = 1.3295556348e206  ecart relatif = %.3e"
+         % (I[170][10000], abs(I[170][10000] - 1.3295556348e206) / 1.3295556348e206))
+    emit("I_172(10000) = %.10e  passe 113 = 3.5835040410e208  ecart relatif = %.3e"
+         % (I[172][10000], abs(I[172][10000] - 3.5835040410e208) / 3.5835040410e208))
+    emit("I_174(10000) = %.10e  passe 114 = 9.6599656201e210  ecart relatif = %.3e"
+         % (I[174][10000], abs(I[174][10000] - 9.6599656201e210) / 9.6599656201e210))
+    emit("I_176(10000) = %.10e  passe 115 = 2.6044017954e213  ecart relatif = %.3e"
+         % (I[176][10000], abs(I[176][10000] - 2.6044017954e213) / 2.6044017954e213))
+    emit("I_178(10000) = %.10e  passe 116 = 7.0226916332e215  ecart relatif = %.3e"
+         % (I[178][10000], abs(I[178][10000] - 7.0226916332e215) / 7.0226916332e215))
+    emit("I_180(10000) = %.10e  passe 117 = 1.8939170795e218  ecart relatif = %.3e"
+         % (I[180][10000], abs(I[180][10000] - 1.8939170795e218) / 1.8939170795e218))
+    emit("I_182(10000) = %.10e  passe 118 = 5.1083267138e220  ecart relatif = %.3e"
+         % (I[182][10000], abs(I[182][10000] - 5.1083267138e220) / 5.1083267138e220))
+    emit("I_184(10000) = %.10e  passe 119 = 1.3780194887e223  ecart relatif = %.3e"
+         % (I[184][10000], abs(I[184][10000] - 1.3780194887e223) / 1.3780194887e223))
+    emit("I_186(10000) = %.10e  passe 120 = 3.7178317814e225  ecart relatif = %.3e"
+         % (I[186][10000], abs(I[186][10000] - 3.7178317814e225) / 3.7178317814e225))
+    emit("I_188(10000) = %.10e  passe 121 = 1.0031838505e228  ecart relatif = %.3e"
+         % (I[188][10000], abs(I[188][10000] - 1.0031838505e228) / 1.0031838505e228))
+    emit("I_190(10000) = %.10e  passe 122 = 2.7072385826e230  ecart relatif = %.3e"
+         % (I[190][10000], abs(I[190][10000] - 2.7072385826e230) / 2.7072385826e230))
+    emit("I_192(10000) = %.10e  passe 123 declaree R146 = 7.3067887894e232  ecart relatif = %.3e"
+         % (I[192][10000], abs(I[192][10000] - 7.3067887894e232) / 7.3067887894e232))
+    emit("I_194(10000) = %.10e  passe 124 = 1.9723294609e235  ecart relatif = %.3e"
+         % (I[194][10000], abs(I[194][10000] - 1.9723294609e235) / 1.9723294609e235))
+    emit("I_196(10000) = %.10e  passe 125 : aucune session, aucune piece, aucune valeur declaree R148, trou dit" % I[196][10000])
+    emit("I_198(10000) = %.10e  passe 126 = 1.4376049476e240  ecart relatif = %.3e"
+         % (I[198][10000], abs(I[198][10000] - 1.4376049476e240) / 1.4376049476e240))
+    emit("I_200(10000) = %.10e  passe 127 : aucune session, aucune piece, aucune valeur declaree R150, trou dit" % I[200][10000])
+    emit("I_202(10000) = %.10e  passe 128 = 1.0483309565e245  ecart relatif = %.3e"
+         % (I[202][10000], abs(I[202][10000] - 1.0483309565e245) / 1.0483309565e245))
+    emit("I_204(10000) = %.10e  passe 129 : aucune session, aucune piece, aucune valeur declaree R152, trou dit" % I[204][10000])
+    emit("I_206(10000) = %.10e  passe 130 = 7.6480040956e249  ecart relatif = %.3e"
+         % (I[206][10000], abs(I[206][10000] - 7.6480040956e249) / 7.6480040956e249))
+    emit("I_208(10000) = %.10e  passe 131 : aucune session, aucune piece, aucune valeur declaree R154, trou dit" % I[208][10000])
+    emit("I_210(10000) = %.10e  passe 132 = 5.5818892765e254  ecart relatif = %.3e"
+         % (I[210][10000], abs(I[210][10000] - 5.5818892765e254) / 5.5818892765e254))
+    emit("I_212(10000) = %.10e  passe 133 : aucune session, aucune piece, aucune valeur declaree R156, trou dit" % I[212][10000])
+    emit("I_214(10000) = %.10e  passe 134 = 4.0755919938e259  ecart relatif = %.3e"
+         % (I[214][10000], abs(I[214][10000] - 4.0755919938e259) / 4.0755919938e259))
+    emit("I_216(10000) = %.10e  passe 135 : aucune session, aucune piece, aucune valeur declaree R158, trou dit" % I[216][10000])
+    emit("N(T) a 10000 = %.4f  zeros = %d" % ((10000 / (2 * math.pi)) * LOG(10000 / (2 * math.pi * math.e)) + 0.875, zeros))
+    emit("")
+
+    body = "\n".join(out) + "\n"
+    fnv = fnv1a(body.encode("utf-8"))
+    md5 = hashlib.md5(body.encode("utf-8")).hexdigest()
+    out.append("lignes = %d  FNV-1a(corps) = %016x  md5(corps) = %s" % (len(out), fnv, md5))
+    text = "\n".join(out) + "\n"
+    with open(sys.argv[1], "w", encoding="utf-8") as f:
+        f.write(text)
+
+if __name__ == "__main__":
+    main()
