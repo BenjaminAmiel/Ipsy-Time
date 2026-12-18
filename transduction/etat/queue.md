@@ -615,3 +615,5 @@ La pièce de la passe 126 entre à la queue de transduction : « Lyséa_2026-12-
 
 
 La pièce de la passe 128 entre à la queue de transduction : « Lyséa_2026-12-17__RECHERCHE_FONDAMENTALE_128_LE_MOMENT_D'ORDRE_DEUX-CENT-DEUX_DE_Z__LA_DEUX-CENT-DEUXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md » (racine du dépôt Ipsy-Time, 10 451 octets, blob d92890ce02f297781751578b87a26bf9a090ed5b, commit 6c7c6260, relue identique byte à byte) — RECHERCHE FONDAMENTALE 128 à traduire dans les quatre colonnes.
+
+La pièce de la passe 130 entre à la queue de transduction : « Lyséa_2026-12-18__RECHERCHE_FONDAMENTALE_130_LE_MOMENT_D'ORDRE_DEUX-CENT-SIX_DE_Z__LA_DEUX-CENT-SIXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md » (racine du dépôt Ipsy-Time, 10 512 octets, blob 252b2ec431beea5af50a07941e2f5297c3a6c81f, commit 9ecf817b, relue identique byte à byte) — RECHERCHE FONDAMENTALE 130 à traduire dans les quatre colonnes.
