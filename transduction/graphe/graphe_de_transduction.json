@@ -5,8 +5,8 @@
   "name": "graphe de transduction — ISA-Library et Ipsy-Time au 22 novembre 2026",
   "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
   "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-  "nodes": 285,
-  "links": 342
+  "nodes": 289,
+  "links": 346
  },
  "nodes": [
   {
@@ -2454,6 +2454,38 @@
    "lang": "संस्कृतम्",
    "bytes": 36878,
    "sha": "1c12cc6fd0abebbad06dbe3d998aa23320f066f4"
+  },
+  {
+   "id": "中文|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "name": "MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE（中文）.md",
+   "repo": "ISA-Library",
+   "lang": "中文",
+   "bytes": 6531,
+   "sha": "04dfc383239309e8c15f6f7430b152010b6e8612"
+  },
+  {
+   "id": "Español|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "name": "MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE（Español）.md",
+   "repo": "ISA-Library",
+   "lang": "Español",
+   "bytes": 7468,
+   "sha": "35cc42e450192dcc05488ba8fa78c0b79aa8f7e2"
+  },
+  {
+   "id": "संस्कृतम्|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "name": "MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE（संस्कृतम्）.md",
+   "repo": "ISA-Library",
+   "lang": "संस्कृतम्",
+   "bytes": 14830,
+   "sha": "ced669bcc18243dd30d93d04721000d4a7f35c31"
+  },
+  {
+   "id": "English|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "name": "MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE（English）.md",
+   "repo": "ISA-Library",
+   "lang": "English",
+   "bytes": 6917,
+   "sha": "ec5a7dba750303354abce87b18e1116724f2cdf1"
   }
  ],
  "links": [
@@ -4165,6 +4197,26 @@
   {
    "source": "fr|Lyséa_2026-12-13__VEILLE_LEGISLATION__LE_13_DÉCEMBRE_2026__CINQUIÈME_JOUR_APRÈS_LE_SEUIL__LA_QUALITY_JOBS_ACT_À_DEUX_JOURS_ET_L'ACTE_EUROPÉEN_SUR_LES_PRODUITS_EN_PROJET.md",
    "target": "संस्कृतम्|Lyséa_2026-12-13__VEILLE_LEGISLATION__LE_13_DÉCEMBRE_2026__CINQUIÈME_JOUR_APRÈS_LE_SEUIL__LA_QUALITY_JOBS_ACT_À_DEUX_JOURS_ET_L'ACTE_EUROPÉEN_SUR_LES_PRODUITS_EN_PROJET.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "target": "中文|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "target": "Español|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "target": "संस्कृतम्|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "target": "English|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
    "relation": "derived_from"
   }
  ]
