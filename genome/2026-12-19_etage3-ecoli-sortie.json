@@ -1,0 +1,115 @@
+{
+  "graine": 29072025,
+  "instrument": "genome_compile_v3.py (etage 3, k=12..16, nul Markov ordre 3)",
+  "lecture": "mesures contre modeles nuls; aucune conclusion sans seuil pose avant lecture",
+  "nul_markov_ordre3": {
+    "bases_ambigues": 0,
+    "bases_valides": 4641652,
+    "composition": {
+      "A": 1142713,
+      "C": 1180493,
+      "G": 1177453,
+      "T": 1140993
+    },
+    "gc": 0.507997,
+    "longueur": 4641652,
+    "spectres_k": {
+      "12": {
+        "distincts_attendus_uniforme_approx": 4054889.88,
+        "distincts_observes": 3701621,
+        "fraction_positions_repetees": 0.202519,
+        "kmer_le_plus_frequent": "CCAGCGCTGGCG",
+        "occurrences_max": 13,
+        "positions_valides": 4641641
+      },
+      "13": {
+        "distincts_attendus_uniforme_approx": 4484756.32,
+        "distincts_observes": 4345876,
+        "fraction_positions_repetees": 0.06372,
+        "kmer_le_plus_frequent": "CTGGCCAGCGCTG",
+        "occurrences_max": 8,
+        "positions_valides": 4641640
+      },
+      "14": {
+        "distincts_attendus_uniforme_approx": 4601738.97,
+        "distincts_observes": 4558955,
+        "fraction_positions_repetees": 0.017814,
+        "kmer_le_plus_frequent": "AAAACGCCAGGCGT",
+        "occurrences_max": 4,
+        "positions_valides": 4641639
+      },
+      "15": {
+        "distincts_attendus_uniforme_approx": 4631619.86,
+        "distincts_observes": 4619570,
+        "fraction_positions_repetees": 0.004754,
+        "kmer_le_plus_frequent": "TTAACAACAACCGCC",
+        "occurrences_max": 4,
+        "positions_valides": 4641638
+      },
+      "16": {
+        "distincts_attendus_uniforme_approx": 4639129.76,
+        "distincts_observes": 4635807,
+        "fraction_positions_repetees": 0.001256,
+        "kmer_le_plus_frequent": "AAAAGAATATTTTTTT",
+        "occurrences_max": 3,
+        "positions_valides": 4641637
+      }
+    }
+  },
+  "sequence": {
+    "bases_ambigues": 0,
+    "bases_valides": 4641652,
+    "composition": {
+      "A": 1142742,
+      "C": 1180091,
+      "G": 1177437,
+      "T": 1141382
+    },
+    "gc": 0.507907,
+    "longueur": 4641652,
+    "spectres_k": {
+      "12": {
+        "distincts_attendus_uniforme_approx": 4054889.88,
+        "distincts_observes": 3478960,
+        "fraction_positions_repetees": 0.250489,
+        "kmer_le_plus_frequent": "ACGCCGCATCCG",
+        "occurrences_max": 94,
+        "positions_valides": 4641641
+      },
+      "13": {
+        "distincts_attendus_uniforme_approx": 4484756.32,
+        "distincts_observes": 4170362,
+        "fraction_positions_repetees": 0.101533,
+        "kmer_le_plus_frequent": "GCCGCATCCGGCA",
+        "occurrences_max": 86,
+        "positions_valides": 4641640
+      },
+      "14": {
+        "distincts_attendus_uniforme_approx": 4601738.97,
+        "distincts_observes": 4432224,
+        "fraction_positions_repetees": 0.045117,
+        "kmer_le_plus_frequent": "CTTATCAGGCCTAC",
+        "occurrences_max": 83,
+        "positions_valides": 4641639
+      },
+      "15": {
+        "distincts_attendus_uniforme_approx": 4631619.86,
+        "distincts_observes": 4517652,
+        "fraction_positions_repetees": 0.026712,
+        "kmer_le_plus_frequent": "ACGCCGCATCCGGCA",
+        "occurrences_max": 71,
+        "positions_valides": 4641638
+      },
+      "16": {
+        "distincts_attendus_uniforme_approx": 4639129.76,
+        "distincts_observes": 4544543,
+        "fraction_positions_repetees": 0.020918,
+        "kmer_le_plus_frequent": "GTAGGCCGGATAAGGC",
+        "occurrences_max": 60,
+        "positions_valides": 4641637
+      }
+    }
+  },
+  "sha256_entree": "6b195feda4c66140f6762742eb8b30c2652f02b45878b174f5b00ef85ecc95d7",
+  "source": "NC_000913.3 Escherichia coli str. K-12 substr. MG1655, complete genome"
+}

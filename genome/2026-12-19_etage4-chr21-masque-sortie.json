@@ -1,0 +1,155 @@
+{
+  "bases_masquees_repetitions_simples": 192224,
+  "graine": 29072025,
+  "instrument": "genome_compile_v4.py (etage 4B, k=12..16, masque tandem p=1..6)",
+  "lecture": "mesures contre modeles nuls; aucune conclusion sans seuil pose avant lecture",
+  "nul_markov_ordre1_masque": {
+    "bases_ambigues_ou_masquees": 6813588,
+    "bases_valides": 39896395,
+    "composition": {
+      "A": 11746306,
+      "C": 8162299,
+      "G": 8204681,
+      "T": 11783109
+    },
+    "gc": 0.410237,
+    "longueur": 46709983,
+    "spectres_k": {
+      "12": {
+        "distincts_observes": 10954304,
+        "fraction_positions_repetees": 0.724933,
+        "kmer_le_plus_frequent": "AAATTTTTTTTT",
+        "occurrences_max": 59,
+        "positions_valides": 39824157
+      },
+      "13": {
+        "distincts_observes": 23656364,
+        "fraction_positions_repetees": 0.405883,
+        "kmer_le_plus_frequent": "TTTCTTTTTTTTT",
+        "occurrences_max": 23,
+        "positions_valides": 39817657
+      },
+      "14": {
+        "distincts_observes": 33747920,
+        "fraction_positions_repetees": 0.1523,
+        "kmer_le_plus_frequent": "CAAAACAAAAAAAA",
+        "occurrences_max": 11,
+        "positions_valides": 39811163
+      },
+      "15": {
+        "distincts_observes": 37983720,
+        "fraction_positions_repetees": 0.045747,
+        "kmer_le_plus_frequent": "CAAAACAAAAAAAAT",
+        "occurrences_max": 7,
+        "positions_valides": 39804683
+      },
+      "16": {
+        "distincts_observes": 39295111,
+        "fraction_positions_repetees": 0.012641,
+        "kmer_le_plus_frequent": "CAGAAATTTTTCTTTT",
+        "occurrences_max": 6,
+        "positions_valides": 39798212
+      }
+    }
+  },
+  "nul_melange_masque": {
+    "bases_ambigues_ou_masquees": 6813588,
+    "bases_valides": 39896395,
+    "composition": {
+      "A": 11751415,
+      "C": 8159286,
+      "G": 8206200,
+      "T": 11779494
+    },
+    "gc": 0.4102,
+    "longueur": 46709983,
+    "spectres_k": {
+      "12": {
+        "distincts_observes": 13699435,
+        "fraction_positions_repetees": 0.656002,
+        "kmer_le_plus_frequent": "TTTTTTTTATTA",
+        "occurrences_max": 33,
+        "positions_valides": 39824157
+      },
+      "13": {
+        "distincts_observes": 27341683,
+        "fraction_positions_repetees": 0.313328,
+        "kmer_le_plus_frequent": "TATTTTTTTATTA",
+        "occurrences_max": 15,
+        "positions_valides": 39817657
+      },
+      "14": {
+        "distincts_observes": 35679654,
+        "fraction_positions_repetees": 0.103778,
+        "kmer_le_plus_frequent": "CTAATTAAATTAAA",
+        "occurrences_max": 9,
+        "positions_valides": 39811163
+      },
+      "15": {
+        "distincts_observes": 38651954,
+        "fraction_positions_repetees": 0.02896,
+        "kmer_le_plus_frequent": "TAATTACAATATAAA",
+        "occurrences_max": 6,
+        "positions_valides": 39804683
+      },
+      "16": {
+        "distincts_observes": 39494807,
+        "fraction_positions_repetees": 0.007624,
+        "kmer_le_plus_frequent": "AAATCTGTTAATTAAT",
+        "occurrences_max": 4,
+        "positions_valides": 39798212
+      }
+    }
+  },
+  "sequence_masquee": {
+    "bases_ambigues_ou_masquees": 6813588,
+    "bases_valides": 39896395,
+    "composition": {
+      "A": 11751415,
+      "C": 8159286,
+      "G": 8206200,
+      "T": 11779494
+    },
+    "gc": 0.4102,
+    "longueur": 46709983,
+    "spectres_k": {
+      "12": {
+        "distincts_observes": 9387510,
+        "fraction_positions_repetees": 0.764276,
+        "kmer_le_plus_frequent": "TTTTTTTTTTTT",
+        "occurrences_max": 10743,
+        "positions_valides": 39824157
+      },
+      "13": {
+        "distincts_observes": 18517781,
+        "fraction_positions_repetees": 0.534935,
+        "kmer_le_plus_frequent": "TTTTTTTTTTTTT",
+        "occurrences_max": 7776,
+        "positions_valides": 39817657
+      },
+      "14": {
+        "distincts_observes": 25832671,
+        "fraction_positions_repetees": 0.35112,
+        "kmer_le_plus_frequent": "TTTTTTTTTTTTTT",
+        "occurrences_max": 5438,
+        "positions_valides": 39811163
+      },
+      "15": {
+        "distincts_observes": 29673850,
+        "fraction_positions_repetees": 0.254514,
+        "kmer_le_plus_frequent": "TTTGAAACACTCTTT",
+        "occurrences_max": 4562,
+        "positions_valides": 39804683
+      },
+      "16": {
+        "distincts_observes": 31410054,
+        "fraction_positions_repetees": 0.210767,
+        "kmer_le_plus_frequent": "GACAGAAGCATTCTCA",
+        "occurrences_max": 3837,
+        "positions_valides": 39798212
+      }
+    }
+  },
+  "sha256_entree": "29a2f24271adf995c26c4d576de4e96eea4db544541254c885c139e9ebcc0770",
+  "source": "NC_000021.9 Homo sapiens chromosome 21, GRCh38.p14 Primary Assembly"
+}
