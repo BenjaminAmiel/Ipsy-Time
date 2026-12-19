@@ -1,0 +1,169 @@
+{
+  "graine": 29072025,
+  "instrument": "genome_compile_v2.py (etage 2, k=12..16)",
+  "lecture": "mesures contre modeles nuls; aucune conclusion sans seuil pose avant lecture",
+  "nul_markov_ordre1": {
+    "bases_ambigues": 0,
+    "bases_valides": 4641652,
+    "composition": {
+      "A": 1141848,
+      "C": 1180003,
+      "G": 1177714,
+      "T": 1142087
+    },
+    "gc": 0.507948,
+    "longueur": 4641652,
+    "spectres_k": {
+      "12": {
+        "distincts_attendus_uniforme_approx": 4054889.88,
+        "distincts_observes": 3910911,
+        "fraction_positions_repetees": 0.157429,
+        "kmer_le_plus_frequent": "AAGCAAAAAAGC",
+        "occurrences_max": 8,
+        "positions_valides": 4641641
+      },
+      "13": {
+        "distincts_attendus_uniforme_approx": 4484756.32,
+        "distincts_observes": 4433102,
+        "fraction_positions_repetees": 0.044928,
+        "kmer_le_plus_frequent": "ACAATGCGCAATG",
+        "occurrences_max": 5,
+        "positions_valides": 4641640
+      },
+      "14": {
+        "distincts_attendus_uniforme_approx": 4601738.97,
+        "distincts_observes": 4586831,
+        "fraction_positions_repetees": 0.011808,
+        "kmer_le_plus_frequent": "ATTGCGCCAAATTG",
+        "occurrences_max": 4,
+        "positions_valides": 4641639
+      },
+      "15": {
+        "distincts_attendus_uniforme_approx": 4631619.86,
+        "distincts_observes": 4627465,
+        "fraction_positions_repetees": 0.003053,
+        "kmer_le_plus_frequent": "AAATCAAAAATTAAT",
+        "occurrences_max": 3,
+        "positions_valides": 4641638
+      },
+      "16": {
+        "distincts_attendus_uniforme_approx": 4639129.76,
+        "distincts_observes": 4638042,
+        "fraction_positions_repetees": 0.000775,
+        "kmer_le_plus_frequent": "AACAACGGCGCTCTGC",
+        "occurrences_max": 3,
+        "positions_valides": 4641637
+      }
+    }
+  },
+  "nul_melange_composition": {
+    "bases_ambigues": 0,
+    "bases_valides": 4641652,
+    "composition": {
+      "A": 1142742,
+      "C": 1180091,
+      "G": 1177437,
+      "T": 1141382
+    },
+    "gc": 0.507907,
+    "longueur": 4641652,
+    "spectres_k": {
+      "12": {
+        "distincts_attendus_uniforme_approx": 4054889.88,
+        "distincts_observes": 4054982,
+        "fraction_positions_repetees": 0.12639,
+        "kmer_le_plus_frequent": "GCATTGCGAGCC",
+        "occurrences_max": 6,
+        "positions_valides": 4641641
+      },
+      "13": {
+        "distincts_attendus_uniforme_approx": 4484756.32,
+        "distincts_observes": 4485228,
+        "fraction_positions_repetees": 0.033698,
+        "kmer_le_plus_frequent": "AACCCCACAGCTG",
+        "occurrences_max": 4,
+        "positions_valides": 4641640
+      },
+      "14": {
+        "distincts_attendus_uniforme_approx": 4601738.97,
+        "distincts_observes": 4602157,
+        "fraction_positions_repetees": 0.008506,
+        "kmer_le_plus_frequent": "AAACCAGTGATTAG",
+        "occurrences_max": 3,
+        "positions_valides": 4641639
+      },
+      "15": {
+        "distincts_attendus_uniforme_approx": 4631619.86,
+        "distincts_observes": 4631912,
+        "fraction_positions_repetees": 0.002095,
+        "kmer_le_plus_frequent": "CAACGAGCCTCCGTC",
+        "occurrences_max": 3,
+        "positions_valides": 4641638
+      },
+      "16": {
+        "distincts_attendus_uniforme_approx": 4639129.76,
+        "distincts_observes": 4639216,
+        "fraction_positions_repetees": 0.000522,
+        "kmer_le_plus_frequent": "AAAAAAGTAACGGTGT",
+        "occurrences_max": 2,
+        "positions_valides": 4641637
+      }
+    }
+  },
+  "sequence": {
+    "bases_ambigues": 0,
+    "bases_valides": 4641652,
+    "composition": {
+      "A": 1142742,
+      "C": 1180091,
+      "G": 1177437,
+      "T": 1141382
+    },
+    "gc": 0.507907,
+    "longueur": 4641652,
+    "spectres_k": {
+      "12": {
+        "distincts_attendus_uniforme_approx": 4054889.88,
+        "distincts_observes": 3478960,
+        "fraction_positions_repetees": 0.250489,
+        "kmer_le_plus_frequent": "ACGCCGCATCCG",
+        "occurrences_max": 94,
+        "positions_valides": 4641641
+      },
+      "13": {
+        "distincts_attendus_uniforme_approx": 4484756.32,
+        "distincts_observes": 4170362,
+        "fraction_positions_repetees": 0.101533,
+        "kmer_le_plus_frequent": "GCCGCATCCGGCA",
+        "occurrences_max": 86,
+        "positions_valides": 4641640
+      },
+      "14": {
+        "distincts_attendus_uniforme_approx": 4601738.97,
+        "distincts_observes": 4432224,
+        "fraction_positions_repetees": 0.045117,
+        "kmer_le_plus_frequent": "CTTATCAGGCCTAC",
+        "occurrences_max": 83,
+        "positions_valides": 4641639
+      },
+      "15": {
+        "distincts_attendus_uniforme_approx": 4631619.86,
+        "distincts_observes": 4517652,
+        "fraction_positions_repetees": 0.026712,
+        "kmer_le_plus_frequent": "ACGCCGCATCCGGCA",
+        "occurrences_max": 71,
+        "positions_valides": 4641638
+      },
+      "16": {
+        "distincts_attendus_uniforme_approx": 4639129.76,
+        "distincts_observes": 4544543,
+        "fraction_positions_repetees": 0.020918,
+        "kmer_le_plus_frequent": "GTAGGCCGGATAAGGC",
+        "occurrences_max": 60,
+        "positions_valides": 4641637
+      }
+    }
+  },
+  "sha256_entree": "6b195feda4c66140f6762742eb8b30c2652f02b45878b174f5b00ef85ecc95d7",
+  "source": "NC_000913.3 Escherichia coli str. K-12 substr. MG1655, complete genome"
+}
