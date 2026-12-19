@@ -1,0 +1,256 @@
+{
+  "bases_valides": 40088619,
+  "echelles": {
+    "12": {
+      "f_10": {
+        "facteur": 10,
+        "fraction_bases_valides_masquees": 0.256899,
+        "kmers_masques": 130159,
+        "nul_markov_ordre1_masque": {
+          "distincts_observes": 9659324,
+          "fraction_positions_repetees": 0.641691,
+          "positions_valides": 26958090
+        },
+        "nul_melange_masque": {
+          "distincts_observes": 11920496,
+          "fraction_positions_repetees": 0.557814,
+          "positions_valides": 26958090
+        },
+        "reel_masque": {
+          "distincts_observes": 8319399,
+          "fraction_positions_repetees": 0.691395,
+          "positions_valides": 26958090
+        },
+        "verdict_contre_nul_markov_ordre1": "non-operant-plafond",
+        "verdict_contre_nul_melange": "non-operant-plafond"
+      },
+      "f_20": {
+        "facteur": 20,
+        "fraction_bases_valides_masquees": 0.194636,
+        "kmers_masques": 70819,
+        "reel_masque": {
+          "distincts_observes": 8775599,
+          "fraction_positions_repetees": 0.711518,
+          "positions_valides": 30419970
+        }
+      },
+      "f_5": {
+        "facteur": 5,
+        "fraction_bases_valides_masquees": 0.391621,
+        "kmers_masques": 328028,
+        "reel_masque": {
+          "distincts_observes": 7080901,
+          "fraction_positions_repetees": 0.637993,
+          "positions_valides": 19560117
+        }
+      },
+      "sans_masque": {
+        "distincts_observes": 9391082,
+        "fraction_positions_repetees": 0.765739,
+        "positions_valides": 40088058
+      }
+    },
+    "13": {
+      "f_10": {
+        "facteur": 10,
+        "fraction_bases_valides_masquees": 0.353897,
+        "kmers_masques": 489089,
+        "nul_markov_ordre1_masque": {
+          "distincts_observes": 15900622,
+          "fraction_positions_repetees": 0.273099,
+          "positions_valides": 21874549
+        },
+        "nul_melange_masque": {
+          "distincts_observes": 17501343,
+          "fraction_positions_repetees": 0.199922,
+          "positions_valides": 21874549
+        },
+        "reel_masque": {
+          "distincts_observes": 13638023,
+          "fraction_positions_repetees": 0.376535,
+          "positions_valides": 21874549
+        },
+        "verdict_contre_nul_markov_ordre1": "non-operant-plafond",
+        "verdict_contre_nul_melange": "non-operant-plafond"
+      },
+      "f_20": {
+        "facteur": 20,
+        "fraction_bases_valides_masquees": 0.253079,
+        "kmers_masques": 209805,
+        "reel_masque": {
+          "distincts_observes": 16086828,
+          "fraction_positions_repetees": 0.414162,
+          "positions_valides": 27459503
+        }
+      },
+      "f_5": {
+        "facteur": 5,
+        "fraction_bases_valides_masquees": 0.562128,
+        "kmers_masques": 981471,
+        "reel_masque": {
+          "distincts_observes": 8478059,
+          "fraction_positions_repetees": 0.255564,
+          "positions_valides": 11388568
+        }
+      },
+      "sans_masque": {
+        "distincts_observes": 18532243,
+        "fraction_positions_repetees": 0.537711,
+        "positions_valides": 40088007
+      }
+    },
+    "14": {
+      "f_10": {
+        "facteur": 10,
+        "fraction_bases_valides_masquees": 0.553368,
+        "kmers_masques": 1419698,
+        "nul_markov_ordre1_masque": {
+          "distincts_observes": 11222041,
+          "fraction_positions_repetees": 0.051324,
+          "positions_valides": 11829164
+        },
+        "nul_melange_masque": {
+          "distincts_observes": 11433441,
+          "fraction_positions_repetees": 0.033453,
+          "positions_valides": 11829164
+        },
+        "reel_masque": {
+          "distincts_observes": 10599771,
+          "fraction_positions_repetees": 0.103929,
+          "positions_valides": 11829164
+        },
+        "verdict_contre_nul_markov_ordre1": "non-operant-plafond",
+        "verdict_contre_nul_melange": "non-operant-plafond"
+      },
+      "f_20": {
+        "facteur": 20,
+        "fraction_bases_valides_masquees": 0.339139,
+        "kmers_masques": 589093,
+        "reel_masque": {
+          "distincts_observes": 19063481,
+          "fraction_positions_repetees": 0.166852,
+          "positions_valides": 22881271
+        }
+      },
+      "f_5": {
+        "facteur": 5,
+        "fraction_bases_valides_masquees": 0.851802,
+        "kmers_masques": 3307744,
+        "reel_masque": {
+          "distincts_observes": 1584931,
+          "fraction_positions_repetees": 0.012915,
+          "positions_valides": 1605668
+        }
+      },
+      "sans_masque": {
+        "distincts_observes": 25866161,
+        "fraction_positions_repetees": 0.354765,
+        "positions_valides": 40087956
+      }
+    },
+    "15": {
+      "f_10": {
+        "facteur": 10,
+        "fraction_bases_valides_masquees": 0.717811,
+        "kmers_masques": 2795027,
+        "nul_markov_ordre1_masque": {
+          "distincts_observes": 5104682,
+          "fraction_positions_repetees": 0.006274,
+          "positions_valides": 5136910
+        },
+        "nul_melange_masque": {
+          "distincts_observes": 5116957,
+          "fraction_positions_repetees": 0.003884,
+          "positions_valides": 5136910
+        },
+        "reel_masque": {
+          "distincts_observes": 5129743,
+          "fraction_positions_repetees": 0.001395,
+          "positions_valides": 5136910
+        },
+        "verdict_contre_nul_markov_ordre1": "non-operant-plafond",
+        "verdict_contre_nul_melange": "non-operant-plafond"
+      },
+      "f_20": {
+        "facteur": 20,
+        "fraction_bases_valides_masquees": 0.559782,
+        "kmers_masques": 1883274,
+        "reel_masque": {
+          "distincts_observes": 11095610,
+          "fraction_positions_repetees": 0.026147,
+          "positions_valides": 11393519
+        }
+      },
+      "f_5": {
+        "facteur": 5,
+        "fraction_bases_valides_masquees": 0.752953,
+        "kmers_masques": 3241603,
+        "reel_masque": {
+          "distincts_observes": 4218847,
+          "fraction_positions_repetees": 3e-06,
+          "positions_valides": 4218859
+        }
+      },
+      "sans_masque": {
+        "distincts_observes": 29727458,
+        "fraction_positions_repetees": 0.258443,
+        "positions_valides": 40087905
+      }
+    },
+    "16": {
+      "f_10": {
+        "facteur": 10,
+        "fraction_bases_valides_masquees": 0.543219,
+        "kmers_masques": 2312423,
+        "nul_markov_ordre1_masque": {
+          "distincts_observes": 12412425,
+          "fraction_positions_repetees": 0.004067,
+          "positions_valides": 12463115
+        },
+        "nul_melange_masque": {
+          "distincts_observes": 12432943,
+          "fraction_positions_repetees": 0.002421,
+          "positions_valides": 12463115
+        },
+        "reel_masque": {
+          "distincts_observes": 12463103,
+          "fraction_positions_repetees": 1e-06,
+          "positions_valides": 12463115
+        },
+        "verdict_contre_nul_markov_ordre1": "non-operant-plafond",
+        "verdict_contre_nul_melange": "non-operant-plafond"
+      },
+      "f_20": {
+        "facteur": 20,
+        "fraction_bases_valides_masquees": 0.534798,
+        "kmers_masques": 2221641,
+        "reel_masque": {
+          "distincts_observes": 12796123,
+          "fraction_positions_repetees": 0.000137,
+          "positions_valides": 12797881
+        }
+      },
+      "f_5": {
+        "facteur": 5,
+        "fraction_bases_valides_masquees": 0.5435,
+        "kmers_masques": 2320615,
+        "reel_masque": {
+          "distincts_observes": 12453639,
+          "fraction_positions_repetees": 0.0,
+          "positions_valides": 12453639
+        }
+      },
+      "sans_masque": {
+        "distincts_observes": 31481800,
+        "fraction_positions_repetees": 0.21468,
+        "positions_valides": 40087854
+      }
+    }
+  },
+  "graine": 29072025,
+  "instrument": "genome_masque_disperse.py (f=10, plancher max(10E,1), plafond 0.25, k=12..16)",
+  "lecture": "mesures contre modeles nuls; verdicts au seuil pose avant mesures",
+  "longueur": 46709983,
+  "sha256_entree": "29a2f24271adf995c26c4d576de4e96eea4db544541254c885c139e9ebcc0770",
+  "source": "NC_000021.9 Homo sapiens chromosome 21, GRCh38.p14 Primary Assembly"
+}

@@ -1,0 +1,257 @@
+{
+  "distances_conditionnelles_gt_1000": {
+    "12": {
+      "nul_blocs_100": {
+        "fraction_conditionnelle_1000_10000": 0.0063,
+        "mediane_conditionnelle": 1024894.0,
+        "moyenne_log10_conditionnelle": 5.898569,
+        "paires_conditionnelles_gt_1000": 1121667
+      },
+      "nul_blocs_1000": {
+        "fraction_conditionnelle_1000_10000": 0.006203,
+        "mediane_conditionnelle": 1020513.0,
+        "moyenne_log10_conditionnelle": 5.895243,
+        "paires_conditionnelles_gt_1000": 1149418
+      },
+      "sequence": {
+        "fraction_conditionnelle_1000_10000": 0.008602,
+        "mediane_conditionnelle": 998464.0,
+        "moyenne_log10_conditionnelle": 5.876259,
+        "paires_conditionnelles_gt_1000": 1151417
+      }
+    },
+    "13": {
+      "nul_blocs_100": {
+        "fraction_conditionnelle_1000_10000": 0.006248,
+        "mediane_conditionnelle": 1113100.0,
+        "moyenne_log10_conditionnelle": 5.92858,
+        "paires_conditionnelles_gt_1000": 440136
+      },
+      "nul_blocs_1000": {
+        "fraction_conditionnelle_1000_10000": 0.005602,
+        "mediane_conditionnelle": 1115462.5,
+        "moyenne_log10_conditionnelle": 5.927013,
+        "paires_conditionnelles_gt_1000": 460222
+      },
+      "sequence": {
+        "fraction_conditionnelle_1000_10000": 0.010425,
+        "mediane_conditionnelle": 1083206.0,
+        "moyenne_log10_conditionnelle": 5.890333,
+        "paires_conditionnelles_gt_1000": 461287
+      }
+    },
+    "14": {
+      "nul_blocs_100": {
+        "fraction_conditionnelle_1000_10000": 0.007945,
+        "mediane_conditionnelle": 1021967.5,
+        "moyenne_log10_conditionnelle": 5.886796,
+        "paires_conditionnelles_gt_1000": 186542
+      },
+      "nul_blocs_1000": {
+        "fraction_conditionnelle_1000_10000": 0.006258,
+        "mediane_conditionnelle": 1046266.0,
+        "moyenne_log10_conditionnelle": 5.889979,
+        "paires_conditionnelles_gt_1000": 199736
+      },
+      "sequence": {
+        "fraction_conditionnelle_1000_10000": 0.015754,
+        "mediane_conditionnelle": 960018.5,
+        "moyenne_log10_conditionnelle": 5.811092,
+        "paires_conditionnelles_gt_1000": 200078
+      }
+    },
+    "15": {
+      "nul_blocs_100": {
+        "fraction_conditionnelle_1000_10000": 0.009877,
+        "mediane_conditionnelle": 867480.0,
+        "moyenne_log10_conditionnelle": 5.816137,
+        "paires_conditionnelles_gt_1000": 104688
+      },
+      "nul_blocs_1000": {
+        "fraction_conditionnelle_1000_10000": 0.007231,
+        "mediane_conditionnelle": 919546.0,
+        "moyenne_log10_conditionnelle": 5.821832,
+        "paires_conditionnelles_gt_1000": 115059
+      },
+      "sequence": {
+        "fraction_conditionnelle_1000_10000": 0.022226,
+        "mediane_conditionnelle": 702536.0,
+        "moyenne_log10_conditionnelle": 5.689678,
+        "paires_conditionnelles_gt_1000": 115092
+      }
+    },
+    "16": {
+      "nul_blocs_100": {
+        "fraction_conditionnelle_1000_10000": 0.01089,
+        "mediane_conditionnelle": 772338.0,
+        "moyenne_log10_conditionnelle": 5.772124,
+        "paires_conditionnelles_gt_1000": 78698
+      },
+      "nul_blocs_1000": {
+        "fraction_conditionnelle_1000_10000": 0.007441,
+        "mediane_conditionnelle": 805598.0,
+        "moyenne_log10_conditionnelle": 5.777203,
+        "paires_conditionnelles_gt_1000": 88562
+      },
+      "sequence": {
+        "fraction_conditionnelle_1000_10000": 0.025982,
+        "mediane_conditionnelle": 680152.5,
+        "moyenne_log10_conditionnelle": 5.607678,
+        "paires_conditionnelles_gt_1000": 88562
+      }
+    }
+  },
+  "graine": 29072025,
+  "instrument": "genome_compile_v6.py (etage 6 epreuve 1, arrangement conditionnel >1000, k=12..16)",
+  "lecture": "mesures contre modeles nuls au seuil pose avant lecture; mesurer n'est pas prouver",
+  "seuils": {
+    "fraction_1000_10000_rapport_min": 2.0,
+    "fraction_ecart_absolu_min": 0.005,
+    "mediane_conditionnelle_reduction_min": 0.15,
+    "moyenne_log10_conditionnelle_ecart_min": 0.15
+  },
+  "sha256_entree": "6b195feda4c66140f6762742eb8b30c2652f02b45878b174f5b00ef85ecc95d7",
+  "source": "NC_000913.3 Escherichia coli str. K-12 substr. MG1655, complete genome",
+  "verdicts_critere_conjoint": {
+    "12": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "fraction_ecart_absolu": false,
+          "fraction_rapport": false,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_ecart_absolu": 0.002303,
+        "fraction_rapport": 1.365564,
+        "mediane_reduction_relative": 0.025788,
+        "moyenne_log10_ecart": 0.02231,
+        "tenu": false
+      },
+      "contre_nul_blocs_1000": {
+        "branches": {
+          "fraction_ecart_absolu": false,
+          "fraction_rapport": false,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_ecart_absolu": 0.002399,
+        "fraction_rapport": 1.386789,
+        "mediane_reduction_relative": 0.021606,
+        "moyenne_log10_ecart": 0.018984,
+        "tenu": false
+      }
+    },
+    "13": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "fraction_ecart_absolu": false,
+          "fraction_rapport": false,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_ecart_absolu": 0.004177,
+        "fraction_rapport": 1.668544,
+        "mediane_reduction_relative": 0.026857,
+        "moyenne_log10_ecart": 0.038247,
+        "tenu": false
+      },
+      "contre_nul_blocs_1000": {
+        "branches": {
+          "fraction_ecart_absolu": false,
+          "fraction_rapport": false,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_ecart_absolu": 0.004824,
+        "fraction_rapport": 1.861093,
+        "mediane_reduction_relative": 0.028918,
+        "moyenne_log10_ecart": 0.03668,
+        "tenu": false
+      }
+    },
+    "14": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "fraction_ecart_absolu": true,
+          "fraction_rapport": false,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_ecart_absolu": 0.007809,
+        "fraction_rapport": 1.982966,
+        "mediane_reduction_relative": 0.060617,
+        "moyenne_log10_ecart": 0.075704,
+        "tenu": false
+      },
+      "contre_nul_blocs_1000": {
+        "branches": {
+          "fraction_ecart_absolu": true,
+          "fraction_rapport": true,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_ecart_absolu": 0.009496,
+        "fraction_rapport": 2.51729,
+        "mediane_reduction_relative": 0.082434,
+        "moyenne_log10_ecart": 0.078887,
+        "tenu": false
+      }
+    },
+    "15": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "fraction_ecart_absolu": true,
+          "fraction_rapport": true,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_ecart_absolu": 0.012349,
+        "fraction_rapport": 2.250255,
+        "mediane_reduction_relative": 0.190142,
+        "moyenne_log10_ecart": 0.126458,
+        "tenu": false
+      },
+      "contre_nul_blocs_1000": {
+        "branches": {
+          "fraction_ecart_absolu": true,
+          "fraction_rapport": true,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_ecart_absolu": 0.014995,
+        "fraction_rapport": 3.073638,
+        "mediane_reduction_relative": 0.235997,
+        "moyenne_log10_ecart": 0.132154,
+        "tenu": false
+      }
+    },
+    "16": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "fraction_ecart_absolu": true,
+          "fraction_rapport": true,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_ecart_absolu": 0.015092,
+        "fraction_rapport": 2.385899,
+        "mediane_reduction_relative": 0.119359,
+        "moyenne_log10_ecart": 0.164446,
+        "tenu": false
+      },
+      "contre_nul_blocs_1000": {
+        "branches": {
+          "fraction_ecart_absolu": true,
+          "fraction_rapport": true,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_ecart_absolu": 0.018541,
+        "fraction_rapport": 3.491654,
+        "mediane_reduction_relative": 0.155717,
+        "moyenne_log10_ecart": 0.169525,
+        "tenu": true
+      }
+    }
+  }
+}

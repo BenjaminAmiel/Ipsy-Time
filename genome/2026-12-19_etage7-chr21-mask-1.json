@@ -1,0 +1,314 @@
+{
+  "bases_ambigues": 6621364,
+  "bases_valides": 40088619,
+  "distances_repetition": {
+    "14": {
+      "nul_blocs_100_valides": {
+        "fraction_distance_le_100": 0.003996,
+        "fraction_distance_le_1000": 0.004128,
+        "mediane": 9349573.0,
+        "moyenne_log10": 6.83832,
+        "paires_consecutives": 4556330
+      },
+      "nul_melange": {
+        "fraction_distance_le_100": 6e-06,
+        "fraction_distance_le_1000": 6e-05,
+        "mediane": 10870596.0,
+        "moyenne_log10": 6.920113,
+        "paires_consecutives": 2019287
+      },
+      "sequence_masquee": {
+        "fraction_distance_le_100": 0.008857,
+        "fraction_distance_le_1000": 0.013707,
+        "mediane": 6865051.0,
+        "moyenne_log10": 6.606842,
+        "paires_consecutives": 5000580
+      }
+    },
+    "15": {
+      "nul_blocs_100_valides": {
+        "fraction_distance_le_100": 0.007593,
+        "fraction_distance_le_1000": 0.007732,
+        "mediane": 9360746.0,
+        "moyenne_log10": 6.821043,
+        "paires_consecutives": 2671464
+      },
+      "nul_melange": {
+        "fraction_distance_le_100": 3e-06,
+        "fraction_distance_le_1000": 7e-05,
+        "mediane": 11226285.0,
+        "moyenne_log10": 6.93427,
+        "paires_consecutives": 689403
+      },
+      "sequence_masquee": {
+        "fraction_distance_le_100": 0.015867,
+        "fraction_distance_le_1000": 0.025338,
+        "mediane": 6272617.5,
+        "moyenne_log10": 6.451788,
+        "paires_consecutives": 3092342
+      }
+    },
+    "16": {
+      "nul_blocs_100_valides": {
+        "fraction_distance_le_100": 0.011526,
+        "fraction_distance_le_1000": 0.011663,
+        "mediane": 9073730.0,
+        "moyenne_log10": 6.789278,
+        "paires_consecutives": 1716680
+      },
+      "nul_melange": {
+        "fraction_distance_le_100": 1.5e-05,
+        "fraction_distance_le_1000": 6.6e-05,
+        "mediane": 11389757.0,
+        "moyenne_log10": 6.941239,
+        "paires_consecutives": 198157
+      },
+      "sequence_masquee": {
+        "fraction_distance_le_100": 0.024269,
+        "fraction_distance_le_1000": 0.038826,
+        "mediane": 4086454.0,
+        "moyenne_log10": 6.264061,
+        "paires_consecutives": 2127683
+      }
+    }
+  },
+  "graine": 29072025,
+  "instrument": "genome_compile_v7.py (etage 7 epreuve 1, chr21 masquage disperse occurrence>10, spectre et arrangement k=14..16)",
+  "lecture": "mesures contre modeles nuls au seuil pose avant lecture; mesurer n'est pas prouver",
+  "longueur": 46709983,
+  "masques": {
+    "14": {
+      "bases_masquees": 9988916,
+      "bases_valides_restantes": 30099703,
+      "fraction_bases_valides_masquees": 0.249171,
+      "kmeres_au_dessus_du_seuil": 118501,
+      "seuil_occurrence": 10
+    },
+    "15": {
+      "bases_masquees": 8430688,
+      "bases_valides_restantes": 31657931,
+      "fraction_bases_valides_masquees": 0.210301,
+      "kmeres_au_dessus_du_seuil": 100055,
+      "seuil_occurrence": 10
+    },
+    "16": {
+      "bases_masquees": 7724803,
+      "bases_valides_restantes": 32363816,
+      "fraction_bases_valides_masquees": 0.192693,
+      "kmeres_au_dessus_du_seuil": 92206,
+      "seuil_occurrence": 10
+    }
+  },
+  "sha256_entree": "29a2f24271adf995c26c4d576de4e96eea4db544541254c885c139e9ebcc0770",
+  "source": "NC_000021.9 Homo sapiens chromosome 21, GRCh38.p14 Primary Assembly",
+  "spectres": {
+    "14": {
+      "nul_blocs_100_valides": {
+        "distincts_observes": 23171162,
+        "fraction_positions_repetees": 0.164325,
+        "occurrences_max": 11,
+        "positions_valides": 27727492
+      },
+      "nul_melange": {
+        "distincts_observes": 25708205,
+        "fraction_positions_repetees": 0.072826,
+        "occurrences_max": 8,
+        "positions_valides": 27727492
+      },
+      "sequence_masquee": {
+        "distincts_observes": 22726912,
+        "fraction_positions_repetees": 0.180347,
+        "occurrences_max": 10,
+        "positions_valides": 27727492
+      }
+    },
+    "15": {
+      "nul_blocs_100_valides": {
+        "distincts_observes": 27350736,
+        "fraction_positions_repetees": 0.088983,
+        "occurrences_max": 10,
+        "positions_valides": 30022200
+      },
+      "nul_melange": {
+        "distincts_observes": 29332797,
+        "fraction_positions_repetees": 0.022963,
+        "occurrences_max": 6,
+        "positions_valides": 30022200
+      },
+      "sequence_masquee": {
+        "distincts_observes": 26929858,
+        "fraction_positions_repetees": 0.103002,
+        "occurrences_max": 10,
+        "positions_valides": 30022200
+      }
+    },
+    "16": {
+      "nul_blocs_100_valides": {
+        "distincts_observes": 29238886,
+        "fraction_positions_repetees": 0.055456,
+        "occurrences_max": 10,
+        "positions_valides": 30955566
+      },
+      "nul_melange": {
+        "distincts_observes": 30757409,
+        "fraction_positions_repetees": 0.006401,
+        "occurrences_max": 4,
+        "positions_valides": 30955566
+      },
+      "sequence_masquee": {
+        "distincts_observes": 28827883,
+        "fraction_positions_repetees": 0.068733,
+        "occurrences_max": 10,
+        "positions_valides": 30955566
+      }
+    }
+  },
+  "verdicts_arrangement": {
+    "14": {
+      "contre_nul_blocs_100_valides": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": false,
+          "fraction_le_1000_rapport": false,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_le_1000_ecart_absolu": 0.009578,
+        "fraction_le_1000_rapport": 3.320189,
+        "mediane_reduction_relative": 0.265736,
+        "moyenne_log10_ecart": 0.231478,
+        "tenu": false
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": false,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_le_1000_ecart_absolu": 0.013646,
+        "fraction_le_1000_rapport": 226.868715,
+        "mediane_reduction_relative": 0.368475,
+        "moyenne_log10_ecart": 0.31327,
+        "tenu": false
+      }
+    },
+    "15": {
+      "contre_nul_blocs_100_valides": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": false,
+          "fraction_le_1000_rapport": false,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_le_1000_ecart_absolu": 0.017606,
+        "fraction_le_1000_rapport": 3.277119,
+        "mediane_reduction_relative": 0.329902,
+        "moyenne_log10_ecart": 0.369255,
+        "tenu": false
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_le_1000_ecart_absolu": 0.025268,
+        "fraction_le_1000_rapport": 363.915071,
+        "mediane_reduction_relative": 0.441256,
+        "moyenne_log10_ecart": 0.482482,
+        "tenu": true
+      }
+    },
+    "16": {
+      "contre_nul_blocs_100_valides": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": false,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_le_1000_ecart_absolu": 0.027163,
+        "fraction_le_1000_rapport": 3.329078,
+        "mediane_reduction_relative": 0.549639,
+        "moyenne_log10_ecart": 0.525217,
+        "tenu": false
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_le_1000_ecart_absolu": 0.03876,
+        "fraction_le_1000_rapport": 591.815735,
+        "mediane_reduction_relative": 0.641217,
+        "moyenne_log10_ecart": 0.677178,
+        "tenu": true
+      }
+    }
+  },
+  "verdicts_spectre": {
+    "14": {
+      "contre_nul_blocs_100_valides": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.019173,
+        "repetees_ecart_absolu": 0.016022,
+        "tenu": true
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.115967,
+        "repetees_ecart_absolu": 0.107521,
+        "tenu": true
+      }
+    },
+    "15": {
+      "contre_nul_blocs_100_valides": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.015388,
+        "repetees_ecart_absolu": 0.014019,
+        "tenu": true
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.08192,
+        "repetees_ecart_absolu": 0.080039,
+        "tenu": true
+      }
+    },
+    "16": {
+      "contre_nul_blocs_100_valides": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.014057,
+        "repetees_ecart_absolu": 0.013277,
+        "tenu": true
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.062734,
+        "repetees_ecart_absolu": 0.062332,
+        "tenu": true
+      }
+    }
+  }
+}

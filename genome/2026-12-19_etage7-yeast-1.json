@@ -1,0 +1,445 @@
+{
+  "chromosomes": [
+    {
+      "bases_valides": 230218,
+      "longueur": 230218,
+      "nom": "NC_001133.9 Saccharomyces cerevisiae S288C chromosome I, complete sequence"
+    },
+    {
+      "bases_valides": 813184,
+      "longueur": 813184,
+      "nom": "NC_001134.8 Saccharomyces cerevisiae S288C chromosome II, complete sequence"
+    },
+    {
+      "bases_valides": 316620,
+      "longueur": 316620,
+      "nom": "NC_001135.5 Saccharomyces cerevisiae S288C chromosome III, complete sequence"
+    },
+    {
+      "bases_valides": 1531933,
+      "longueur": 1531933,
+      "nom": "NC_001136.10 Saccharomyces cerevisiae S288C chromosome IV, complete sequence"
+    },
+    {
+      "bases_valides": 576874,
+      "longueur": 576874,
+      "nom": "NC_001137.3 Saccharomyces cerevisiae S288C chromosome V, complete sequence"
+    },
+    {
+      "bases_valides": 270161,
+      "longueur": 270161,
+      "nom": "NC_001138.5 Saccharomyces cerevisiae S288C chromosome VI, complete sequence"
+    },
+    {
+      "bases_valides": 1090940,
+      "longueur": 1090940,
+      "nom": "NC_001139.9 Saccharomyces cerevisiae S288C chromosome VII, complete sequence"
+    },
+    {
+      "bases_valides": 562643,
+      "longueur": 562643,
+      "nom": "NC_001140.6 Saccharomyces cerevisiae S288C chromosome VIII, complete sequence"
+    },
+    {
+      "bases_valides": 439888,
+      "longueur": 439888,
+      "nom": "NC_001141.2 Saccharomyces cerevisiae S288C chromosome IX, complete sequence"
+    },
+    {
+      "bases_valides": 745751,
+      "longueur": 745751,
+      "nom": "NC_001142.9 Saccharomyces cerevisiae S288C chromosome X, complete sequence"
+    },
+    {
+      "bases_valides": 666816,
+      "longueur": 666816,
+      "nom": "NC_001143.9 Saccharomyces cerevisiae S288C chromosome XI, complete sequence"
+    },
+    {
+      "bases_valides": 1078177,
+      "longueur": 1078177,
+      "nom": "NC_001144.5 Saccharomyces cerevisiae S288C chromosome XII, complete sequence"
+    },
+    {
+      "bases_valides": 924431,
+      "longueur": 924431,
+      "nom": "NC_001145.3 Saccharomyces cerevisiae S288C chromosome XIII, complete sequence"
+    },
+    {
+      "bases_valides": 784333,
+      "longueur": 784333,
+      "nom": "NC_001146.8 Saccharomyces cerevisiae S288C chromosome XIV, complete sequence"
+    },
+    {
+      "bases_valides": 1091291,
+      "longueur": 1091291,
+      "nom": "NC_001147.6 Saccharomyces cerevisiae S288C chromosome XV, complete sequence"
+    },
+    {
+      "bases_valides": 948066,
+      "longueur": 948066,
+      "nom": "NC_001148.4 Saccharomyces cerevisiae S288C chromosome XVI, complete sequence"
+    },
+    {
+      "bases_valides": 85779,
+      "longueur": 85779,
+      "nom": "NC_001224.1 Saccharomyces cerevisiae S288c mitochondrion, complete genome"
+    }
+  ],
+  "distances_k16": {
+    "nul_blocs_100": {
+      "fraction_distance_le_100": 0.059095,
+      "fraction_distance_le_1000": 0.065451,
+      "mediane": 179290.0,
+      "moyenne_log10": 4.896163,
+      "paires_consecutives": 166612
+    },
+    "nul_markov_ordre1": {
+      "fraction_distance_le_100": 0.000998,
+      "fraction_distance_le_1000": 0.006185,
+      "mediane": 173311.0,
+      "moyenne_log10": 5.085698,
+      "paires_consecutives": 5012
+    },
+    "nul_melange": {
+      "fraction_distance_le_100": 0.0003,
+      "fraction_distance_le_1000": 0.003896,
+      "mediane": 253723.0,
+      "moyenne_log10": 5.249533,
+      "paires_consecutives": 3337
+    },
+    "sequence": {
+      "fraction_distance_le_100": 0.081854,
+      "fraction_distance_le_1000": 0.146034,
+      "mediane": 12167.0,
+      "moyenne_log10": 4.118156,
+      "paires_consecutives": 211766
+    }
+  },
+  "graine": 29072025,
+  "instrument": "genome_compile_v7.py (etage 7 epreuve 3, levure S288C, spectre k=12..16, arrangement k=16, chromosomes separes)",
+  "lecture": "mesures contre modeles nuls au seuil pose avant lecture; mesurer n'est pas prouver",
+  "longueur_totale": 12157105,
+  "sha256_entree": "fe42735d3e6242f8c40b457a232940e34ef15eb4502717e54a34ed118face4c1",
+  "source": "Saccharomyces cerevisiae S288C, assemblage R64, GCF_000146045.2_R64_genomic.fna, NCBI FTP, recupere le 2026-12-19 vers 16h20 UTC",
+  "spectres": {
+    "12": {
+      "nul_blocs_100": {
+        "distincts_observes": 6661985,
+        "fraction_positions_repetees": 0.452,
+        "occurrences_max": 2014,
+        "positions_valides": 12156918
+      },
+      "nul_markov_ordre1": {
+        "distincts_observes": 7083035,
+        "fraction_positions_repetees": 0.417366,
+        "occurrences_max": 53,
+        "positions_valides": 12156918
+      },
+      "nul_melange": {
+        "distincts_observes": 7327800,
+        "fraction_positions_repetees": 0.397232,
+        "occurrences_max": 25,
+        "positions_valides": 12156918
+      },
+      "sequence": {
+        "distincts_observes": 6607443,
+        "fraction_positions_repetees": 0.456487,
+        "occurrences_max": 2193,
+        "positions_valides": 12156918
+      }
+    },
+    "13": {
+      "nul_blocs_100": {
+        "distincts_observes": 9478065,
+        "fraction_positions_repetees": 0.220355,
+        "occurrences_max": 1495,
+        "positions_valides": 12156901
+      },
+      "nul_markov_ordre1": {
+        "distincts_observes": 10101896,
+        "fraction_positions_repetees": 0.16904,
+        "occurrences_max": 21,
+        "positions_valides": 12156901
+      },
+      "nul_melange": {
+        "distincts_observes": 10306710,
+        "fraction_positions_repetees": 0.152193,
+        "occurrences_max": 13,
+        "positions_valides": 12156901
+      },
+      "sequence": {
+        "distincts_observes": 9389705,
+        "fraction_positions_repetees": 0.227623,
+        "occurrences_max": 1635,
+        "positions_valides": 12156901
+      }
+    },
+    "14": {
+      "nul_blocs_100": {
+        "distincts_observes": 10873180,
+        "fraction_positions_repetees": 0.105595,
+        "occurrences_max": 1137,
+        "positions_valides": 12156884
+      },
+      "nul_markov_ordre1": {
+        "distincts_observes": 11498658,
+        "fraction_positions_repetees": 0.054144,
+        "occurrences_max": 10,
+        "positions_valides": 12156884
+      },
+      "nul_melange": {
+        "distincts_observes": 11590604,
+        "fraction_positions_repetees": 0.046581,
+        "occurrences_max": 8,
+        "positions_valides": 12156884
+      },
+      "sequence": {
+        "distincts_observes": 10771452,
+        "fraction_positions_repetees": 0.113963,
+        "occurrences_max": 1258,
+        "positions_valides": 12156884
+      }
+    },
+    "15": {
+      "nul_blocs_100": {
+        "distincts_observes": 11401424,
+        "fraction_positions_repetees": 0.062141,
+        "occurrences_max": 901,
+        "positions_valides": 12156867
+      },
+      "nul_markov_ordre1": {
+        "distincts_observes": 11968115,
+        "fraction_positions_repetees": 0.015526,
+        "occurrences_max": 5,
+        "positions_valides": 12156867
+      },
+      "nul_melange": {
+        "distincts_observes": 11999266,
+        "fraction_positions_repetees": 0.012964,
+        "occurrences_max": 5,
+        "positions_valides": 12156867
+      },
+      "sequence": {
+        "distincts_observes": 11295801,
+        "fraction_positions_repetees": 0.07083,
+        "occurrences_max": 1005,
+        "positions_valides": 12156867
+      }
+    },
+    "16": {
+      "nul_blocs_100": {
+        "distincts_observes": 11587335,
+        "fraction_positions_repetees": 0.046847,
+        "occurrences_max": 726,
+        "positions_valides": 12156850
+      },
+      "nul_markov_ordre1": {
+        "distincts_observes": 12104569,
+        "fraction_positions_repetees": 0.004301,
+        "occurrences_max": 4,
+        "positions_valides": 12156850
+      },
+      "nul_melange": {
+        "distincts_observes": 12114346,
+        "fraction_positions_repetees": 0.003496,
+        "occurrences_max": 4,
+        "positions_valides": 12156850
+      },
+      "sequence": {
+        "distincts_observes": 11478600,
+        "fraction_positions_repetees": 0.055792,
+        "occurrences_max": 847,
+        "positions_valides": 12156850
+      }
+    }
+  },
+  "verdicts_arrangement_k16": {
+    "contre_nul_blocs_100": {
+      "branches": {
+        "fraction_le_1000_ecart_absolu": true,
+        "fraction_le_1000_rapport": false,
+        "mediane_reduction": true,
+        "moyenne_log10_ecart": true
+      },
+      "fraction_le_1000_ecart_absolu": 0.080582,
+      "fraction_le_1000_rapport": 2.231177,
+      "mediane_reduction_relative": 0.932138,
+      "moyenne_log10_ecart": 0.778007,
+      "tenu": false
+    },
+    "contre_nul_markov_ordre1": {
+      "branches": {
+        "fraction_le_1000_ecart_absolu": true,
+        "fraction_le_1000_rapport": true,
+        "mediane_reduction": true,
+        "moyenne_log10_ecart": true
+      },
+      "fraction_le_1000_ecart_absolu": 0.139849,
+      "fraction_le_1000_rapport": 23.610373,
+      "mediane_reduction_relative": 0.929797,
+      "moyenne_log10_ecart": 0.967542,
+      "tenu": true
+    },
+    "contre_nul_melange": {
+      "branches": {
+        "fraction_le_1000_ecart_absolu": true,
+        "fraction_le_1000_rapport": true,
+        "mediane_reduction": true,
+        "moyenne_log10_ecart": true
+      },
+      "fraction_le_1000_ecart_absolu": 0.142138,
+      "fraction_le_1000_rapport": 37.485761,
+      "mediane_reduction_relative": 0.952046,
+      "moyenne_log10_ecart": 1.131377,
+      "tenu": true
+    }
+  },
+  "verdicts_spectre": {
+    "12": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "distincts_moins_1pct": false,
+          "repetees_plus_0_01": false
+        },
+        "distincts_ecart_relatif": -0.008187,
+        "repetees_ecart_absolu": 0.004486,
+        "tenu": false
+      },
+      "contre_nul_markov_ordre1": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.067145,
+        "repetees_ecart_absolu": 0.039121,
+        "tenu": true
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.098305,
+        "repetees_ecart_absolu": 0.059255,
+        "tenu": true
+      }
+    },
+    "13": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "distincts_moins_1pct": false,
+          "repetees_plus_0_01": false
+        },
+        "distincts_ecart_relatif": -0.009323,
+        "repetees_ecart_absolu": 0.007268,
+        "tenu": false
+      },
+      "contre_nul_markov_ordre1": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.070501,
+        "repetees_ecart_absolu": 0.058583,
+        "tenu": true
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.088972,
+        "repetees_ecart_absolu": 0.075431,
+        "tenu": true
+      }
+    },
+    "14": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "distincts_moins_1pct": false,
+          "repetees_plus_0_01": false
+        },
+        "distincts_ecart_relatif": -0.009356,
+        "repetees_ecart_absolu": 0.008368,
+        "tenu": false
+      },
+      "contre_nul_markov_ordre1": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.063243,
+        "repetees_ecart_absolu": 0.059818,
+        "tenu": true
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.070674,
+        "repetees_ecart_absolu": 0.067382,
+        "tenu": true
+      }
+    },
+    "15": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "distincts_moins_1pct": false,
+          "repetees_plus_0_01": false
+        },
+        "distincts_ecart_relatif": -0.009264,
+        "repetees_ecart_absolu": 0.008688,
+        "tenu": false
+      },
+      "contre_nul_markov_ordre1": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.056175,
+        "repetees_ecart_absolu": 0.055303,
+        "tenu": true
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.058626,
+        "repetees_ecart_absolu": 0.057866,
+        "tenu": true
+      }
+    },
+    "16": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "distincts_moins_1pct": false,
+          "repetees_plus_0_01": false
+        },
+        "distincts_ecart_relatif": -0.009384,
+        "repetees_ecart_absolu": 0.008944,
+        "tenu": false
+      },
+      "contre_nul_markov_ordre1": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.051713,
+        "repetees_ecart_absolu": 0.051491,
+        "tenu": true
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "distincts_moins_1pct": true,
+          "repetees_plus_0_01": true
+        },
+        "distincts_ecart_relatif": -0.052479,
+        "repetees_ecart_absolu": 0.052295,
+        "tenu": true
+      }
+    }
+  }
+}

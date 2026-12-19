@@ -1,0 +1,256 @@
+{
+  "bases_valides": 4641652,
+  "echelles": {
+    "12": {
+      "f_10": {
+        "facteur": 10,
+        "fraction_bases_valides_masquees": 0.510695,
+        "kmers_masques": 164788,
+        "nul_markov_ordre1_masque": {
+          "distincts_observes": 1240092,
+          "fraction_positions_repetees": 0.049288,
+          "positions_valides": 1304383
+        },
+        "nul_melange_masque": {
+          "distincts_observes": 1255069,
+          "fraction_positions_repetees": 0.037806,
+          "positions_valides": 1304383
+        },
+        "reel_masque": {
+          "distincts_observes": 1190736,
+          "fraction_positions_repetees": 0.087127,
+          "positions_valides": 1304383
+        },
+        "verdict_contre_nul_markov_ordre1": "non-operant-plafond",
+        "verdict_contre_nul_melange": "non-operant-plafond"
+      },
+      "f_20": {
+        "facteur": 20,
+        "fraction_bases_valides_masquees": 0.096362,
+        "kmers_masques": 16932,
+        "reel_masque": {
+          "distincts_observes": 3087963,
+          "fraction_positions_repetees": 0.205677,
+          "positions_valides": 3887541
+        }
+      },
+      "f_5": {
+        "facteur": 5,
+        "fraction_bases_valides_masquees": 0.896227,
+        "kmers_masques": 557768,
+        "reel_masque": {
+          "distincts_observes": 81280,
+          "fraction_positions_repetees": 0.005847,
+          "positions_valides": 81758
+        }
+      },
+      "sans_masque": {
+        "distincts_observes": 3478960,
+        "fraction_positions_repetees": 0.250489,
+        "positions_valides": 4641641
+      }
+    },
+    "13": {
+      "f_10": {
+        "facteur": 10,
+        "fraction_bases_valides_masquees": 0.721105,
+        "kmers_masques": 349578,
+        "nul_markov_ordre1_masque": {
+          "distincts_observes": 468909,
+          "fraction_positions_repetees": 0.004856,
+          "positions_valides": 471197
+        },
+        "nul_melange_masque": {
+          "distincts_observes": 469580,
+          "fraction_positions_repetees": 0.003432,
+          "positions_valides": 471197
+        },
+        "reel_masque": {
+          "distincts_observes": 471053,
+          "fraction_positions_repetees": 0.000306,
+          "positions_valides": 471197
+        },
+        "verdict_contre_nul_markov_ordre1": "non-operant-plafond",
+        "verdict_contre_nul_melange": "non-operant-plafond"
+      },
+      "f_20": {
+        "facteur": 20,
+        "fraction_bases_valides_masquees": 0.559225,
+        "kmers_masques": 221876,
+        "reel_masque": {
+          "distincts_observes": 1046667,
+          "fraction_positions_repetees": 0.01245,
+          "positions_valides": 1059862
+        }
+      },
+      "f_5": {
+        "facteur": 5,
+        "fraction_bases_valides_masquees": 0.735151,
+        "kmers_masques": 369349,
+        "reel_masque": {
+          "distincts_observes": 432872,
+          "fraction_positions_repetees": 0.0,
+          "positions_valides": 432872
+        }
+      },
+      "sans_masque": {
+        "distincts_observes": 4170362,
+        "fraction_positions_repetees": 0.101533,
+        "positions_valides": 4641640
+      }
+    },
+    "14": {
+      "f_10": {
+        "facteur": 10,
+        "fraction_bases_valides_masquees": 0.400004,
+        "kmers_masques": 152252,
+        "nul_markov_ordre1_masque": {
+          "distincts_observes": 1839187,
+          "fraction_positions_repetees": 0.004872,
+          "positions_valides": 1848192
+        },
+        "nul_melange_masque": {
+          "distincts_observes": 1841910,
+          "fraction_positions_repetees": 0.003399,
+          "positions_valides": 1848192
+        },
+        "reel_masque": {
+          "distincts_observes": 1848192,
+          "fraction_positions_repetees": 0.0,
+          "positions_valides": 1848192
+        },
+        "verdict_contre_nul_markov_ordre1": "non-operant-plafond",
+        "verdict_contre_nul_melange": "non-operant-plafond"
+      },
+      "f_20": {
+        "facteur": 20,
+        "fraction_bases_valides_masquees": 0.399537,
+        "kmers_masques": 151982,
+        "reel_masque": {
+          "distincts_observes": 1850683,
+          "fraction_positions_repetees": 6e-06,
+          "positions_valides": 1850695
+        }
+      },
+      "f_5": {
+        "facteur": 5,
+        "fraction_bases_valides_masquees": 0.400004,
+        "kmers_masques": 152252,
+        "reel_masque": {
+          "distincts_observes": 1848192,
+          "fraction_positions_repetees": 0.0,
+          "positions_valides": 1848192
+        }
+      },
+      "sans_masque": {
+        "distincts_observes": 4432224,
+        "fraction_positions_repetees": 0.045117,
+        "positions_valides": 4641639
+      }
+    },
+    "15": {
+      "f_10": {
+        "facteur": 10,
+        "fraction_bases_valides_masquees": 0.177631,
+        "kmers_masques": 74307,
+        "nul_markov_ordre1_masque": {
+          "distincts_observes": 3287229,
+          "fraction_positions_repetees": 0.002232,
+          "positions_valides": 3294582
+        },
+        "nul_melange_masque": {
+          "distincts_observes": 3289435,
+          "fraction_positions_repetees": 0.001562,
+          "positions_valides": 3294582
+        },
+        "reel_masque": {
+          "distincts_observes": 3294582,
+          "fraction_positions_repetees": 0.0,
+          "positions_valides": 3294582
+        },
+        "verdict_contre_nul_markov_ordre1": "tombe",
+        "verdict_contre_nul_melange": "tombe"
+      },
+      "f_20": {
+        "facteur": 20,
+        "fraction_bases_valides_masquees": 0.177631,
+        "kmers_masques": 74307,
+        "reel_masque": {
+          "distincts_observes": 3294582,
+          "fraction_positions_repetees": 0.0,
+          "positions_valides": 3294582
+        }
+      },
+      "f_5": {
+        "facteur": 5,
+        "fraction_bases_valides_masquees": 0.177631,
+        "kmers_masques": 74307,
+        "reel_masque": {
+          "distincts_observes": 3294582,
+          "fraction_positions_repetees": 0.0,
+          "positions_valides": 3294582
+        }
+      },
+      "sans_masque": {
+        "distincts_observes": 4517652,
+        "fraction_positions_repetees": 0.026712,
+        "positions_valides": 4641638
+      }
+    },
+    "16": {
+      "f_10": {
+        "facteur": 10,
+        "fraction_bases_valides_masquees": 0.083048,
+        "kmers_masques": 49604,
+        "nul_markov_ordre1_masque": {
+          "distincts_observes": 4037191,
+          "fraction_positions_repetees": 0.000713,
+          "positions_valides": 4040073
+        },
+        "nul_melange_masque": {
+          "distincts_observes": 4038118,
+          "fraction_positions_repetees": 0.000484,
+          "positions_valides": 4040073
+        },
+        "reel_masque": {
+          "distincts_observes": 4040073,
+          "fraction_positions_repetees": 0.0,
+          "positions_valides": 4040073
+        },
+        "verdict_contre_nul_markov_ordre1": "tombe",
+        "verdict_contre_nul_melange": "tombe"
+      },
+      "f_20": {
+        "facteur": 20,
+        "fraction_bases_valides_masquees": 0.083048,
+        "kmers_masques": 49604,
+        "reel_masque": {
+          "distincts_observes": 4040073,
+          "fraction_positions_repetees": 0.0,
+          "positions_valides": 4040073
+        }
+      },
+      "f_5": {
+        "facteur": 5,
+        "fraction_bases_valides_masquees": 0.083048,
+        "kmers_masques": 49604,
+        "reel_masque": {
+          "distincts_observes": 4040073,
+          "fraction_positions_repetees": 0.0,
+          "positions_valides": 4040073
+        }
+      },
+      "sans_masque": {
+        "distincts_observes": 4544543,
+        "fraction_positions_repetees": 0.020918,
+        "positions_valides": 4641637
+      }
+    }
+  },
+  "graine": 29072025,
+  "instrument": "genome_masque_disperse.py (f=10, plancher max(10E,1), plafond 0.25, k=12..16)",
+  "lecture": "mesures contre modeles nuls; verdicts au seuil pose avant mesures",
+  "longueur": 4641652,
+  "sha256_entree": "6b195feda4c66140f6762742eb8b30c2652f02b45878b174f5b00ef85ecc95d7",
+  "source": "NC_000913.3 Escherichia coli str. K-12 substr. MG1655, complete genome"
+}

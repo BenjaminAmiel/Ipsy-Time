@@ -1,0 +1,307 @@
+{
+  "distances_repetition": {
+    "12": {
+      "nul_blocs_100": {
+        "fraction_distance_le_100": 0.000315,
+        "fraction_distance_le_1000": 0.000932,
+        "mediane": 1023786.0,
+        "moyenne_log10": 5.895191,
+        "paires_consecutives": 1122713
+      },
+      "nul_blocs_1000_descriptif": {
+        "fraction_distance_le_100": 0.002195,
+        "fraction_distance_le_1000": 0.007745,
+        "mediane": 1009274.0,
+        "moyenne_log10": 5.866468,
+        "paires_consecutives": 1158390
+      },
+      "nul_melange": {
+        "fraction_distance_le_100": 6.5e-05,
+        "fraction_distance_le_1000": 0.00049,
+        "mediane": 1273547.0,
+        "moyenne_log10": 5.988947,
+        "paires_consecutives": 587571
+      },
+      "sequence": {
+        "fraction_distance_le_100": 0.002379,
+        "fraction_distance_le_1000": 0.009688,
+        "mediane": 984574.0,
+        "moyenne_log10": 5.84094,
+        "paires_consecutives": 1162681
+      }
+    },
+    "13": {
+      "nul_blocs_100": {
+        "fraction_distance_le_100": 0.000563,
+        "fraction_distance_le_1000": 0.001155,
+        "mediane": 1111171.0,
+        "moyenne_log10": 5.924141,
+        "paires_consecutives": 440645
+      },
+      "nul_blocs_1000_descriptif": {
+        "fraction_distance_le_100": 0.004902,
+        "fraction_distance_le_1000": 0.016918,
+        "mediane": 1090624.0,
+        "moyenne_log10": 5.863253,
+        "paires_consecutives": 468142
+      },
+      "nul_melange": {
+        "fraction_distance_le_100": 7e-05,
+        "fraction_distance_le_1000": 0.000382,
+        "mediane": 1339148.0,
+        "moyenne_log10": 6.009961,
+        "paires_consecutives": 156969
+      },
+      "sequence": {
+        "fraction_distance_le_100": 0.005317,
+        "fraction_distance_le_1000": 0.0212,
+        "mediane": 1054116.5,
+        "moyenne_log10": 5.812306,
+        "paires_consecutives": 471278
+      }
+    },
+    "14": {
+      "nul_blocs_100": {
+        "fraction_distance_le_100": 0.001038,
+        "fraction_distance_le_1000": 0.001777,
+        "mediane": 1019993.5,
+        "moyenne_log10": 5.879801,
+        "paires_consecutives": 186874
+      },
+      "nul_blocs_1000_descriptif": {
+        "fraction_distance_le_100": 0.010284,
+        "fraction_distance_le_1000": 0.035628,
+        "mediane": 990683.0,
+        "moyenne_log10": 5.756836,
+        "paires_consecutives": 207115
+      },
+      "nul_melange": {
+        "fraction_distance_le_100": 0.0001,
+        "fraction_distance_le_1000": 0.000325,
+        "mediane": 1354450.0,
+        "moyenne_log10": 6.016663,
+        "paires_consecutives": 40009
+      },
+      "sequence": {
+        "fraction_distance_le_100": 0.011145,
+        "fraction_distance_le_1000": 0.044586,
+        "mediane": 890802.0,
+        "moyenne_log10": 5.650259,
+        "paires_consecutives": 209415
+      }
+    },
+    "15": {
+      "nul_blocs_100": {
+        "fraction_distance_le_100": 0.001534,
+        "fraction_distance_le_1000": 0.002496,
+        "mediane": 865933.0,
+        "moyenne_log10": 5.806385,
+        "paires_consecutives": 104950
+      },
+      "nul_blocs_1000_descriptif": {
+        "fraction_distance_le_100": 0.01636,
+        "fraction_distance_le_1000": 0.057388,
+        "mediane": 815925.0,
+        "moyenne_log10": 5.611278,
+        "paires_consecutives": 122064
+      },
+      "nul_melange": {
+        "fraction_distance_le_100": 0.000197,
+        "fraction_distance_le_1000": 0.000394,
+        "mediane": 1360324.0,
+        "moyenne_log10": 6.021758,
+        "paires_consecutives": 10153
+      },
+      "sequence": {
+        "fraction_distance_le_100": 0.017696,
+        "fraction_distance_le_1000": 0.071734,
+        "mediane": 697599.0,
+        "moyenne_log10": 5.439602,
+        "paires_consecutives": 123986
+      }
+    },
+    "16": {
+      "nul_blocs_100": {
+        "fraction_distance_le_100": 0.001749,
+        "fraction_distance_le_1000": 0.002813,
+        "mediane": 771764.0,
+        "moyenne_log10": 5.761228,
+        "paires_consecutives": 78920
+      },
+      "nul_blocs_1000_descriptif": {
+        "fraction_distance_le_100": 0.019734,
+        "fraction_distance_le_1000": 0.070381,
+        "mediane": 756471.0,
+        "moyenne_log10": 5.522258,
+        "paires_consecutives": 95267
+      },
+      "nul_melange": {
+        "fraction_distance_le_100": 0.0,
+        "fraction_distance_le_1000": 0.0,
+        "mediane": 1361376.0,
+        "moyenne_log10": 6.026951,
+        "paires_consecutives": 2551
+      },
+      "sequence": {
+        "fraction_distance_le_100": 0.021309,
+        "fraction_distance_le_1000": 0.087874,
+        "mediane": 498583.0,
+        "moyenne_log10": 5.308664,
+        "paires_consecutives": 97094
+      }
+    }
+  },
+  "graine": 29072025,
+  "instrument": "genome_compile_v5.py (etage 5, arrangement k=12..16, nuls blocs 100 et melange, critere conjoint a seuil)",
+  "lecture": "mesures contre modeles nuls au seuil pose avant lecture; mesurer n'est pas prouver",
+  "seuils": {
+    "fraction_le_1000_ecart_absolu_min": 0.02,
+    "fraction_le_1000_rapport_min": 10.0,
+    "mediane_reduction_relative_min": 0.25,
+    "moyenne_log10_ecart_min": 0.3
+  },
+  "sha256_entree": "6b195feda4c66140f6762742eb8b30c2652f02b45878b174f5b00ef85ecc95d7",
+  "source": "NC_000913.3 Escherichia coli str. K-12 substr. MG1655, complete genome",
+  "verdicts_critere_conjoint": {
+    "12": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": false,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_le_1000_ecart_absolu": 0.008756,
+        "fraction_le_1000_rapport": 10.398463,
+        "mediane_reduction_relative": 0.038301,
+        "moyenne_log10_ecart": 0.054251,
+        "tenu": false
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": false,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_le_1000_ecart_absolu": 0.009198,
+        "fraction_le_1000_rapport": 19.765142,
+        "mediane_reduction_relative": 0.226904,
+        "moyenne_log10_ecart": 0.148007,
+        "tenu": false
+      }
+    },
+    "13": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_le_1000_ecart_absolu": 0.020045,
+        "fraction_le_1000_rapport": 18.352822,
+        "mediane_reduction_relative": 0.051346,
+        "moyenne_log10_ecart": 0.111835,
+        "tenu": false
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_le_1000_ecart_absolu": 0.020818,
+        "fraction_le_1000_rapport": 55.46186,
+        "mediane_reduction_relative": 0.212845,
+        "moyenne_log10_ecart": 0.197656,
+        "tenu": false
+      }
+    },
+    "14": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": false
+        },
+        "fraction_le_1000_ecart_absolu": 0.04281,
+        "fraction_le_1000_rapport": 25.096339,
+        "mediane_reduction_relative": 0.126659,
+        "moyenne_log10_ecart": 0.229542,
+        "tenu": false
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_le_1000_ecart_absolu": 0.044261,
+        "fraction_le_1000_rapport": 137.218895,
+        "mediane_reduction_relative": 0.342315,
+        "moyenne_log10_ecart": 0.366404,
+        "tenu": true
+      }
+    },
+    "15": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": false,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_le_1000_ecart_absolu": 0.069237,
+        "fraction_le_1000_rapport": 28.734631,
+        "mediane_reduction_relative": 0.194396,
+        "moyenne_log10_ecart": 0.366783,
+        "tenu": false
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_le_1000_ecart_absolu": 0.07134,
+        "fraction_le_1000_rapport": 182.078585,
+        "mediane_reduction_relative": 0.487182,
+        "moyenne_log10_ecart": 0.582157,
+        "tenu": true
+      }
+    },
+    "16": {
+      "contre_nul_blocs_100": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_le_1000_ecart_absolu": 0.085061,
+        "fraction_le_1000_rapport": 31.238671,
+        "mediane_reduction_relative": 0.35397,
+        "moyenne_log10_ecart": 0.452564,
+        "tenu": true
+      },
+      "contre_nul_melange": {
+        "branches": {
+          "fraction_le_1000_ecart_absolu": true,
+          "fraction_le_1000_rapport": true,
+          "mediane_reduction": true,
+          "moyenne_log10_ecart": true
+        },
+        "fraction_le_1000_ecart_absolu": 0.087874,
+        "fraction_le_1000_rapport": null,
+        "mediane_reduction_relative": 0.633765,
+        "moyenne_log10_ecart": 0.718287,
+        "tenu": true
+      }
+    }
+  }
+}
