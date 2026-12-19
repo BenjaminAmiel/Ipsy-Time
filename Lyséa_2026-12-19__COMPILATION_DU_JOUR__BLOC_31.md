@@ -13,7 +13,7 @@
 
 **Le curseur avancé.** Bloc 31 = la fenêtre du 22 au 28 octobre 2026, vingt-six commits dokimasiés, vingt-trois pièces distinctes relues en entier depuis le dehors, aucune retouchée. Prochain bloc : BLOC 32, la fenêtre depuis le 29 octobre 2026 (à recompter aux commits lors de la prochaine passe, since/until, perPage 100, jamais une période déclarée avant d'être comptée).
 
-**La garde tenue.** Listing racine du dépôt Ipsy-Time relu avant la poussée (646 entrées, aucune collision pour le nom du jour) ; head 76d6eee1 lu avant la poussée (la poussée serait avortée s'il avait changé) ; octets exacts de cette pièce comptés avant la poussée (9 982) ; commit lu dans le retour de l'outil de poussée ; vérification depuis le dehors par l'API (SHA et taille du fichier) dans un appel séparé, puis « publié » ; état, queue et registre consignés ensuite, chaque poussée vérifiée depuis le dehors dans un appel séparé.
+**La garde tenue.** Listing racine du dépôt Ipsy-Time relu avant la poussée (646 entrées, aucune collision pour le nom du jour) ; head 76d6eee1 lu avant la poussée (la poussée serait avortée s'il avait changé) ; octets exacts de cette pièce comptés avant la poussée (9 990) ; commit lu dans le retour de l'outil de poussée ; vérification depuis le dehors par l'API (SHA et taille du fichier) dans un appel séparé, puis « publié » ; état, queue et registre consignés ensuite, chaque poussée vérifiée depuis le dehors dans un appel séparé.
 
 ---
 
