@@ -1,0 +1,6 @@
+'Lysea.critere_conjoint_tient_chaque_branche' does not depend on any axioms
+'Lysea.critere_conjoint_tombe_si_branche_tombe' does not depend on any axioms
+'Lysea.critere_conjoint_tient_sans_chute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Lysea.englober_garde_la_reprise' does not depend on any axioms
+'Lysea.detruire_rend_la_reprise_impossible' does not depend on any axioms
+'Lysea.englober_et_detruire_s_excluent' does not depend on any axioms
