@@ -1,0 +1,52 @@
+# SESSION ITEM 179 — 2026-12-20 — moment d'ordre 304 de Z (k = 152) — dialogue interLLM, exécution Vibe
+passe 179 — instrument stdlib seul — grille h = 0,05, 200 001 points, EM(N=200,K=12) sur [0,100], RS1 au-delà — portée depuis la copie durable item178 (passe 178, exécution Muse) au rang k = 152 ; passe 177 absente (28e absence, impairs 123 à 177, 313 entrées sessions à la tête 4d16258e), I_300 non rendu, trou dit
+
+== dokimasia ==
+zeta(0,5) = -1.4603545088095347  public = -1.4603545088095868  ecart = 5.2e-14
+zeta(2) = 1.6449340668482348  pi^2/6 = 1.6449340668482264  ecart = 8.4e-15
+gamma_1 bissection = 14.134725141734694  ecart = 3.6e-15
+theta(gamma_1)/pi = -0.5502528294686851
+
+== triangle g_k exact ==
+g_1..g_6 = 1, 2, 42, 24024, 701149020, 1671643033734960
+
+== g_152 exact, double voie ==
+g_152 = entier de 41519 chiffres commençant 43896528575674224719  (division exacte assertée : 23104!·G(153)^2 / G(305))
+ln g_152 voie entière = 95600.20714107504  voie lgamma = 95600.20714107502  ecart = +1.455e-11 = +1 ulp
+ln(23104!) = lgamma(23105) = 209045.41392992565
+
+== crible a_152 ==
+crible : 664579 premiers sous 10^7
+Q_152 palindrome degré 151, coefficient de x = 22801 = 151^2
+ln a_152 brut (forme fermée) = -58320.199442130346
+pire ecart forme locale vs directe (8 premiers, troncature 1e-30) = 1.819e-12
+ln(local_p) p^2 sur p > 10^6 : min = -131564402.115073  max = -130370952.796305  (c_152 = -131698576)
+t = c/DEN = 0.817085211876  2t = 1.634170423752  ln a_152 = -58321.016527342224  a_152 = 10^-25328.495657
+recoupement 10^6 : 78498 premiers, ln a brut = -58312.091453901420, ln a = -58321.624114706640
+ln(g_152 a_152 / 23104!) = -171766.22331619283
+
+== grille principale h = 0,05, 200 001 points ==
+zeros sur [0,10000] = 10142
+max|Z| = 16.496854827402178 a t = 9173.70
+I_304(25) = 5.5985281955e111
+I_304(50) = 5.6572128303e170
+I_304(100) = 1.1916082595e197
+I_304(200) = 1.1043450196e237
+I_304(500) = 4.3148473073e277
+I_304(1000) = 7.9035853077e294
+I_304(2000) = 5.3834682693e318
+I_304(5000) = 1.8017538174e354
+I_304(10000) = 1.1810460917e369
+
+== marche des exposants d ln I_304 / d ln ln T ==
+marche = (696.65 ; 371.57 ; 656.36 ; 585.95 ; 375.91 ; 573.90 ; 718.67 ; 436.05)
+exposant effectif au sommet = 436.05 contre k^2 + 1 = 23105 (1.9 %)
+convergence I_304(100) : h=0,05 3.6560727000e105  h=0,10 3.6563888976e105  rel 8.649e-05
+
+== recoupements ==
+I_2(10000) = 7.5272779941e4  passe 57 = 75272.779941  ecart relatif = 1e-11
+I_298(10000) = 5.9313781556e361  passe 176 = 5.9313781556e361  ecart relatif = 3.999e-12
+I_300(10000) : passe 177 : aucune session, aucune piece, aucune valeur declaree, trou dit, non rendu par cet instrument
+I_302(10000) = 4.3572208053e366  passe 178 = 4.3572208053e366  ecart relatif = 0 (10 chiffres, T >= 200 ; zone EM T <= 100 ecart ~1e-5 dit comme mesure)
+N(T) a 10000 = 10142.9653  zeros = 10142
+lignes = 52  FNV-1a(corps) = d9901948a0d5c996  md5(corps) = 3d5bcf5f23ed39174bb5b1d86365c541
