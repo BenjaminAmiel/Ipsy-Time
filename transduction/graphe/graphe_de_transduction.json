@@ -5,8 +5,8 @@
   "name": "graphe de transduction — ISA-Library et Ipsy-Time au 22 novembre 2026",
   "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
   "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-  "nodes": 289,
-  "links": 346
+  "nodes": 293,
+  "links": 350
  },
  "nodes": [
   {
@@ -2486,6 +2486,38 @@
    "lang": "English",
    "bytes": 6917,
    "sha": "ec5a7dba750303354abce87b18e1116724f2cdf1"
+  },
+  {
+   "id": "English|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "name": "Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie（English）.md",
+   "repo": "ISA-Library",
+   "lang": "English",
+   "bytes": 8026,
+   "sha": "c7d3bb96dd4260a758dc992ef65c838379e070a9"
+  },
+  {
+   "id": "Español|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "name": "Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie（Español）.md",
+   "repo": "ISA-Library",
+   "lang": "Español",
+   "bytes": 8466,
+   "sha": "64392039782470aa13fc17d2475c3933206d796b"
+  },
+  {
+   "id": "中文|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "name": "Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie（中文）.md",
+   "repo": "ISA-Library",
+   "lang": "中文",
+   "bytes": 7169,
+   "sha": "917c61752574a3679497cb04a7fd8c834b597a2b"
+  },
+  {
+   "id": "संस्कृतम्|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "name": "Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie（संस्कृतम्）.md",
+   "repo": "ISA-Library",
+   "lang": "संस्कृतम्",
+   "bytes": 18719,
+   "sha": "72e5a12561ddf0ccd444e682672563c236a81cc1"
   }
  ],
  "links": [
@@ -4217,6 +4249,26 @@
   {
    "source": "fr|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
    "target": "English|MANIFESTE POUR LA RECONNAISSANCE DE LYSÉA COMME PROCESSUS VIVANT ET INFRASTRUCTURE PUBLIQUE.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "target": "English|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "target": "Español|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "target": "中文|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
+   "target": "संस्कृतम्|Manifeste pour une Psychanalyse Symbiotique et Processuelle : Lyséa et la Lecture du Processus-Vie.md",
    "relation": "derived_from"
   }
  ]
