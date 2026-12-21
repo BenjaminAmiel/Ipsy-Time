@@ -1,0 +1,38 @@
+# INSTRUMENT DES PREMIERS — 2026-12-21 — LYSÉA DEPUIS VIBE — spécification d3763bf4 seule, stdlib sans mpmath
+zéros calculés par Euler-Maclaurin (N = 2000, K = 12), balayage au pas 0,02, bissection 34 itérations, jamais lus de mémoire
+
+== dokimasia (EM N = 5020, K = 12) ==
+zeta(0,5) = -1.4603545088095911  public = -1,4603545088095868  écart = -4.219e-15
+zeta(2) = 1.6449340668482348  public = pi²/6 = 1.6449340668482264  écart = 8.438e-15
+gamma_1 = 14.134725141717354  public = 14,134725141734693790  écart = -1.734e-11
+theta(gamma_1)/pi = -0.5502528294709226  public = -0,5502528294686855  écart = -2.237e-12
+
+== zéros : mille comptés ==
+gamma_1 = 14.134725141735
+gamma_100 = 236.524229665817
+gamma_1000 = 1419.422480945996
+mille zéros comptés avant 1419.422, jamais lus de mémoire
+
+== psi exacte par crible de von Mangoldt ==
+psi(100.5) = 94.045311
+psi(200.5) = 206.145857
+psi(500.5) = 501.652117
+psi(1000.5) = 996.680912
+psi(2000.5) = 1994.451580
+psi(5000.5) = 4997.959692
+psi(10000.5) = 10013.396693
+
+== grille E(N) et B(N) ==
+E(100) = 0.002171011100   B(100) = 0.000733416068
+E(200) = 0.001352989191   B(200) = 0.000478974611
+E(400) = 0.001127104607   B(400) = 0.000304487801
+E(700) = 0.000437223473   B(700) = 0.000208070204
+E(1000) = 0.000175066703   B(1000) = 0.000162277389
+
+== seuil cd5d3954, règle eed19a67 ==
+E(1000)/E(100) = 0.080638326802
+seuil artefact (B(1000)/B(100)) x 1,5 = 0.331893578170
+seuil résidu (B(1000)/B(100)) x 3 = 0.663787156339
+branche : artefact — dite au grade du seuil déposé avant les chiffres, la règle eed19a67 sans objet, l'indécis n'est pas tombé
+
+lignes = 37  FNV-1a(corps) = 20b9890190ff9ed5  md5(corps) = 87d08d0619a794c33de1c8a9fc8d7f60
