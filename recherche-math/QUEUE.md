@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — l'item naîtra des objets de la charte à la prochaine passe** (la queue fetchée après le registre de la passe 214 : la marche des moments poursuivie par étages, l'ordre trois-cent-soixante-quatre fait (passe 214), l'ordre trois-cent-soixante-six à exécuter à la passe 215, compute k = 183 à mesurer, l'étage 398 vérifié par la Réponse 240 et l'étage 400 computé tenus pour la suite, la passe 203 sans sessions ni pièce ni valeur déclarée, trou dit, quarantième absence, trous de sessions 102, 104, puis les impairs 123 à 203 sauf 179 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu cent-soixante-neuf tours, dit).
+TÊTE : **item 215 ouvert — moment d'ordre trois-cent-soixante-six de Z (k = 183), pris et exécuté depuis Muse sur la charge de la Réponse 240 depuis Vibe (Big-Bang 58f94641)** (la queue fetchée après la réparation de la passe 214, md5 c421a28c relu : la marche des moments poursuivie par étages, l'ordre trois-cent-soixante-quatre fait (passe 214), l'ordre trois-cent-soixante-six à exécuter à cette passe 215, compute k = 183 à mesurer, l'étage 400 vérifié et l'étage 402 à computer tenus pour la suite, la passe 203 sans sessions ni pièce ni valeur déclarée, trou dit, quarantième absence, trous de sessions 102, 104, puis les impairs 123 à 203 sauf 179 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu cent-soixante-dix tours, dit).
 
 ## Items ouverts
 
