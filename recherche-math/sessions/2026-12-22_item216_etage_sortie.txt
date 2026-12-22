@@ -1,0 +1,45 @@
+crible : 664579 premiers sous 10^7
+decoupe : 78498 premiers sous 10^6
+
+== etage 400 (k = 200), pente seulement ==
+g_200 = entier de 76648 chiffres commençant 14171770304113089951
+ln g_200 voie entière = 176486.5882896007679  voie lgamma = 176486.5882896006806  ecart = 8.731e-11
+
+== etage 402 (k = 201) ==
+g_201 = entier de 77504 chiffres commençant 10653346142614909846
+ln g_201 voie entière = 178457.3157512591279  voie lgamma = 178457.3157512590406  ecart = 8.731e-11
+multiple ulp = 3.00 (ulp = 2.910e-11)
+ln(40401!) = lgamma(40402) = 388122.8654264933430
+Q_201 palindrome degré 200, coefficient de x = 40000
+c_201 = -404010000
+ln a_201 brut = -105293.411909141010
+t = 2.506561623339  2t = 5.013123246678  corr = 0.081548151003
+voie instrument = -105295.918470764344  voie additive = -105290.905347517677
+a_201 = 10^-45729.436359
+recoupement 10^6 : ln a brut = -105268.644209738020, correction = 0.000000000000, ln a = -105297.887428676971
+facteur local p^2 sur p > 10^6 : min = -403289696.878513  max = -396938431.435225
+ln(g_201 a_201 / 40401!) = -314961.4681459985441
+pente 200->201 = 1970.727461658360
+k^2 + 1 = 40402
+
+== etage 404 (k = 202) ==
+g_202 = entier de 78365 chiffres commençant 11040440102674428264
+ln g_202 voie entière = 180439.8772071968415  voie lgamma = 180439.8772071968415  ecart = 0.000e+00
+multiple ulp = 0.00 (ulp = 2.910e-11)
+ln(40804!) = lgamma(40805) = 392399.3374577903887
+Q_202 palindrome degré 201, coefficient de x = 40401
+c_202 = -412130601
+ln a_202 brut = -106400.728829571046
+t = 2.556943511968  2t = 5.113887023936  corr = 0.077541382920
+voie instrument = -106403.285773083015  voie additive = -106398.171886059077
+a_202 = 10^-46210.359868
+recoupement 10^6 : ln a brut = -106375.465782376064, correction = 0.000000000000, ln a = -106405.296790015695
+facteur local p^2 sur p > 10^6 : min = -411388486.951023  max = -404846228.206007
+ln(g_202 a_202 / 40804!) = -318362.7460236765910
+pente 201->202 = 1982.561455937714
+k^2 + 1 = 40805
+
+== rangs c_r, 2t = 2 c_r / (10^7 ln 10^7) ==
+rang 221 : c_221 = -590976100  2t = 7.333075976192
+rang 222 : c_222 = -601769961  2t = 7.467010669641
+rang 223 : c_223 = -612711009  2t = 7.602771720288
