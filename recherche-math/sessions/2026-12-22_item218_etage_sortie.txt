@@ -1,0 +1,44 @@
+crible : 664579 premiers sous 10^7
+decoupe : 78498 premiers sous 10^6
+
+== etage 406 (k = 203), pente seulement ==
+g_203 = entier de 79231 chiffres commençant 15930737706966331529
+ln g_203 voie entière = 182434.2825832573872  voie lgamma = 182434.2825832572998  ecart = 8.731e-11
+
+== etage 406 (k = 203) ==
+g_203 = entier de 79231 chiffres commençant 15930737706966331529
+ln g_203 voie entière = 182434.2825832573872  voie lgamma = 182434.2825832572998  ecart = 8.731e-11
+multiple ulp = 3.00 (ulp = 2.910e-11)
+ln(41209!) = lgamma(41210) = 396701.0425272004795
+Q_203 palindrome degré 202, coefficient de x = 40804
+c_203 = -420373009
+ln a_203 brut = -107514.025815660614
+t = 2.608081116425  2t = 5.216162232850  corr = 0.073675783459
+voie instrument = -107516.633896777043  voie additive = -107511.417734544186
+a_203 = 10^-46693.880814
+recoupement 10^6 : ln a brut = -107488.260064549031, correction = 0.000000000000, ln a = -107518.687677573995
+facteur local p^2 sur p > 10^6 : min = -419608536.643026  max = -412870544.126255
+ln(g_203 a_203 / 41209!) = -321783.3938407201204
+k^2 + 1 = 41210
+
+== etage 408 (k = 204) ==
+g_204 = entier de 80102 chiffres commençant 32323917689471145973
+ln g_204 voie entière = 184440.5417562649818  voie lgamma = 184440.5417562650400  ecart = -5.821e-11
+multiple ulp = -2.00 (ulp = 2.910e-11)
+ln(41616!) = lgamma(41617) = 401028.0003881712910
+Q_204 palindrome degré 203, coefficient de x = 41209
+c_204 = -428738436
+ln a_204 brut = -108633.304647090044
+t = 2.659981956209  2t = 5.319963912418  corr = 0.069949483887
+voie instrument = -108635.964629046255  voie additive = -108630.644665133834
+a_204 = 10^-47179.999975
+recoupement 10^6 : ln a brut = -108607.028764559422, correction = 0.000000000000, ln a = -108638.061887381860
+facteur local p^2 sur p > 10^6 : min = -427951047.064487  max = -421012487.471414
+ln(g_204 a_204 / 41616!) = -325223.4232609525789
+pente 203->204 = 2006.259173007595
+k^2 + 1 = 41617
+
+== rangs c_r, 2t = 2 c_r / (10^7 ln 10^7) ==
+rang 223 : c_223 = -612711009  2t = 7.602771720288
+rang 224 : c_224 = -623800576  2t = 7.740375656139
+rang 225 : c_225 = -635040000  2t = 7.879839079653
