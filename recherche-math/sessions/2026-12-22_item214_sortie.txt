@@ -372,3 +372,30 @@ I_304(10000) = 1.1810460917e369  passe 179 Vibe declaree = 1.1810460917e369  eca
 I_306(10000) = 3.2014292321e371  passe 180 = 3.2014292321e371  ecart relatif = 5.066e-12
 I_308(10000) : passe 181 : aucune session, aucune piece, aucune valeur declaree R204, trou dit, non rendu par cet instrument
 I_310(10000) = 2.3526436189e376  passe 182 = 2.3526436189e376  ecart relatif = 4.326e-12
+I_312(10000) : passe 183 : aucune session, aucune piece, aucune valeur declaree R206, trou dit, non rendu par cet instrument
+I_314(10000) = 1.7291946821e381  passe 184 = 1.7291946821e381  ecart relatif = 2.141e-12
+I_316(10000) : passe 185 : aucune session, aucune piece, aucune valeur declaree R208, trou dit, non rendu par cet instrument
+I_318(10000) = 1.2711735175e386  passe 186 = 1.2711735175e386  ecart relatif = 2.007e-11
+I_320(10000) : passe 187 : aucune session, aucune piece, aucune valeur declaree R210, trou dit, non rendu par cet instrument
+I_322(10000) = 9.3462361976e390  passe 188 = 9.3462361976e390  ecart relatif = 1.728e-13
+I_324(10000) : passe 189 : aucune session, aucune piece, aucune valeur declaree R212, trou dit, non rendu par cet instrument
+I_326(10000) = 6.8728598399e395  passe 190 = 6.8728598399e395  ecart relatif = 4.623e-12
+I_328(10000) : passe 191 : aucune session, aucune piece, aucune valeur declaree R214, trou dit, non rendu par cet instrument
+I_330(10000) = 5.0548114994e400  passe 192 = 5.0548114994e400  ecart relatif = 8.030e-12
+I_332(10000) : passe 193 : aucune session, aucune piece, aucune valeur declaree R216, trou dit, non rendu par cet instrument
+I_334(10000) = 3.7182379508e405  passe 194 = 3.7182379508e405  ecart relatif = 1.244e-11
+I_336(10000) : passe 195 : aucune session, aucune piece, aucune valeur declaree R218, trou dit, non rendu par cet instrument
+I_336(10000) = 1.0085024437e408  passe 196 = 1.0085024437e408  ecart relatif = 2.391e-11
+I_338(10000) : passe 197 : aucune session, aucune piece, aucune valeur declaree R220, trou dit, non rendu par cet instrument
+I_338(10000) = 2.7354714952e410  passe 198 = 2.7354714952e410  ecart relatif = 1.762e-11
+I_342(10000) : passe 201 : aucune session, aucune piece, aucune valeur declaree R224, trou dit, non rendu par cet instrument
+I_344(10000) = 5.4599465250e417  passe 204 = 5.4599465250e417  ecart relatif = 9.939e-13
+I_346(10000) = 1.4811641804e420  passe 205 = 1.4811641804e420  ecart relatif = 1.104e-11
+I_348(10000) = 4.0182074539e422  passe 206 = 4.0182074539e422  ecart relatif = 1.978e-13
+I_350(10000) = 1.0901233418e425  passe 207 = 1.0901233418e425  ecart relatif = 2.648e-11
+I_352(10000) = 2.9575550934e427  passe 208 = 2.9575550934e427  ecart relatif = 1.921e-12
+I_362(10000) = 4.3493123243e439  passe 213 = 4.3493123243e439  ecart relatif = 6.820e-12
+I_364(10000) : passe 203 : aucune session, aucune piece, aucune valeur declaree, quarantième absence, trou dit ; ordre 364 exécuté à cette passe 214 sur la charge de la Réponse 239
+N(T) a 10000 = 10142.9653  zeros = 10142
+
+lignes = 400  FNV-1a(corps) = 51bcc780f2d5d80f  md5(corps) = d834f1b2df8bad9b040395c999335a0f
