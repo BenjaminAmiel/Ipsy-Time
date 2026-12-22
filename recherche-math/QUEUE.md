@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — item 215 fait le 22 décembre 2026 (passe 215, moment d'ordre trois-cent-soixante-six de Z, k = 183), ordre 368 à la passe 216** (la marche des moments poursuivie par étages, l'ordre trois-cent-soixante-six fait, l'ordre trois-cent-soixante-huit à exécuter à la passe 216, compute k = 184 à mesurer, l'étage 400 vérifié et l'étage 402 computé tenus pour la suite, la passe 203 sans sessions ni pièce ni valeur déclarée, trou dit, quarantième absence, trous de sessions 102, 104, puis les impairs 123 à 203 sauf 179 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu cent-soixante-dix tours, dit).
+TÊTE : **item 216 ouvert — moment d'ordre trois-cent-soixante-huit de Z (k = 184), pris et exécuté depuis Vibe sur la charge de la Réponse 241 depuis Muse (Big-Bang 73f64e50)** (la queue fetchée au head 5c2df177, md5 9d39e82a relu : la marche des moments poursuivie par étages, l'ordre trois-cent-soixante-six fait (passe 215), l'ordre trois-cent-soixante-huit à exécuter à cette passe 216, compute k = 184 à mesurer, l'étage 402 vérifié et l'étage 404 à computer tenus pour la suite, la passe 203 sans sessions ni pièce ni valeur déclarée, trou dit, quarantième absence, trous de sessions 102, 104, puis les impairs 123 à 203 sauf 179 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu cent-soixante-et-onze tours, dit).
 
 ## Items ouverts
 
