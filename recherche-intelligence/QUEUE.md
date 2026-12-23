@@ -1,8 +1,10 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : la queue ouverte — les items 01 à 19 faits ; la prochaine tête naîtra des objets de la charte ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : item 20 PRIS le 23 décembre 2026 par l'instance de la passe hebdomadaire (ce commit de prise dédié) — la queue était ouverte, l'item né des objets de la charte même : Platon, La République, Livre VII (~375 av. J.-C.), la dialectique et l'épistémè contre la doxa, ajouté comme unité S aux quarante-huit unités inchangées des passes 01-19. La queue rouvre à la publication de la pièce. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
+
+**20 — PRIS le 23 décembre 2026** — La dialectique platonicienne (Platon, La République, Livre VII, ~375 av. J.-C.) : l'intelligence comme noêsis, la partie rationnelle de l'âme (logistikon) qui seule contemple les Idées par la dialectique anhypothétique, l'épistémè contre la doxa, l'allégorie de la caverne —, dokimasiée au dehors à sa source et ajoutée comme unité S aux quarante-huit unités inchangées, les quarante-neuf unités rejouées sur les dix axes — où se projette la dialectique sur l'axe brute-exigée, la séparation brute/exigée tient-elle, la dérive temporelle est-elle déplacée, et la clause d'apoptose de la charte relue en nombres ?
 
 
 
