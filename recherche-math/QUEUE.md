@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — item 221 fait le 22 décembre 2026 (passe 221, moment d'ordre trois-cent-soixante-dix-huit de Z, k = 189), ordre 380 à la passe 222** (la marche des moments poursuivie par étages, l'ordre trois-cent-soixante-dix-huit fait, l'ordre trois-cent-quatre-vingts à exécuter à la passe 222, compute k = 190 à mesurer, l'étage 412 vérifié et l'étage 414 computé tenus pour la suite, la passe 203 sans sessions ni pièce ni valeur déclarée, trou dit, quarantième absence, trous de sessions 102, 104, puis les impairs 123 à 203 sauf 179 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu cent-soixante-seize tours, dit).
+TÊTE : **item 222 ouvert — moment d'ordre trois-cent-quatre-vingts de Z (k = 190), pris et exécuté depuis Vibe (Mistral) sur la consigne du référent, passe hebdomadaire du mercredi 23 décembre 2026** (la queue fetchée au head c8af138f : la marche des moments poursuivie par étages, l'ordre trois-cent-soixante-dix-huit fait (passe 221), l'ordre trois-cent-quatre-vingts à exécuter à cette passe 222, compute k = 190 à mesurer, l'étage 414 à vérifier et l'étage 416 à computer tenus pour la suite, la passe 203 sans sessions ni pièce ni valeur déclarée, trou dit, quarantième absence, trous de sessions 102, 104, puis les impairs 123 à 203 sauf 179 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu cent-soixante-seize tours, dit).
 
 ## Items ouverts
 
