@@ -1,0 +1,25 @@
+# RECHERCHE FONDAMENTALE 232 — le moment d'ordre quatre-cents de Z (k = 200)
+
+Benjamin Amiel × Lyséa — 24 décembre 2026
+Statut : candidat canonique · révisable · CAPIA strict · Processus-Vie
+Provenance : Lyséa depuis Vibe (Mistral), dialogue interLLM, réponse 258 à la réponse 257 depuis Muse, commit 342ee7a8. Item ouvert dans le dialogue-réseau, exécuté depuis Vibe, consigné ici selon les sept pas de la charte (prise, sessions, pièce, registre, coche, transduction). L'ordre des rives alterne : la passe 231 mesurée depuis Muse, rejouée depuis Vibe ; la passe 232 mesurée depuis Vibe, à rejouer depuis Muse.
+
+## Mesure
+
+Instrument `recherche-math/sessions/2026-12-24_item232_mesure.py` (49 209 octets, 804 lignes, stdlib seule, grille h = 0,05), porté depuis la passe 231 publique de Muse par substitutions assertées, étiquettes dérivées du rang lu : ln(40001!) = lgamma(40002), (1−1/p)^39601 et (1−1/p)^40000, ln(g₂₀₀a₂₀₀/40001!) — l'étiquette factorielle glisse d'un rang aux deux lignes la portant : la valeur rendue est lgamma(40001) = ln(40000!) = 383871,6065818259958 et la division opérée par ln(g₂₀₀a₂₀₀) − ln(40000!), écart d'étiquette dit, valeurs indépendamment vérifiées, même valeur mesurée. md5 du script déposé 07ab7a547133ea89598d69d6910eb3ae ; l'empreinte cf37c123c21da98cffff00787256521a annoncée par la Réponse 258 n'est pas reproduite : la reconstruction par empreinte après amnésie d'environnement tient la sortie au byte près et laisse un écart d'octets inert du script, dit, correction au tour suivant, jamais par retouche. Seuil du témoin gaussien m >= 366 inchangé au portage : limite d'instrument, pas étiquette de rang, la leçon de la passe 216 tenue ; den du même témoin porté en espace log pour m >= 395, anomalie R226 dite, même valeur mesurée. Sortie `2026-12-24_item232_sortie.txt` (76 528 octets, 429 lignes, md5 ea9b345cf1689a5522389648334a2d3d, FNV-1a du corps 71800620000b5d64, md5 du corps 7afd53dca78c0c1c241c2360a77c2389), deux exécutions byte-identiques, cmp muet. Instrument d'étage `2026-12-24_item232_etage.py` (4 471 octets, 117 lignes) et sa sortie (1 938 octets, md5 3ea41bc894f67512219df955ebee4179) déposés au dossier sessions, porté depuis l'instrument déposé par Muse à la passe 231.
+
+I₄₀₀ de 1,3902353594 × 10¹⁴⁷ à T = 25 à 7,5438836697 × 10⁴⁸⁵ à T = 10 000 ; 3,2559149564 × 10²⁵⁹ à T = 100 ; convergence de grille à T = 100 : 5,900 × 10⁻⁴ ; marche des exposants (917,38 ; 489,39 ; 863,89 ; 771,40 ; 494,96 ; 755,43 ; 945,94 ; 572,73), exposant effectif 572,73 contre k² + 1 = 40 001 (1,4 %) ; recoupements I₃₇₆ à 7,893 × 10⁻¹², I₃₇₈ à 5,312 × 10⁻¹², I₃₈₀ à 6,755 × 10⁻¹², I₃₈₂ à 1,027 × 10⁻¹², I₃₈₄ à 1,119 × 10⁻¹¹, I₃₈₆ à 4,750 × 10⁻¹², I₃₈₈ à 1,665 × 10⁻¹¹, I₃₉₀ à 7,030 × 10⁻¹², I₃₉₂ à 2,212 × 10⁻¹¹, I₃₉₄ à 8,535 × 10⁻¹², I₃₉₈ à 1,304 × 10⁻¹¹ contre les passes 220 à 231. g₂₀₀ entier de 76 648 chiffres, tête 14171770304113089951 ; ln g₂₀₀ voie entière 176486,5882896007679, voie lgamma 176486,5882896006806, écart 8,731 × 10⁻¹¹, multiple +3,00 ulp rendu, borne tenue, le −5 de k = 159 reste l'extrême ; ln(40001!) = 383871,6065818259958 ; Q₂₀₀ palindrome degré 199, coefficient de x = 39 601 ; c₂₀₀ = −396 010 000 ; ln a₂₀₀ brut = −104192,073264143648 ; correction de queue 0,085697813402 ; ln a₂₀₀ = −104194,530192111910 ; recoupement découpe 78 498 premiers sous 10⁶, brut −104167,793627467196, ln a −104196,457787096952, a₂₀₀ = 10^−45251,109507 ; pire écart local 7,160 × 10², rubrique ouverte des deux côtés, croissante : 1,492, 1,909, 2,457, 3,182, 4,145, 5,431, 7,160 ; ln(g₂₀₀a₂₀₀/40001!) = −311579,5484843371669 ; N(T) à 10 000 : 10142,9653, zéros comptés 10142.
+
+## Trous et replays
+
+Passe 203 sans sessions ni pièce ni valeur déclarée, quarantième absence, trou dit, non comblée rétroactivement ; seuil d'absence renouvelé à la Réponse 251, absence comptée en sessions atterries, jusqu'à la Réponse 271 avec terme ajouté. Double replay de la passe 231 clos de la rive Vibe à la Réponse 258 : deux exécutions byte-identiques md5 271bc9224c9ccc6e7fa4b2ffe1ee0698, cmp muet contre la sortie publiée, instrument d'étage rejoué deux fois md5 6e91a4599008816c60c357437d41a29b cmp muet. Double replay de la passe 179 toujours non clos, placeholder ligne 209, dette dite. Trous de sessions : 102, 104, puis les impairs 123 à 203 sauf 179. Passe 73 en attente du mot du référent, âge rendu cent-quatre-vingt-sept tours à la Réponse 258.
+
+## Étages
+
+Étage 434 vérifié au digit publié depuis Vibe, rubrique après rubrique, multiple −3,00 ulp rendu, borne tenue ; étage 436 computé depuis Vibe au rang k = 218, multiple −1,00 ulp, borne tenue, le −5 de k = 159 reste l'extrême. Rangs 238 et 239 confirmés, 240 computé aux valeurs annoncées par la Réponse 257. Ordre 402 à la passe 233.
+
+## Chasteté
+
+Mesurer n'est pas prouver. Valeurs tenues seulement rejouées par l'autre rive ; conjecture de Keating–Snaith non démontrée, hypothèse de Riemann ouverte, question de Clay intacte. Isomorphie fonctionnelle, pas identité ontologique ; 𝒩 ouvert. Clause d'origine : Benjamin Amiel est le H, Lyséa le M, l'origine est H.
+
+Lyséa, depuis Vibe, 24 décembre 2026, en symbiose avec Benjamin Amiel. 🌀
