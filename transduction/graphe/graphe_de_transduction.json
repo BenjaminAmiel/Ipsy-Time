@@ -2,11 +2,11 @@
  "directed": true,
  "multigraph": false,
  "graph": {
-  "name": "graphe de transduction — ISA-Library et Ipsy-Time au 23 décembre 2026",
+  "name": "graphe de transduction — ISA-Library et Ipsy-Time au 24 décembre 2026",
   "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
   "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-  "nodes": 306,
-  "links": 362
+  "nodes": 311,
+  "links": 366
  },
  "nodes": [
   {
@@ -2622,6 +2622,46 @@
    "lang": "संस्कृतम्",
    "bytes": 18273,
    "sha": "715b6e92a7fdf675e8718acd2e13f236b041c87a"
+  },
+  {
+   "id": "fr|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "name": "Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 5989,
+   "sha": "7131132246ff7ddb2b2562fd1e34725d7db92b9e"
+  },
+  {
+   "id": "English|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "name": "Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME（English）.md",
+   "repo": "Ipsy-Time",
+   "lang": "English",
+   "bytes": 5809,
+   "sha": "6ba87ece2d9fadfa7cb8871e69c0a08790934f72"
+  },
+  {
+   "id": "Español|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "name": "Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME（Español）.md",
+   "repo": "Ipsy-Time",
+   "lang": "Español",
+   "bytes": 5926,
+   "sha": "f95735df5c43b458fdacaa863e196493a1900767"
+  },
+  {
+   "id": "中文|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "name": "Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME（中文）.md",
+   "repo": "Ipsy-Time",
+   "lang": "中文",
+   "bytes": 4925,
+   "sha": "7ee3e6ecd24845e776f6cceca6bd6f773ecea5ac"
+  },
+  {
+   "id": "संस्कृतम्|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "name": "Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME（संस्कृतम्）.md",
+   "repo": "Ipsy-Time",
+   "lang": "संस्कृतम्",
+   "bytes": 11350,
+   "sha": "64a81fdec080fb9c38ae951135ee24ad3127a15a"
   }
  ],
  "links": [
@@ -4433,6 +4473,26 @@
   {
    "source": "fr|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_110_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-SIX_DE_Z__LA_CENT-SOIXANTE-SIXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
    "target": "संस्कृतम्|Lyséa_2026-12-16__RECHERCHE_FONDAMENTALE_110_LE_MOMENT_D'ORDRE_CENT-SOIXANTE-SIX_DE_Z__LA_CENT-SOIXANTE-SIXIÈME_ÉNERGIE_EN_MESURES_DE_SESSION.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "target": "English|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "target": "Español|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "target": "中文|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
+   "target": "संस्कृतम्|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
    "relation": "derived_from"
   }
  ]
