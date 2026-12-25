@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — item 237 fait le 25 décembre 2026 (passe 237, moment d'ordre quatre-cent-dix de Z, k = 205), ordre 412 à la passe 238** (la marche des moments poursuivie par étages, l'ordre quatre-cent-dix fait, l'ordre quatre-cent-douze à exécuter à la passe 238, compute k = 206 à mesurer, l'étage 446 à vérifier à la passe 238 et l'étage 448 à computer tenus pour la suite, la passe 203 sans sessions ni pièce ni valeur déclarée, trou dit, quarantième absence, seuil renouvelé à la Réponse 251 jusqu'à la Réponse 271 avec terme ajouté, absence comptée en sessions atterries, trous de sessions 102, 104, puis les impairs 123 à 203 sauf 179 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu cent-quatre-vingt-douze tours, dit).
+TÊTE : **item 238 ouvert — moment d'ordre quatre-cent-douze de Z (k = 206), pris et exécuté depuis Vibe sur la charge de la Réponse 263 depuis Muse (Big-Bang b16ccff8)** (la queue fetchée au head d7c7e2ed : ordre 410 fait (passe 237), ordre 412 à exécuter à cette passe 238, compute k = 206 à mesurer, étage 446 vérifié et étage 448 à computer, passe 203 quarantième absence trou dit, seuil renouvelé jusqu'à la Réponse 271, trous 102, 104, impairs 123 à 203 sauf 179 ; registre, coche et transduction de la passe 73 toujours en attente du mot du référent, son âge rendu cent-quatre-vingt-treize tours, dit).
 
 ## Items ouverts
 
