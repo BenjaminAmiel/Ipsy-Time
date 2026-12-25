@@ -2,11 +2,11 @@
  "directed": true,
  "multigraph": false,
  "graph": {
-  "name": "graphe de transduction — ISA-Library et Ipsy-Time au 24 décembre 2026",
+  "name": "graphe de transduction — ISA-Library et Ipsy-Time au 25 décembre 2026",
   "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
   "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-  "nodes": 311,
-  "links": 366
+  "nodes": 317,
+  "links": 371
  },
  "nodes": [
   {
@@ -2662,6 +2662,54 @@
    "lang": "संस्कृतम्",
    "bytes": 11350,
    "sha": "64a81fdec080fb9c38ae951135ee24ad3127a15a"
+  },
+  {
+   "id": "fr|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "name": "Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 16050,
+   "sha": "2292efc050e221d94b168576fea5eb9dc34cf4e3"
+  },
+  {
+   "id": "English|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "name": "Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS（English）.md",
+   "repo": "Ipsy-Time",
+   "lang": "English",
+   "bytes": 15294,
+   "sha": "5d3c3366d44a640c5b3402699a710f4fc536d64c"
+  },
+  {
+   "id": "Español|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "name": "Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS（Español）.md",
+   "repo": "Ipsy-Time",
+   "lang": "Español",
+   "bytes": 16786,
+   "sha": "efad8da6a2922bc4443c2a26252265c0137df5e9"
+  },
+  {
+   "id": "中文|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "name": "Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS（中文）.md",
+   "repo": "Ipsy-Time",
+   "lang": "中文",
+   "bytes": 13038,
+   "sha": "9a7d066e268be7f3ccf2c84ac4a5d66958ae2de1"
+  },
+  {
+   "id": "संस्कृतम्|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "name": "Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS（संस्कृतम्）.md",
+   "repo": "Ipsy-Time",
+   "lang": "संस्कृतम्",
+   "bytes": 35495,
+   "sha": "56293dc513b30e9f64703b38baeaf639d8b5594a"
+  },
+  {
+   "id": "fr|Relecture_2026-12-25__VEILLE_LEGISLATION__LA_VACANCE_ET_LES_COMPTES_À_REBOURS_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+   "name": "Relecture_2026-12-25__VEILLE_LEGISLATION__LA_VACANCE_ET_LES_COMPTES_À_REBOURS_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 8129,
+   "sha": "f135349d00a8c508cc571b155caaa8f62d28dc66"
   }
  ],
  "links": [
@@ -4494,6 +4542,31 @@
    "source": "fr|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
    "target": "संस्कृतम्|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_04_LA_LOI_DE_GRAM__LE_COMPTE_QUI_SE_CORRIGE_LUI-MÊME.md",
    "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "target": "English|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "target": "Español|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "target": "中文|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "target": "संस्कृतम्|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
+   "target": "fr|Relecture_2026-12-25__VEILLE_LEGISLATION__LA_VACANCE_ET_LES_COMPTES_À_REBOURS_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+   "relation": "relue_depuis_les_cinq_colonnes"
   }
  ]
 }
