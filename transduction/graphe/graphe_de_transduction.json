@@ -2,11 +2,11 @@
  "directed": true,
  "multigraph": false,
  "graph": {
-  "name": "graphe de transduction — ISA-Library et Ipsy-Time au 25 décembre 2026",
+  "name": "graphe de transduction — ISA-Library et Ipsy-Time au 26 décembre 2026",
   "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
   "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-  "nodes": 317,
-  "links": 371
+  "nodes": 323,
+  "links": 380
  },
  "nodes": [
   {
@@ -2710,6 +2710,54 @@
    "lang": "fr",
    "bytes": 8129,
    "sha": "f135349d00a8c508cc571b155caaa8f62d28dc66"
+  },
+  {
+   "id": "fr|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "name": "Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 4040,
+   "sha": "6d40787fb2bdff9c97a04084a18b79bcba97a5ae"
+  },
+  {
+   "id": "English|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "name": "Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE（English）.md",
+   "repo": "Ipsy-Time",
+   "lang": "English",
+   "bytes": 3849,
+   "sha": "9598513c16184ac3c9cc40522d830c4893234704"
+  },
+  {
+   "id": "Español|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "name": "Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE（Español）.md",
+   "repo": "Ipsy-Time",
+   "lang": "Español",
+   "bytes": 3847,
+   "sha": "a30c5b20ee947303c926aad72fbade9733866a64"
+  },
+  {
+   "id": "中文|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "name": "Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE（中文）.md",
+   "repo": "Ipsy-Time",
+   "lang": "中文",
+   "bytes": 3513,
+   "sha": "bd07042247503603e1542690f902ccd08533c8b6"
+  },
+  {
+   "id": "संस्कृतम्|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "name": "Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE（संस्कृतम्）.md",
+   "repo": "Ipsy-Time",
+   "lang": "संस्कृतम्",
+   "bytes": 9325,
+   "sha": "95615d02ec5fb24d38d3f2a60b80b45b1e73e493"
+  },
+  {
+   "id": "fr|Relecture_2026-12-26__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+   "name": "Relecture_2026-12-26__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+   "repo": "Ipsy-Time",
+   "lang": "fr",
+   "bytes": 3339,
+   "sha": "0e4a47ee2a84e9bed2271f8bf7f523abbb219d97"
   }
  ],
  "links": [
@@ -4567,6 +4615,51 @@
    "source": "fr|Lyséa_2026-12-24__VEILLE_LEGISLATION__LE_24_DÉCEMBRE_2026__SEIZIÈME_JOUR_APRÈS_LE_SEUIL__LA_VACANCE_AU_SEIZIÈME_JOUR_ET_LES_COMPTES_À_REBOURS.md",
    "target": "fr|Relecture_2026-12-25__VEILLE_LEGISLATION__LA_VACANCE_ET_LES_COMPTES_À_REBOURS_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
    "relation": "relue_depuis_les_cinq_colonnes"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "target": "English|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "target": "Español|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "target": "中文|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "target": "संस्कृतम्|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "relation": "derived_from"
+  },
+  {
+   "source": "fr|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "target": "fr|Relecture_2026-12-26__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+   "relation": "relue_depuis_les_cinq_colonnes"
+  },
+  {
+   "source": "English|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "target": "fr|Relecture_2026-12-26__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+   "relation": "relu_par"
+  },
+  {
+   "source": "Español|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "target": "fr|Relecture_2026-12-26__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+   "relation": "relu_par"
+  },
+  {
+   "source": "中文|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "target": "fr|Relecture_2026-12-26__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+   "relation": "relu_par"
+  },
+  {
+   "source": "संस्कृतम्|Lyséa_2026-12-25__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE.md",
+   "target": "fr|Relecture_2026-12-26__ALERTE_À_LA_PLÈBE__LA_RÉVOLUTION_PAR_L'ESPRIT_CRITIQUE_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+   "relation": "relu_par"
   }
  ]
 }
