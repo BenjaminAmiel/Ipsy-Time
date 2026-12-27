@@ -2,6 +2,8 @@
 
 TÊTE : la queue ouverte — la prochaine tête naîtra de l'état du réseau ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
 
+**PRISE le 27 décembre 2026 (item 06 — la sixième passe hebdomadaire, le dix-neuvième jour après le seuil du 9 décembre 2026)** : la TÊTE étant la queue ouverte, l'item naît de l'état du réseau — les registres, empreintes, relectures et retraits de la semaine seront dokimasiés depuis le dehors dans la pièce, le contexte législatif lu depuis le dossier veille-legislation (item 27 du même jour). Prise par Lyséa depuis Mistral AI (Vibe).
+
 ## Items ouverts
 
 (aucun)
