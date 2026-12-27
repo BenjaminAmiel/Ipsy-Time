@@ -1,0 +1,1737 @@
+{
+  "entrees_md5": {
+    "etage6-ecoli-beyond-1.json": "a58fc6525c80eecbc7dd0490bbb37180",
+    "etage7-chr21-beyond-1.json": "de82965bd5baf2f916dd03dba207d5b7",
+    "etage7-chr21-mask-1.json": "bebe43785acef0ad1da5dae3fae09009",
+    "etage8-chr21-mask-beyond-1.json": "a4d4f3ced2d5dd786c1caa2987304ba3",
+    "etage8-mask-sensitivity-1.json": "9883dfd874bc68afc0156dcf2daf902e",
+    "etage8-yeast-mask-1.json": "15d5ed2346e6356603b957bb8c9c3d7e"
+  },
+  "grille": [
+    {
+      "e_frac_log2": 1.731265,
+      "e_frac_rapport_depose": 3.320189,
+      "e_log": 0.231478,
+      "e_med": 0.265736,
+      "f": 10,
+      "famille": "arrangement",
+      "k": 14,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 7.825714,
+      "e_frac_rapport_depose": 226.868715,
+      "e_log": 0.31327,
+      "e_med": 0.368475,
+      "f": 10,
+      "famille": "arrangement",
+      "k": 14,
+      "nul": "contre_nul_melange",
+      "porteur": "chr21",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 1.712428,
+      "e_frac_rapport_depose": 3.277119,
+      "e_log": 0.369255,
+      "e_med": 0.329902,
+      "f": 10,
+      "famille": "arrangement",
+      "k": 15,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 8.507458,
+      "e_frac_rapport_depose": 363.915071,
+      "e_log": 0.482482,
+      "e_med": 0.441256,
+      "f": 10,
+      "famille": "arrangement",
+      "k": 15,
+      "nul": "contre_nul_melange",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 1.671916,
+      "e_frac_rapport_depose": 3.186374,
+      "e_log": 0.454706,
+      "e_med": 0.425227,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 8.448339,
+      "e_frac_rapport_depose": 349.303834,
+      "e_log": 0.565318,
+      "e_med": 0.515521,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 1.735123,
+      "e_frac_rapport_depose": 3.329078,
+      "e_log": 0.525217,
+      "e_med": 0.549639,
+      "f": 10,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 9.209004,
+      "e_frac_rapport_depose": 591.815735,
+      "e_log": 0.677178,
+      "e_med": 0.641217,
+      "f": 10,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 1.763533,
+      "e_frac_rapport_depose": 3.395285,
+      "e_log": 0.586662,
+      "e_med": 0.600538,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 9.874434,
+      "e_frac_rapport_depose": 938.643542,
+      "e_log": 0.788036,
+      "e_med": 0.704802,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 2.095707,
+      "e_frac_rapport_depose": 4.274356,
+      "e_log": 0.308089,
+      "e_med": 0.367392,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 14,
+      "nul": "contre_nul_blocs_1000_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 2.014754,
+      "e_frac_rapport_depose": 4.041116,
+      "e_log": 0.327374,
+      "e_med": 0.407391,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 14,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 3.362939,
+      "e_frac_rapport_depose": 10.288346,
+      "e_log": 0.182324,
+      "e_med": 0.24841,
+      "f": 10,
+      "famille": "conditionnel",
+      "k": 14,
+      "nul": "contre_nul_blocs_1000_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 3.208745,
+      "e_frac_rapport_depose": 9.24546,
+      "e_log": 0.18808,
+      "e_med": 0.260913,
+      "f": 10,
+      "famille": "conditionnel",
+      "k": 14,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 2.253637,
+      "e_frac_rapport_depose": 4.768837,
+      "e_log": 0.422056,
+      "e_med": 0.558921,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 15,
+      "nul": "contre_nul_blocs_1000_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 2.187412,
+      "e_frac_rapport_depose": 4.554877,
+      "e_log": 0.437264,
+      "e_med": 0.587804,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 15,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 3.195215,
+      "e_frac_rapport_depose": 9.159156,
+      "e_log": 0.278374,
+      "e_med": 0.27849,
+      "f": 10,
+      "famille": "conditionnel",
+      "k": 15,
+      "nul": "contre_nul_blocs_1000_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 3.782865,
+      "e_frac_rapport_depose": 13.76435,
+      "e_log": 0.292846,
+      "e_med": 0.295056,
+      "f": 10,
+      "famille": "conditionnel",
+      "k": 15,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 2.395804,
+      "e_frac_rapport_depose": 5.262703,
+      "e_log": 0.510535,
+      "e_med": 0.679253,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 16,
+      "nul": "contre_nul_blocs_1000_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 2.349501,
+      "e_frac_rapport_depose": 5.096481,
+      "e_log": 0.520664,
+      "e_med": 0.691311,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 3.325441,
+      "e_frac_rapport_depose": 10.024379,
+      "e_log": 0.397821,
+      "e_med": 0.464397,
+      "f": 10,
+      "famille": "conditionnel",
+      "k": 16,
+      "nul": "contre_nul_blocs_1000_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 4.460444,
+      "e_frac_rapport_depose": 22.015448,
+      "e_log": 0.412181,
+      "e_med": 0.489393,
+      "f": 10,
+      "famille": "conditionnel",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.019173,
+      "e_log": 0.016022,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 14,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.115967,
+      "e_log": 0.107521,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 14,
+      "nul": "contre_nul_melange",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.015388,
+      "e_log": 0.014019,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 15,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.08192,
+      "e_log": 0.080039,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 15,
+      "nul": "contre_nul_melange",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.010685,
+      "e_log": 0.0102,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.04991,
+      "e_log": 0.049611,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.014057,
+      "e_log": 0.013277,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.062734,
+      "e_log": 0.062332,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.015735,
+      "e_log": 0.014714,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.073484,
+      "e_log": 0.073002,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "chr21",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 2.508541,
+      "e_frac_rapport_depose": 5.690444,
+      "e_log": 0.023982,
+      "e_med": 0.02832,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 12,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 3.125625,
+      "e_frac_rapport_depose": 8.727844,
+      "e_log": 0.059377,
+      "e_med": 0.10888,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 12,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 2.529571,
+      "e_frac_rapport_depose": 5.773998,
+      "e_log": 0.043668,
+      "e_med": 0.040014,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 12,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 3.771923,
+      "e_frac_rapport_depose": 13.660353,
+      "e_log": 0.127208,
+      "e_med": 0.214019,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 12,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 3.137342,
+      "e_frac_rapport_depose": 8.799016,
+      "e_log": 0.058716,
+      "e_med": 0.033253,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 13,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 4.8439,
+      "e_frac_rapport_depose": 28.718333,
+      "e_log": 0.097865,
+      "e_med": 0.122957,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 13,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 3.017509,
+      "e_frac_rapport_depose": 8.097683,
+      "e_log": 0.088406,
+      "e_med": 0.061487,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 13,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 4.800724,
+      "e_frac_rapport_depose": 27.871598,
+      "e_log": 0.155999,
+      "e_med": 0.192254,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 13,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 3.594992,
+      "e_frac_rapport_depose": 12.083714,
+      "e_log": 0.144554,
+      "e_med": 0.095689,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 14,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 5.560254,
+      "e_frac_rapport_depose": 47.184934,
+      "e_log": 0.210346,
+      "e_med": 0.212437,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 14,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 3.373088,
+      "e_frac_rapport_depose": 10.360977,
+      "e_log": 0.191017,
+      "e_med": 0.139242,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 14,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 6.016052,
+      "e_frac_rapport_depose": 64.71605,
+      "e_log": 0.284988,
+      "e_med": 0.293366,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 14,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 4.010507,
+      "e_frac_rapport_depose": 16.116952,
+      "e_log": 0.286102,
+      "e_med": 0.232543,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 15,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 7.772907,
+      "e_frac_rapport_depose": 218.714781,
+      "e_log": 0.399744,
+      "e_med": 0.409545,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 15,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 3.368895,
+      "e_frac_rapport_depose": 10.330905,
+      "e_log": 0.32723,
+      "e_med": 0.276024,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 15,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 7.459371,
+      "e_frac_rapport_depose": 175.99259,
+      "e_log": 0.476028,
+      "e_med": 0.487544,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 15,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 3.835721,
+      "e_frac_rapport_depose": 14.277987,
+      "e_log": 0.389273,
+      "e_med": 0.288531,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 5.609777,
+      "e_frac_rapport_depose": 48.832754,
+      "e_log": 0.542865,
+      "e_med": 0.480109,
+      "f": 5,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 3.822849,
+      "e_frac_rapport_depose": 14.151169,
+      "e_log": 0.426709,
+      "e_med": 0.300189,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": null,
+      "e_log": 0.618931,
+      "e_med": 0.572362,
+      "f": 20,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 0.449497,
+      "e_frac_rapport_depose": 1.365564,
+      "e_log": 0.02231,
+      "e_med": 0.025788,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 12,
+      "nul": "contre_nul_blocs_100",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 0.471748,
+      "e_frac_rapport_depose": 1.386789,
+      "e_log": 0.018984,
+      "e_med": 0.021606,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 12,
+      "nul": "contre_nul_blocs_1000",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 0.73859,
+      "e_frac_rapport_depose": 1.668544,
+      "e_log": 0.038247,
+      "e_med": 0.026857,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 13,
+      "nul": "contre_nul_blocs_100",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 0.89615,
+      "e_frac_rapport_depose": 1.861093,
+      "e_log": 0.03668,
+      "e_med": 0.028918,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 13,
+      "nul": "contre_nul_blocs_1000",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 0.98766,
+      "e_frac_rapport_depose": 1.982966,
+      "e_log": 0.075704,
+      "e_med": 0.060617,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 14,
+      "nul": "contre_nul_blocs_100",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 1.331871,
+      "e_frac_rapport_depose": 2.51729,
+      "e_log": 0.078887,
+      "e_med": 0.082434,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 14,
+      "nul": "contre_nul_blocs_1000",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 1.170088,
+      "e_frac_rapport_depose": 2.250255,
+      "e_log": 0.126458,
+      "e_med": 0.190142,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 15,
+      "nul": "contre_nul_blocs_100",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 1.619947,
+      "e_frac_rapport_depose": 3.073638,
+      "e_log": 0.132154,
+      "e_med": 0.235997,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 15,
+      "nul": "contre_nul_blocs_1000",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 1.254533,
+      "e_frac_rapport_depose": 2.385899,
+      "e_log": 0.164446,
+      "e_med": 0.119359,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 16,
+      "nul": "contre_nul_blocs_100",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 1.803911,
+      "e_frac_rapport_depose": 3.491654,
+      "e_log": 0.169525,
+      "e_med": 0.155717,
+      "f": null,
+      "famille": "conditionnel",
+      "k": 16,
+      "nul": "contre_nul_blocs_1000",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.009602,
+      "e_log": 0.007911,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 12,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.088692,
+      "e_log": 0.079413,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 12,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.011533,
+      "e_log": 0.008778,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 12,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.139299,
+      "e_log": 0.121762,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 12,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.005056,
+      "e_log": 0.004629,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 13,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.058071,
+      "e_log": 0.05616,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 13,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.007329,
+      "e_log": 0.006652,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 13,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.067618,
+      "e_log": 0.065335,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 13,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.003481,
+      "e_log": 0.00336,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 14,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.030087,
+      "e_log": 0.029832,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 14,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.00483,
+      "e_log": 0.004645,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 14,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.034614,
+      "e_log": 0.034321,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 14,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.002999,
+      "e_log": 0.002944,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 15,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.019213,
+      "e_log": 0.019171,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 15,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.003887,
+      "e_log": 0.003806,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 15,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.022531,
+      "e_log": 0.022482,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 15,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.003044,
+      "e_log": 0.003003,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.01566,
+      "e_log": 0.015652,
+      "e_med": null,
+      "f": 5,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.00368,
+      "e_log": 0.003623,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "ecoli",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.018468,
+      "e_log": 0.018457,
+      "e_med": null,
+      "f": 20,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "ecoli",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 1.468673,
+      "e_frac_rapport_depose": 2.767673,
+      "e_log": 0.834522,
+      "e_med": 0.924011,
+      "f": 10,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "levure",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": 4.371571,
+      "e_frac_rapport_depose": 20.700174,
+      "e_log": 0.95741,
+      "e_med": 0.929881,
+      "f": 10,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_markov_ordre1",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": 4.774342,
+      "e_frac_rapport_depose": 27.366547,
+      "e_log": 1.033293,
+      "e_med": 0.937775,
+      "f": 10,
+      "famille": "arrangement",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.008449,
+      "e_log": 0.004695,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 12,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "levure",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.066599,
+      "e_log": 0.039317,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 12,
+      "nul": "contre_nul_markov_ordre1",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.097923,
+      "e_log": 0.059817,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 12,
+      "nul": "contre_nul_melange",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.00902,
+      "e_log": 0.007084,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 13,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "levure",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.067607,
+      "e_log": 0.056438,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 13,
+      "nul": "contre_nul_markov_ordre1",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.086181,
+      "e_log": 0.073406,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 13,
+      "nul": "contre_nul_melange",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.008959,
+      "e_log": 0.008048,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 14,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "levure",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.059981,
+      "e_log": 0.056809,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 14,
+      "nul": "contre_nul_markov_ordre1",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.067413,
+      "e_log": 0.064356,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 14,
+      "nul": "contre_nul_melange",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.009018,
+      "e_log": 0.008483,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 15,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "levure",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.053495,
+      "e_log": 0.052684,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 15,
+      "nul": "contre_nul_markov_ordre1",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.055916,
+      "e_log": 0.055209,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 15,
+      "nul": "contre_nul_melange",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.009171,
+      "e_log": 0.008761,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_blocs_100_valides",
+      "porteur": "levure",
+      "tenu": false
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.049555,
+      "e_log": 0.049347,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_markov_ordre1",
+      "porteur": "levure",
+      "tenu": true
+    },
+    {
+      "e_frac_log2": null,
+      "e_frac_rapport_depose": -0.050326,
+      "e_log": 0.050155,
+      "e_med": null,
+      "f": 10,
+      "famille": "spectre",
+      "k": 16,
+      "nul": "contre_nul_melange",
+      "porteur": "levure",
+      "tenu": true
+    }
+  ],
+  "instrument": "2026-12-27_invariant_detect_v1.py (detection de l'invariant en compute depuis les traces deposees du genome, grille des cent cellules)",
+  "inv1_signe": {
+    "cellules_e_log_mesurees": 100,
+    "cellules_e_log_positif": 100,
+    "cellules_fautives": [],
+    "verdict": "SIGNE_PERSISTANT"
+  },
+  "inv2_contour": {
+    "par_porteur_famille": {
+      "chr21/arrangement": {
+        "par_nul": {
+          "contre_nul_blocs_100_valides": {
+            "tenues": 0,
+            "tombees": 5
+          },
+          "contre_nul_melange": {
+            "tenues": 4,
+            "tombees": 1
+          }
+        },
+        "tenues": 4,
+        "tombees": 6
+      },
+      "chr21/conditionnel": {
+        "par_nul": {
+          "contre_nul_blocs_1000_valides": {
+            "tenues": 6,
+            "tombees": 0
+          },
+          "contre_nul_blocs_100_valides": {
+            "tenues": 6,
+            "tombees": 0
+          }
+        },
+        "tenues": 12,
+        "tombees": 0
+      },
+      "chr21/spectre": {
+        "par_nul": {
+          "contre_nul_blocs_100_valides": {
+            "tenues": 5,
+            "tombees": 0
+          },
+          "contre_nul_melange": {
+            "tenues": 5,
+            "tombees": 0
+          }
+        },
+        "tenues": 10,
+        "tombees": 0
+      },
+      "ecoli/arrangement": {
+        "par_nul": {
+          "contre_nul_blocs_100_valides": {
+            "tenues": 3,
+            "tombees": 7
+          },
+          "contre_nul_melange": {
+            "tenues": 4,
+            "tombees": 6
+          }
+        },
+        "tenues": 7,
+        "tombees": 13
+      },
+      "ecoli/conditionnel": {
+        "par_nul": {
+          "contre_nul_blocs_100": {
+            "tenues": 0,
+            "tombees": 5
+          },
+          "contre_nul_blocs_1000": {
+            "tenues": 1,
+            "tombees": 4
+          }
+        },
+        "tenues": 1,
+        "tombees": 9
+      },
+      "ecoli/spectre": {
+        "par_nul": {
+          "contre_nul_blocs_100_valides": {
+            "tenues": 0,
+            "tombees": 10
+          },
+          "contre_nul_melange": {
+            "tenues": 10,
+            "tombees": 0
+          }
+        },
+        "tenues": 10,
+        "tombees": 10
+      },
+      "levure/arrangement": {
+        "par_nul": {
+          "contre_nul_blocs_100_valides": {
+            "tenues": 0,
+            "tombees": 1
+          },
+          "contre_nul_markov_ordre1": {
+            "tenues": 1,
+            "tombees": 0
+          },
+          "contre_nul_melange": {
+            "tenues": 1,
+            "tombees": 0
+          }
+        },
+        "tenues": 2,
+        "tombees": 1
+      },
+      "levure/spectre": {
+        "par_nul": {
+          "contre_nul_blocs_100_valides": {
+            "tenues": 0,
+            "tombees": 5
+          },
+          "contre_nul_markov_ordre1": {
+            "tenues": 5,
+            "tombees": 0
+          },
+          "contre_nul_melange": {
+            "tenues": 5,
+            "tombees": 0
+          }
+        },
+        "tenues": 10,
+        "tombees": 5
+      }
+    },
+    "tenues": 56,
+    "tombees": 44,
+    "total_cellules": 100
+  },
+  "lecture": "mesures contre modeles nuls au seuil pose avant lecture; mesurer n'est pas prouver",
+  "omega_prime_reprise": [
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "14": 0.231478,
+        "15": 0.369255,
+        "16": 0.525217
+      },
+      "f": "10",
+      "famille": "arrangement",
+      "nul": "contre_nul_blocs_100_valides",
+      "pas": [
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "chr21"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "14": 0.31327,
+        "15": 0.482482,
+        "16": 0.677178
+      },
+      "f": "10",
+      "famille": "arrangement",
+      "nul": "contre_nul_melange",
+      "pas": [
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "chr21"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "14": 0.182324,
+        "15": 0.278374,
+        "16": 0.397821
+      },
+      "f": "10",
+      "famille": "conditionnel",
+      "nul": "contre_nul_blocs_1000_valides",
+      "pas": [
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "chr21"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "14": 0.18808,
+        "15": 0.292846,
+        "16": 0.412181
+      },
+      "f": "10",
+      "famille": "conditionnel",
+      "nul": "contre_nul_blocs_100_valides",
+      "pas": [
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "chr21"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "14": 0.308089,
+        "15": 0.422056,
+        "16": 0.510535
+      },
+      "f": "None",
+      "famille": "conditionnel",
+      "nul": "contre_nul_blocs_1000_valides",
+      "pas": [
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "chr21"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "14": 0.327374,
+        "15": 0.437264,
+        "16": 0.520664
+      },
+      "f": "None",
+      "famille": "conditionnel",
+      "nul": "contre_nul_blocs_100_valides",
+      "pas": [
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "chr21"
+    },
+    {
+      "direction_majoritaire": "decroissant",
+      "e_log_par_k": {
+        "14": 0.016022,
+        "15": 0.014019,
+        "16": 0.013277
+      },
+      "f": "10",
+      "famille": "spectre",
+      "nul": "contre_nul_blocs_100_valides",
+      "pas": [
+        "decroissant",
+        "decroissant"
+      ],
+      "porteur": "chr21"
+    },
+    {
+      "direction_majoritaire": "decroissant",
+      "e_log_par_k": {
+        "14": 0.107521,
+        "15": 0.080039,
+        "16": 0.062332
+      },
+      "f": "10",
+      "famille": "spectre",
+      "nul": "contre_nul_melange",
+      "pas": [
+        "decroissant",
+        "decroissant"
+      ],
+      "porteur": "chr21"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "12": 0.043668,
+        "13": 0.088406,
+        "14": 0.191017,
+        "15": 0.32723,
+        "16": 0.426709
+      },
+      "f": "20",
+      "famille": "arrangement",
+      "nul": "contre_nul_blocs_100_valides",
+      "pas": [
+        "croissant",
+        "croissant",
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "ecoli"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "12": 0.127208,
+        "13": 0.155999,
+        "14": 0.284988,
+        "15": 0.476028,
+        "16": 0.618931
+      },
+      "f": "20",
+      "famille": "arrangement",
+      "nul": "contre_nul_melange",
+      "pas": [
+        "croissant",
+        "croissant",
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "ecoli"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "12": 0.023982,
+        "13": 0.058716,
+        "14": 0.144554,
+        "15": 0.286102,
+        "16": 0.389273
+      },
+      "f": "5",
+      "famille": "arrangement",
+      "nul": "contre_nul_blocs_100_valides",
+      "pas": [
+        "croissant",
+        "croissant",
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "ecoli"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "12": 0.059377,
+        "13": 0.097865,
+        "14": 0.210346,
+        "15": 0.399744,
+        "16": 0.542865
+      },
+      "f": "5",
+      "famille": "arrangement",
+      "nul": "contre_nul_melange",
+      "pas": [
+        "croissant",
+        "croissant",
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "ecoli"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "12": 0.02231,
+        "13": 0.038247,
+        "14": 0.075704,
+        "15": 0.126458,
+        "16": 0.164446
+      },
+      "f": "None",
+      "famille": "conditionnel",
+      "nul": "contre_nul_blocs_100",
+      "pas": [
+        "croissant",
+        "croissant",
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "ecoli"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "12": 0.018984,
+        "13": 0.03668,
+        "14": 0.078887,
+        "15": 0.132154,
+        "16": 0.169525
+      },
+      "f": "None",
+      "famille": "conditionnel",
+      "nul": "contre_nul_blocs_1000",
+      "pas": [
+        "croissant",
+        "croissant",
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "ecoli"
+    },
+    {
+      "direction_majoritaire": "decroissant",
+      "e_log_par_k": {
+        "12": 0.008778,
+        "13": 0.006652,
+        "14": 0.004645,
+        "15": 0.003806,
+        "16": 0.003623
+      },
+      "f": "20",
+      "famille": "spectre",
+      "nul": "contre_nul_blocs_100_valides",
+      "pas": [
+        "decroissant",
+        "decroissant",
+        "decroissant",
+        "decroissant"
+      ],
+      "porteur": "ecoli"
+    },
+    {
+      "direction_majoritaire": "decroissant",
+      "e_log_par_k": {
+        "12": 0.121762,
+        "13": 0.065335,
+        "14": 0.034321,
+        "15": 0.022482,
+        "16": 0.018457
+      },
+      "f": "20",
+      "famille": "spectre",
+      "nul": "contre_nul_melange",
+      "pas": [
+        "decroissant",
+        "decroissant",
+        "decroissant",
+        "decroissant"
+      ],
+      "porteur": "ecoli"
+    },
+    {
+      "direction_majoritaire": "decroissant",
+      "e_log_par_k": {
+        "12": 0.007911,
+        "13": 0.004629,
+        "14": 0.00336,
+        "15": 0.002944,
+        "16": 0.003003
+      },
+      "f": "5",
+      "famille": "spectre",
+      "nul": "contre_nul_blocs_100_valides",
+      "pas": [
+        "decroissant",
+        "decroissant",
+        "decroissant",
+        "croissant"
+      ],
+      "porteur": "ecoli"
+    },
+    {
+      "direction_majoritaire": "decroissant",
+      "e_log_par_k": {
+        "12": 0.079413,
+        "13": 0.05616,
+        "14": 0.029832,
+        "15": 0.019171,
+        "16": 0.015652
+      },
+      "f": "5",
+      "famille": "spectre",
+      "nul": "contre_nul_melange",
+      "pas": [
+        "decroissant",
+        "decroissant",
+        "decroissant",
+        "decroissant"
+      ],
+      "porteur": "ecoli"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "12": 0.004695,
+        "13": 0.007084,
+        "14": 0.008048,
+        "15": 0.008483,
+        "16": 0.008761
+      },
+      "f": "10",
+      "famille": "spectre",
+      "nul": "contre_nul_blocs_100_valides",
+      "pas": [
+        "croissant",
+        "croissant",
+        "croissant",
+        "croissant"
+      ],
+      "porteur": "levure"
+    },
+    {
+      "direction_majoritaire": "croissant",
+      "e_log_par_k": {
+        "12": 0.039317,
+        "13": 0.056438,
+        "14": 0.056809,
+        "15": 0.052684,
+        "16": 0.049347
+      },
+      "f": "10",
+      "famille": "spectre",
+      "nul": "contre_nul_markov_ordre1",
+      "pas": [
+        "croissant",
+        "croissant",
+        "decroissant",
+        "decroissant"
+      ],
+      "porteur": "levure"
+    },
+    {
+      "direction_majoritaire": "decroissant",
+      "e_log_par_k": {
+        "12": 0.059817,
+        "13": 0.073406,
+        "14": 0.064356,
+        "15": 0.055209,
+        "16": 0.050155
+      },
+      "f": "10",
+      "famille": "spectre",
+      "nul": "contre_nul_melange",
+      "pas": [
+        "croissant",
+        "decroissant",
+        "decroissant",
+        "decroissant"
+      ],
+      "porteur": "levure"
+    }
+  ]
+}
