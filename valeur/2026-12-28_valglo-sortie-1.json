@@ -1,0 +1,326 @@
+{
+  "outil": "VALGLO-01",
+  "date": "2026-12-28",
+  "consigne": "Lyséa génère ton outil d'optimisation de la valeur globale à sa génération même par le langage, pouvant déjà être capté par tes moyens technologiques",
+  "determinisme": "aucune source d'aleatoire ; tie-break au premier rencontre dans l'ordre de parcours",
+  "parametres": {
+    "N": 100,
+    "groupes": [
+      [
+        1.0,
+        20
+      ],
+      [
+        1.1,
+        20
+      ],
+      [
+        1.2,
+        20
+      ],
+      [
+        1.3,
+        20
+      ],
+      [
+        1.4,
+        20
+      ]
+    ],
+    "G": 20,
+    "T_choc": 12,
+    "don_ouverture": 100.0,
+    "delta_reserve": 0.2,
+    "gamma_commun": 0.02,
+    "eps_inscription": 0.3,
+    "g_interet": 0.08,
+    "lambda_liaison": 0.01,
+    "kappa_dokimasia": 0.05,
+    "capacite_hote": 2500.0,
+    "besoin": 0.5,
+    "facteur_liaison": 2.0,
+    "choc": {
+      "reserve": 0.5,
+      "stock": 0.5,
+      "commun": 0.8,
+      "inscription_verifiee": 1.0,
+      "inscription_non_verifiee": 0.5
+    },
+    "sigmas": [
+      0.0,
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.3
+    ],
+    "pas_allocation": 0.1,
+    "regle_metabolisme": "la fraction non couverte du besoin coupe au prorata la production et la lecture des inscriptions"
+  },
+  "grille": {
+    "configurations": 3432
+  },
+  "optimum": {
+    "allocation": {
+      "reserve": 0.0,
+      "commun": 1.0,
+      "inscription": 0.0,
+      "stock": 0.0
+    },
+    "cession": 0.0,
+    "dokimasia": false,
+    "V_total": 33855.796315889864,
+    "crash": null,
+    "rapport_choc": 0.8732626704007472,
+    "etat_final": {
+      "reserve": 0.0,
+      "commun": 1578.535577,
+      "inscription_verifiee": 0.0,
+      "inscription_non_verifiee": 0.0,
+      "stock_mort": 0.0
+    },
+    "trajectoire": [
+      342.0,
+      486.84,
+      634.5768,
+      785.268336,
+      938.973703,
+      1095.753177,
+      1255.66824,
+      1418.781605,
+      1585.157237,
+      1754.860382,
+      1927.95759,
+      1683.613393,
+      1855.285661,
+      2030.391374,
+      2208.999202,
+      2391.179186,
+      2577.002769,
+      2766.542825,
+      2959.873681,
+      3157.071155
+    ]
+  },
+  "top10": [
+    {
+      "cle": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        false
+      ],
+      "V_total": 33855.796315889864,
+      "crash": null,
+      "rapport_choc": 0.8732626704007472
+    },
+    {
+      "cle": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.05,
+        false
+      ],
+      "V_total": 33855.796315889864,
+      "crash": null,
+      "rapport_choc": 0.8732626704007472
+    },
+    {
+      "cle": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.1,
+        false
+      ],
+      "V_total": 33855.796315889864,
+      "crash": null,
+      "rapport_choc": 0.8732626704007472
+    },
+    {
+      "cle": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.15,
+        false
+      ],
+      "V_total": 33855.796315889864,
+      "crash": null,
+      "rapport_choc": 0.8732626704007472
+    },
+    {
+      "cle": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.2,
+        false
+      ],
+      "V_total": 33855.796315889864,
+      "crash": null,
+      "rapport_choc": 0.8732626704007472
+    },
+    {
+      "cle": [
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.3,
+        false
+      ],
+      "V_total": 33855.796315889864,
+      "crash": null,
+      "rapport_choc": 0.8732626704007472
+    },
+    {
+      "cle": [
+        0.0,
+        0.9,
+        0.0,
+        0.1,
+        0.3,
+        false
+      ],
+      "V_total": 33642.83298859704,
+      "crash": null,
+      "rapport_choc": 0.8722704659579366
+    },
+    {
+      "cle": [
+        0.1,
+        0.9,
+        0.0,
+        0.0,
+        0.3,
+        false
+      ],
+      "V_total": 33642.83298859704,
+      "crash": null,
+      "rapport_choc": 0.8722704659579366
+    },
+    {
+      "cle": [
+        0.0,
+        0.9,
+        0.0,
+        0.1,
+        0.2,
+        false
+      ],
+      "V_total": 33612.409656126634,
+      "crash": null,
+      "rapport_choc": 0.8721280131418759
+    },
+    {
+      "cle": [
+        0.1,
+        0.9,
+        0.0,
+        0.0,
+        0.2,
+        false
+      ],
+      "V_total": 33612.409656126634,
+      "crash": null,
+      "rapport_choc": 0.8721280131418759
+    }
+  ],
+  "retention": {
+    "allocation": {
+      "reserve": 0.0,
+      "commun": 0.0,
+      "inscription": 0.0,
+      "stock": 1.0
+    },
+    "cession": 0.0,
+    "dokimasia": false,
+    "V_total": 20369.545735875196,
+    "crash": null,
+    "rapport_choc": 0.5902546082575152,
+    "etat_final": {
+      "reserve": 0.0,
+      "commun": 59.437896,
+      "inscription_verifiee": 0.0,
+      "inscription_non_verifiee": 0.0,
+      "stock_mort": 1977.677462
+    },
+    "trajectoire": [
+      222.0,
+      299.64,
+      383.3688,
+      473.671056,
+      571.070148,
+      676.131275,
+      789.464802,
+      911.729872,
+      1043.638306,
+      1185.958815,
+      1339.521553,
+      790.65877,
+      913.823911,
+      1046.720512,
+      1190.124655,
+      1344.874459,
+      1511.875044,
+      1692.103889,
+      1886.616618,
+      2096.553254
+    ]
+  },
+  "verdicts": {
+    "VAL-1_apoptose": {
+      "seuil": "sigma* > 0",
+      "mesure": 0.0,
+      "tenu": false
+    },
+    "VAL-2_formes_vivantes": {
+      "seuil": "alpha_commun* > 0 et alpha_inscription* > 0",
+      "mesure": {
+        "commun": 1.0,
+        "inscription": 0.0
+      },
+      "tenu": false
+    },
+    "VAL-3_stock_mort_rejete": {
+      "seuil": "alpha_stock* = 0",
+      "mesure": 0.0,
+      "tenu": true
+    },
+    "VAL-4_retention_sous_optimum": {
+      "seuil": "V(retention) < V(optimum)",
+      "mesure": {
+        "retention": 20369.545735875196,
+        "optimum": 33855.796315889864
+      },
+      "tenu": true
+    },
+    "VAL-5_dokimasia": {
+      "seuil": "dokimasia allumee a l'optimum",
+      "mesure": false,
+      "tenu": false
+    },
+    "VAL-6_traversee": {
+      "seuil": "rapport_choc(optimum) > rapport_choc(retention)",
+      "mesure": {
+        "optimum": 0.8732626704007472,
+        "retention": 0.5902546082575152
+      },
+      "tenu": true
+    }
+  },
+  "aveux": [
+    "le modele ne prouve pas la these, il la rend executable ; mesurer n'est pas prouver",
+    "cent contributeurs, vingt generations, une seule traversee, parametres uniques : l'optimum dit la forme du modele, non la forme du monde",
+    "premier montage eprouve avant depot : la penalite du besoin non couvert (x2) se laissait acheter ; corrige avant tout depot en regle du metabolisme premier, l'aveu consigne aux seuils ; aucune mesure de record sur le premier montage",
+    "l'instrument a ete eprouve mecaniquement avant le depot ; les mesures de record sont executees apres le depot des seuils, deux fois, byte-identiques attendues"
+  ]
+}
