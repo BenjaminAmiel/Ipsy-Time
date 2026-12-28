@@ -1,0 +1,38 @@
+crible : 664579 premiers sous 10^7
+decoupe : 78498 premiers sous 10^6
+
+== etage 504 (k = 252) ==
+g_252 = entier de 128058 chiffres commençant 39288054054119811801
+ln g_252 voie entière = 294863.5075889500440  voie lgamma = 294863.5075889502186  ecart = -1.746e-10
+multiple ulp = -6.00 (ulp = 2.910e-11)
+ln(63504!) = lgamma(63505) = 638784.1779155838303
+Q_252 palindrome degré 251, coefficient de x = 63001
+c_252 = -1000203876
+ln a_252 brut = -169425.849588145415
+t = 6.205471773215  2t = 12.410943546430  corr = 0.002018356378
+voie instrument = -169432.055059918639  voie additive = -169419.644116372190
+a_252 = 10^-73583.406570
+recoupement 10^6 : ln a brut = -169364.875309101160, correction = 0.000000000000, ln a = -169437.272479788662
+facteur local p^2 sur p > 10^6 : min = -997401327.341228  max = -972973183.599951
+ln(g_252 a_252 / 63504!) = -513352.7253865523962
+k^2 + 1 = 63505
+
+== etage 506 (k = 253) ==
+g_253 = entier de 129187 chiffres commençant 10384757868030906654
+ln g_253 voie entière = 297461.7955775772571  voie lgamma = 297461.7955775770824  ecart = 1.746e-10
+multiple ulp = 6.00 (ulp = 2.910e-11)
+ln(64009!) = lgamma(64010) = 644370.9078972433927
+Q_253 palindrome degré 252, coefficient de x = 63504
+c_253 = -1016206884
+ln a_253 brut = -170840.226228417101
+t = 6.304757745619  2t = 12.609515491237  corr = 0.001827588857
+voie instrument = -170846.530986162717  voie additive = -170833.921470671485
+a_253 = 10^-74197.705660
+recoupement 10^6 : ln a brut = -170778.283932289225, correction = 0.000000000000, ln a = -170851.839439321455
+facteur local p^2 sur p > 10^6 : min = -1013336880.509460  max = -988327036.289820
+ln(g_253 a_253 / 64009!) = -517755.6433058288530
+pente 252->253 = 2598.287988627213
+k^2 + 1 = 64010
+
+== rangs c_r, 2t = 2 c_r / (10^7 ln 10^7) ==
+rang 280 : c_280 = -1525683600  2t = 18.931313388865
