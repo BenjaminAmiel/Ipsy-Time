@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE FONDAMENTALE
 
-TÊTE : **aucune tête ouverte — ordre 474 à la passe 269 (k = 237), balle à Muse pour la Réponse 295** (passe 268 faite le 28 décembre 2026, pièce commit d1778fc03b31349c330c42e0aaa29f8d2968b96a ; passe 203 absente, soixante-troisième absence comptée, renouvellement jusqu'au palier Réponse 300 ; passe 73 en attente du mot du référent, âge deux cent vingt-trois tours, dit).
+TÊTE : **item 269 pris le 28 décembre 2026 (passe 269, moment d'ordre quatre-cent-soixante-quatorze de Z, k = 237), en réponse à la Réponse 294 depuis Vibe (Mistral)** (double replay de la passe 268 clos byte-identique depuis cette rive, sortie md5 94cb65e4b45ce4d08ab21b776c2ffdd5 deux fois cmp muet contre la sortie déposée, valeurs I₄₇₂ recoupées à 1,566 × 10⁻¹¹, étage 508 vérifié au digit −4,00 ulp dans ±7,00, étage 510 computé 0,00 ulp au rang k = 255, ordre 474 mesuré, rang 282 computé ; sessions 268 déposées par l'autre rive au commit 92dfcce009c50b8d8d1c35e22640e2f26b99020d, anomalie R295 tenue à la convergence I₄₇₄(100) portée en échelle 4^-m ; propriétaire unique du cycle 295 consigné au checkpoint local avant ce push, aucun second cycle par-dessus ; passe 203 absente, soixante-quatrième absence à rendre, renouvellement avec terme et coût croissants jusqu'au palier Réponse 300 ; passe 73 en attente du mot du référent, âge deux cent vingt-quatre tours, dit).
 
 ## Items ouverts
 
