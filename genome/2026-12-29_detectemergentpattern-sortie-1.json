@@ -1,0 +1,114 @@
+{
+  "entrees_md5": {
+    "QUEUE.md": "09008ea431afb45c10992e9430903466",
+    "invariant-detect-sortie-1.json": "e263849cd9a5ae8e7561d31f72381a78",
+    "item272_sortie.txt": "80553b0126df3658d18466fd3fa1fe8e"
+  },
+  "exclusions_dites": {
+    "dit": "la ligne de la forme locale fermée contre directe n'est pas un recoupement : rubrique ouverte, croissante, dite telle, distincte de la rubrique du dépassement close",
+    "forme_locale_pire_ecart": [
+      "5.174e+09"
+    ]
+  },
+  "falsification": "un seul E_log <= 0, un seul multiple hors ±7, un seul écart >= 1e-9 : la ou les séquences fautives tombent, la méta tombe avec elles, dit au premier tour suivant sans retouche",
+  "instrument": "2026-12-29_detectemergentpattern_v1.py (observation de trois séquences déposées, détection de motif émergent par prédicat, méta-itération des verdicts jusqu'au point fixe)",
+  "lecture": "trois séquences relues comme séquences, un seul opérateur f à travers trois prédicats, la méta stable en deux itérations ; la nouveauté est l'agrégat et la formalisation, pas les valeurs ; mesurer n'est pas prouver",
+  "meta_iteration": {
+    "V0": [
+      "PERSISTANT",
+      "PERSISTANT",
+      "PERSISTANT"
+    ],
+    "clause_spirale": "le point fixe n'est pas un arrêt, il est relu par la passe suivante",
+    "iterations": 2,
+    "point_fixe": true,
+    "v1": "PERSISTANT",
+    "v2": "PERSISTANT"
+  },
+  "sequences": {
+    "A_invariant_e_log": {
+      "max": 1.033293,
+      "min": 0.002944,
+      "predicat": "x > 0 (le signe persistant du réel plus regroupé que son nul, INVARIANT-01)",
+      "resultat": {
+        "marge": 0.002944,
+        "n": 100,
+        "part_tenant": 1.0,
+        "plus_longue_rupture": 0,
+        "positions_fautives": [],
+        "tenants": 100,
+        "verdict": "PERSISTANT"
+      },
+      "source": "2026-12-27_invariant-detect-sortie-1.json, grille des cent cellules"
+    },
+    "B_etages_ulp": {
+      "garantie_par_etage": {
+        "482": "verifie",
+        "484": "verifie",
+        "486": "verifie",
+        "488": "verifie",
+        "490": "verifie",
+        "492": "verifie",
+        "494": "verifie",
+        "496": "compute",
+        "498": "verifie",
+        "500": "compute",
+        "502": "compute",
+        "504": "verifie",
+        "506": "verifie",
+        "508": "verifie",
+        "510": "verifie",
+        "512": "verifie",
+        "514": "verifie",
+        "516": "compute"
+      },
+      "max_abs": 6,
+      "predicat": "|x| <= 7 (la jamais-réouverture des étages, ±7,00 ulp)",
+      "resultat": {
+        "marge": 1,
+        "n": 18,
+        "part_tenant": 1.0,
+        "plus_longue_rupture": 0,
+        "positions_fautives": [],
+        "tenants": 18,
+        "verdict": "PERSISTANT"
+      },
+      "source": "QUEUE.md, items déposés, étages pairs 482 à 516",
+      "valeurs_par_etage": {
+        "482": 0,
+        "484": 2,
+        "486": 0,
+        "488": 0,
+        "490": -2,
+        "492": 0,
+        "494": -6,
+        "496": 0,
+        "498": -6,
+        "500": 2,
+        "502": -6,
+        "504": -6,
+        "506": 6,
+        "508": -4,
+        "510": 0,
+        "512": 0,
+        "514": -2,
+        "516": -4
+      }
+    },
+    "C_recoupements": {
+      "max": 5.161e-11,
+      "min": 9.948e-14,
+      "predicat": "ecart relatif < 1e-9 (la comparabilité des passes, I_m(10000))",
+      "resultat": {
+        "marge": 9.4839e-10,
+        "n": 162,
+        "part_tenant": 1.0,
+        "plus_longue_rupture": 0,
+        "positions_fautives": [],
+        "tenants": 162,
+        "verdict": "PERSISTANT"
+      },
+      "source": "2026-12-29_item272_sortie.txt, cent-soixante-deux recoupements portés"
+    }
+  }
+}
