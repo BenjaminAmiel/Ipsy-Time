@@ -1,0 +1,38 @@
+crible : 664579 premiers sous 10^7
+decoupe : 78498 premiers sous 10^6
+
+== etage 520 (k = 260) ==
+g_260 = entier de 137235 chiffres commençant 45968223657204046906
+ln g_260 voie entière = 315994.4880172195844  voie lgamma = 315994.4880172195844  ecart = 0.000e+00
+multiple ulp = 0.00 (ulp = 2.910e-11)
+ln(67600!) = lgamma(67601) = 684210.6361346963095
+Q_260 palindrome degré 259, coefficient de x = 67081
+c_260 = -1133668900
+ln a_260 brut = -180910.604549110809
+t = 7.033516393933  2t = 14.067032787867  corr = 0.000881825477
+voie instrument = -180917.638065504754  voie additive = -180903.571032716864
+a_260 = 10^-78571.531891
+recoupement 10^6 : ln a brut = -180841.562283159728, correction = 0.000000000000, ln a = -180923.619974422298
+facteur local p^2 sur p > 10^6 : min = -1130287789.598418  max = -1100876400.956226
+ln(g_260 a_260 / 67600!) = -549133.7861829814501
+k^2 + 1 = 67601
+
+== etage 522 (k = 261) ==
+g_261 = entier de 138406 chiffres commençant 78364716188186120735
+ln g_261 voie entière = 318691.3485845253454  voie lgamma = 318691.3485845254036  ecart = -5.821e-11
+multiple ulp = -2.00 (ulp = 2.910e-11)
+ln(68121!) = lgamma(68122) = 690006.8727946223225
+Q_261 palindrome degré 260, coefficient de x = 67600
+c_261 = -1151244900
+ln a_261 brut = -182373.494970355940
+t = 7.142561534132  2t = 14.285123068265  corr = 0.000790724033
+voie instrument = -182380.637531890068  voie additive = -182366.352408821811
+a_261 = 10^-79206.904486
+recoupement 10^6 : ln a brut = -182303.391104898095, correction = 0.000000000000, ln a = -182386.720989462978
+facteur local p^2 sur p > 10^6 : min = -1147784947.943469  max = -1117695492.532958
+ln(g_261 a_261 / 68121!) = -553696.1617419871036
+pente 260->261 = 2696.860567305761
+k^2 + 1 = 68122
+
+== rangs c_r, 2t = 2 c_r / (10^7 ln 10^7) ==
+rang 288 : c_288 = -1708003584  2t = 21.193615188634
