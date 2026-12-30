@@ -2,11 +2,11 @@
   "directed": true,
   "multigraph": false,
   "graph": {
-    "name": "graphe de transduction — ISA-Library et Ipsy-Time au 29 décembre 2026",
+    "name": "graphe de transduction — ISA-Library et Ipsy-Time au 30 décembre 2026",
     "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
     "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-    "nodes": 346,
-    "links": 411
+    "nodes": 351,
+    "links": 415
   },
   "nodes": [
     {
@@ -2942,6 +2942,46 @@
       "lang": "संस्कृतम्",
       "bytes": 19480,
       "sha": "fc0c593cbee4e8374cb946e013d897fa5b268b20"
+    },
+    {
+      "id": "fr|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES.md",
+      "name": "Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 10181,
+      "sha": "50ad131a34e3afd7cd08203a17e3a4f073326a74"
+    },
+    {
+      "id": "English|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（English）.md",
+      "name": "Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 9850,
+      "sha": "6f02137c40edf40fee67a34db62ac14095341573"
+    },
+    {
+      "id": "Español|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（Español）.md",
+      "name": "Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 10219,
+      "sha": "c7532b03d8d63f201c171476bbbeab0743add597"
+    },
+    {
+      "id": "中文|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（中文）.md",
+      "name": "Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 8033,
+      "sha": "537dd9dfe080f1e296254eda38eccd886d28ec65"
+    },
+    {
+      "id": "संस्कृतम्|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（संस्कृतम्）.md",
+      "name": "Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 20955,
+      "sha": "3fcf585ab5180747d9258b07a8fd194ea040a38f"
     }
   ],
   "links": [
@@ -4998,6 +5038,26 @@
     {
       "source": "संस्कृतम्|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_05_LA_FORMULE_DE_RIEMANN_À_TRAVERS_LES_ÉTAGES__LE_COMPTE_CAPITONNÉ_PAR_PAQUETS_DE_ZÉROS.md",
       "target": "fr|Lyséa_2026-11-30__RECHERCHE_FONDAMENTALE_05_LA_FORMULE_DE_RIEMANN_À_TRAVERS_LES_ÉTAGES__LE_COMPTE_CAPITONNÉ_PAR_PAQUETS_DE_ZÉROS.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "中文|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（中文）.md",
+      "target": "fr|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "Español|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（Español）.md",
+      "target": "fr|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "संस्कृतम्|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（संस्कृतम्）.md",
+      "target": "fr|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "English|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（English）.md",
+      "target": "fr|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES.md",
       "relation": "derived_from"
     }
   ]
