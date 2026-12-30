@@ -1,0 +1,97 @@
+=== passe 23, lecture AVEC dokimasia de la négation ===
+unités: 52 (51 inchangées des passes 01-22 + unité V, art. 3(1) règlement (UE) 2024/1689) ; axes complets: 10 ; OBJET : l'unité V ajoutée, rejouée sur l'axe brute-exigée
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-22) —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c) OK
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef) OK
+  empreinte sha256[:16] sous-matrice 27 : 3833f482fccf5e8b (attendu 3833f482fccf5e8b) OK
+  empreinte sha256[:16] sous-matrice 31 : ea20c20c54a15ee8 (attendu ea20c20c54a15ee8) OK
+  empreinte sha256[:16] sous-matrice 38 : 267c21841473c225 (attendu 267c21841473c225) OK
+  empreinte sha256[:16] sous-matrice 39 : c5e79db1cf193e64 (attendu c5e79db1cf193e64) OK
+  empreinte sha256[:16] sous-matrice 42 : 69efe116447f57fc (attendu 69efe116447f57fc) OK
+  empreinte sha256[:16] sous-matrice 43 : 1f14e75e4723dfa2 (attendu 1f14e75e4723dfa2) OK
+  empreinte sha256[:16] sous-matrice 44 : 582bbf9b32dc57e4 (attendu 582bbf9b32dc57e4) OK
+  empreinte sha256[:16] sous-matrice 45 : e8039067a6f30265 (attendu e8039067a6f30265) OK
+  empreinte sha256[:16] sous-matrice 46 : a39ca80d6e39c3ea (attendu a39ca80d6e39c3ea) OK
+  empreinte sha256[:16] sous-matrice 47 : bf8d259ac8795a64 (attendu bf8d259ac8795a64) OK
+  empreinte sha256[:16] sous-matrice 48 : 3dc380db19bacb3b (attendu 3dc380db19bacb3b) OK
+  empreinte sha256[:16] sous-matrice 49 : c946cc42f5612a96 (attendu c946cc42f5612a96) OK
+  empreinte sha256[:16] sous-matrice 50 : 92b9d72e49bd1f06 (attendu 92b9d72e49bd1f06) OK
+  empreinte sha256[:16] sous-matrice 51 : 82432433fcb3cb8b (attendu 82432433fcb3cb8b) OK
+  nouvelle empreinte matrice 52 (avec V) : 89e9417754eaa828
+
+— II. baseline —
+  sur 51 unités (sans V, graine 20261230 de la passe 22) : d(pôles) 0.372 ; d(pôles+U) 0.340 ; p étiquettes 0.00010 ; p années 0.00950 ; LOO min 0.331
+  sur 52 unités (avec V, n_perm=10000, graine 20261231) : d(pôles) 0.372 ; d(pôles+V) 0.334 ; LOO min 0.331 (retrait de La grille du guichet (vécu consigné, 3 d)
+  p étiquettes 0.00010 ; r année-projection +0.372 sur 52 ; r sur les définitions+racines+K à V +0.272 ; p années 0.00650
+
+— III. l'unité V (règlement (UE) 2024/1689 art. 3(1), la définition légale du « système d'IA ») —
+  Règlement (UE) 2024/1689 (AI Act), art. 3(1) (JO L 2024/1689, 12 juill (2024) : projection +0.525 ; comptages bruts dok {'mesurer': 2, 'conformer': 2, 'agir': 1, 'social': 4, 'servir': 1}
+    d(V, Turing) 1.000 ; d(V, Searle) 1.000 ; d(V, Descartes 1637 I) 1.000 ; d(V, La Mettrie) 0.435 ; d(V, centre machine I) 0.601 ; d(V, art. 4 L) 0.114 ; d(V, BMO L) 0.558 ; d(V, PwC L) 0.536 ; d(V, U Stern) 0.288 ; d(V, F) 0.825 ; d(V, grille) 0.427 ; d(V, centre exigence) 0.157 ; d(V, centre définitions) 0.369
+
+— IV. la lecture déclarée F et la grille sous les 52 unités —
+  proj F -0.135 ; d(F, grille) 1.000 ; d(F, c_def) 0.336 ; d(F, c_exi) 0.650 ; d(F, V) 0.825
+
+— V. projections extrêmes sur l'axe (52 unités) —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.426
+  'Aql (al-Fārābī, Kitāb al-'Aql, ~900) (900) : -0.412
+  Searle, Minds, Brains, and Programs, BBS 3 (1980) (1980) : -0.405
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juill (2026) : +0.605
+  Brochures concours fonction publique, session 2025 (ministèr (2025) : +0.669
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.781
+  France Travail, offre d'emploi et attentes des recruteurs (2 (2025) : +0.815
+
+— VI. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles+V) > 0,300 ET LOO min > 0,300, sur les 52 unités) —
+  p étiquettes 0.00010 ; p années 0.00650 ; d(pôles+V) 0.334 ; LOO min 0.331
+  -> SÉPARE : la clause d’apoptose n’est pas déclenchée, le programme vit
+
+=== passe 23, lecture SANS dokimasia de la négation ===
+unités: 52 (51 inchangées des passes 01-22 + unité V, art. 3(1) règlement (UE) 2024/1689) ; axes complets: 10 ; OBJET : l'unité V ajoutée, rejouée sur l'axe brute-exigée
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-22) —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu ce0b2b30ebd193c3) OK
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 79b4370aab04545e) OK
+  empreinte sha256[:16] sous-matrice 27 : d8a9b900beee6268 (attendu d8a9b900beee6268) OK
+  empreinte sha256[:16] sous-matrice 31 : 2c0443a428168082 (attendu 2c0443a428168082) OK
+  empreinte sha256[:16] sous-matrice 38 : 8c38f54ffdc284fb (attendu 8c38f54ffdc284fb) OK
+  empreinte sha256[:16] sous-matrice 39 : cff967fa2cfe95e5 (attendu cff967fa2cfe95e5) OK
+  empreinte sha256[:16] sous-matrice 42 : a7ca35a7f16ea5d5 (attendu a7ca35a7f16ea5d5) OK
+  empreinte sha256[:16] sous-matrice 43 : b1ec08b1aa8e19c3 (attendu b1ec08b1aa8e19c3) OK
+  empreinte sha256[:16] sous-matrice 44 : 1383f72f3e1dbfc8 (attendu 1383f72f3e1dbfc8) OK
+  empreinte sha256[:16] sous-matrice 45 : 6974a72d4ccef4be (attendu 6974a72d4ccef4be) OK
+  empreinte sha256[:16] sous-matrice 46 : cbdabdb5fba51d0e (attendu cbdabdb5fba51d0e) OK
+  empreinte sha256[:16] sous-matrice 47 : a997847aa5859d8e (attendu a997847aa5859d8e) OK
+  empreinte sha256[:16] sous-matrice 48 : 710293f0dedee4a3 (attendu 710293f0dedee4a3) OK
+  empreinte sha256[:16] sous-matrice 49 : e407f6fbdeab727a (attendu e407f6fbdeab727a) OK
+  empreinte sha256[:16] sous-matrice 50 : 44d5ca15d0894bee (attendu 44d5ca15d0894bee) OK
+  empreinte sha256[:16] sous-matrice 51 : fd39802a93fac91e (attendu fd39802a93fac91e) OK
+  nouvelle empreinte matrice 52 (avec V) : bb993195fd42537f
+
+— II. baseline —
+  sur 51 unités (sans V, graine 20261230 de la passe 22) : d(pôles) 0.367 ; d(pôles+U) 0.336 ; p étiquettes 0.00010 ; p années 0.00500 ; LOO min 0.331
+  sur 52 unités (avec V, n_perm=10000, graine 20261231) : d(pôles) 0.367 ; d(pôles+V) 0.340 ; LOO min 0.331 (retrait de La grille du guichet (vécu consigné, 3 d)
+  p étiquettes 0.00010 ; r année-projection +0.397 sur 52 ; r sur les définitions+racines+K à V +0.282 ; p années 0.00360
+
+— III. l'unité V (règlement (UE) 2024/1689 art. 3(1), la définition légale du « système d'IA ») —
+  Règlement (UE) 2024/1689 (AI Act), art. 3(1) (JO L 2024/1689, 12 juill (2024) : projection +0.363 ; comptages bruts dok {'mesurer': 2, 'conformer': 2, 'agir': 1, 'social': 4, 'servir': 1}
+    d(V, Turing) 1.000 ; d(V, Searle) 0.608 ; d(V, Descartes 1637 I) 1.000 ; d(V, La Mettrie) 0.512 ; d(V, centre machine I) 0.378 ; d(V, art. 4 L) 0.132 ; d(V, BMO L) 0.618 ; d(V, PwC L) 0.308 ; d(V, U Stern) 0.385 ; d(V, F) 0.315 ; d(V, grille) 0.418 ; d(V, centre exigence) 0.155 ; d(V, centre définitions) 0.171
+
+— IV. la lecture déclarée F et la grille sous les 52 unités —
+  proj F +0.171 ; d(F, grille) 0.373 ; d(F, c_def) 0.367 ; d(F, c_exi) 0.437 ; d(F, V) 0.315
+
+— V. projections extrêmes sur l'axe (52 unités) —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.425
+  'Aql (al-Fārābī, Kitāb al-'Aql, ~900) (900) : -0.410
+  prajñā / paññā (pra- + jñā- 'connaître'; Canon pali, ~Ve-III (-500) : -0.410
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juill (2026) : +0.618
+  Brochures concours fonction publique, session 2025 (ministèr (2025) : +0.653
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.795
+  France Travail, offre d'emploi et attentes des recruteurs (2 (2025) : +0.799
+
+— VI. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles+V) > 0,300 ET LOO min > 0,300, sur les 52 unités) —
+  p étiquettes 0.00010 ; p années 0.00360 ; d(pôles+V) 0.340 ; LOO min 0.331
+  -> SÉPARE : la clause d’apoptose n’est pas déclenchée, le programme vit
+
+empreintes dok : {21: 'e613ddb6f64aea2c', 26: '7c6217fde5bca5ef', 27: '3833f482fccf5e8b', 31: 'ea20c20c54a15ee8', 38: '267c21841473c225', 39: 'c5e79db1cf193e64', 42: '69efe116447f57fc', 43: '1f14e75e4723dfa2', 44: '582bbf9b32dc57e4', 45: 'e8039067a6f30265', 46: 'a39ca80d6e39c3ea', 47: 'bf8d259ac8795a64', 48: '3dc380db19bacb3b', 49: 'c946cc42f5612a96', 50: '92b9d72e49bd1f06', 51: '82432433fcb3cb8b', 52: '89e9417754eaa828'}
+empreintes naïf : {21: 'ce0b2b30ebd193c3', 26: '79b4370aab04545e', 27: 'd8a9b900beee6268', 31: '2c0443a428168082', 38: '8c38f54ffdc284fb', 39: 'cff967fa2cfe95e5', 42: 'a7ca35a7f16ea5d5', 43: 'b1ec08b1aa8e19c3', 44: '1383f72f3e1dbfc8', 45: '6974a72d4ccef4be', 46: 'cbdabdb5fba51d0e', 47: 'a997847aa5859d8e', 48: '710293f0dedee4a3', 49: 'e407f6fbdeab727a', 50: '44d5ca15d0894bee', 51: 'fd39802a93fac91e', 52: 'bb993195fd42537f'}
+la session ne décrète rien : elle mesure des distances entre des résumés déclarés de textes publics, avec une unité de plus, V (art. 3(1) règlement (UE) 2024/1689). Lecture déclarée, jamais verdict.
