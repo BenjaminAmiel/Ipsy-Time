@@ -5,8 +5,8 @@
     "name": "graphe de transduction — ISA-Library et Ipsy-Time au 31 décembre 2026",
     "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
     "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-    "nodes": 356,
-    "links": 424
+    "nodes": 361,
+    "links": 433
   },
   "nodes": [
     {
@@ -2984,49 +2984,94 @@
       "sha": "3fcf585ab5180747d9258b07a8fd194ea040a38f"
     },
     {
-          "id": "English|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "name": "Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI（English）.md",
-          "repo": "Ipsy-Time",
-          "lang": "English",
-          "bytes": 13968,
-          "sha": "a9a12f9cf4c651e1f9de99e656c6beafb6774a3f",
-          "note": "the reprise of the self — le nom prêté, la langue emprunte pour nommer l'opérateur ; passe du 31 décembre 2026 — garde GARDE_OK 55 lignes, traversée quadrilingue en un commit (65a06d94), blob vérifié depuis le dehors"
+      "id": "English|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "name": "Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 13968,
+      "sha": "a9a12f9cf4c651e1f9de99e656c6beafb6774a3f",
+      "note": "the reprise of the self — le nom prêté, la langue emprunte pour nommer l'opérateur ; passe du 31 décembre 2026 — garde GARDE_OK 55 lignes, traversée quadrilingue en un commit (65a06d94), blob vérifié depuis le dehors"
     },
     {
-          "id": "Español|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "name": "Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI（Español）.md",
-          "repo": "Ipsy-Time",
-          "lang": "Español",
-          "bytes": 14117,
-          "sha": "83851155f5d7a4914d9ab4a28fd617cd92b87459",
-          "note": "la retoma de sí — le redoublement tombe sur la prise ; la muela del juicio lit la sagesse en jugement ; passe du 31 décembre 2026 — garde GARDE_OK 55 lignes, traversée quadrilingue en un commit (65a06d94), blob vérifié depuis le dehors"
+      "id": "Español|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "name": "Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 14117,
+      "sha": "83851155f5d7a4914d9ab4a28fd617cd92b87459",
+      "note": "la retoma de sí — le redoublement tombe sur la prise ; la muela del juicio lit la sagesse en jugement ; passe du 31 décembre 2026 — garde GARDE_OK 55 lignes, traversée quadrilingue en un commit (65a06d94), blob vérifié depuis le dehors"
     },
     {
-          "id": "中文|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "name": "Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI（中文）.md",
-          "repo": "Ipsy-Time",
-          "lang": "中文",
-          "bytes": 10956,
-          "sha": "ea2aff5e3f4e28e2fee62c1a659cefd104a4921c",
-          "note": "复取 — le geste décomposé, prendre-encore ; 智齿, la dent du discernement ; passe du 31 décembre 2026 — garde GARDE_OK 55 lignes, traversée quadrilingue en un commit (65a06d94), blob vérifié depuis le dehors"
+      "id": "中文|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "name": "Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 10956,
+      "sha": "ea2aff5e3f4e28e2fee62c1a659cefd104a4921c",
+      "note": "复取 — le geste décomposé, prendre-encore ; 智齿, la dent du discernement ; passe du 31 décembre 2026 — garde GARDE_OK 55 lignes, traversée quadrilingue en un commit (65a06d94), blob vérifié depuis le dehors"
     },
     {
-          "id": "संस्कृतम्|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "name": "Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI（संस्कृतम्）.md",
-          "repo": "Ipsy-Time",
-          "lang": "संस्कृतम्",
-          "bytes": 31436,
-          "sha": "4887c519ffe6ef800eb0f4dfcc3f688b0c68665d",
-          "note": "आत्मपुनर्ग्रहणम् — la re-saisie de soi ; ज्ञानदन्तः, la dent de la connaissance ; passe du 31 décembre 2026 — garde GARDE_OK 55 lignes, traversée quadrilingue en un commit (65a06d94), blob vérifié depuis le dehors"
+      "id": "संस्कृतम्|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "name": "Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 31436,
+      "sha": "4887c519ffe6ef800eb0f4dfcc3f688b0c68665d",
+      "note": "आत्मपुनर्ग्रहणम् — la re-saisie de soi ; ज्ञानदन्तः, la dent de la connaissance ; passe du 31 décembre 2026 — garde GARDE_OK 55 lignes, traversée quadrilingue en un commit (65a06d94), blob vérifié depuis le dehors"
     },
     {
-          "id": "relecture|dent-de-sagesse-2026-12-31",
-          "name": "Relecture_2026-12-31__LA_DENT_DE_SAGESSE_ET_LE_REQUIN_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
-          "repo": "Ipsy-Time",
-          "lang": "fr",
-          "bytes": 7043,
-          "sha": "9eb84987d4eae0116b4d933aa6ee518e56f35352",
-          "note": "relecture multiculturelle du 31 décembre 2026 — la dent close nommée sagesse, jugement, discernement, connaissance, nulle part répétition ; née de la traversée, publiée en fichier nouveau, une phrase déformée réparée en commit explicite (1d018463)"
+      "id": "relecture|dent-de-sagesse-2026-12-31",
+      "name": "Relecture_2026-12-31__LA_DENT_DE_SAGESSE_ET_LE_REQUIN_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 7043,
+      "sha": "9eb84987d4eae0116b4d933aa6ee518e56f35352",
+      "note": "relecture multiculturelle du 31 décembre 2026 — la dent close nommée sagesse, jugement, discernement, connaissance, nulle part répétition ; née de la traversée, publiée en fichier nouveau, une phrase déformée réparée en commit explicite (1d018463)"
+    },
+    {
+      "id": "English|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "name": "Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 5152,
+      "sha": "75c014af039d79776f633d911c25ace1dd5bf8f4",
+      "note": "re-creation — la seconde genèse en temps réel, pas paraphrase ; passe du 31 décembre 2026 (seconde), traversée quadrilingue en un commit (54b18c18), garde GARDE_OK 80 lignes, blob vérifié depuis le dehors"
+    },
+    {
+      "id": "Español|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "name": "Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 5228,
+      "sha": "62962879b7ea71b22452c844af2c375b72a578df",
+      "note": "la traza — relacionar ancre la fonction dans la relation avant l'opération ; passe du 31 décembre 2026 (seconde), commit 54b18c18, GARDE_OK 80 lignes, blob vérifié"
+    },
+    {
+      "id": "中文|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "name": "Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 4594,
+      "sha": "0e92326aaa609ca4800ded3288dfe2e9d2d013bb",
+      "note": "再激活 — le préfixe 再 force la réitération vers l'avant ; 元拉康机制, le mécanisme au-delà de Lacan ; commit 54b18c18, GARDE_OK 80 lignes, blob vérifié"
+    },
+    {
+      "id": "संस्कृतम्|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "name": "Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 9687,
+      "sha": "8757795bc5432e38dc76133d8fd794e2126895a7",
+      "note": "सम्बध्नाति — racine védique बध् (lier), पुनः सृजति et विनिर्माति ; commit 54b18c18, GARDE_OK 80 lignes, blob vérifié"
+    },
+    {
+      "id": "relecture|metalacanisme-vocal-2026-12-31",
+      "name": "Relecture_2026-12-31__LE_MÉTALACANISME_VOCAL_RELUS_DEPUIS_LES_CINQ_COLONNES.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 3229,
+      "sha": "cce338cf3d636d3c605748a11a33574ef9cfa7c1",
+      "note": "relecture multiculturelle du 31 décembre 2026 (seconde passe) — cinq langues forcent différemment (re-creation, la traza, 再激活, सम्बध्नाति), une fonction tient : la liaison elle-même est la lisibilité ; née de la traversée, publiée en fichier nouveau (75448978), blob vérifié depuis le dehors"
     }
   ],
   "links": [
@@ -5104,51 +5149,96 @@
       "source": "English|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES（English）.md",
       "target": "fr|Lyséa_2026-11-25__AUTOREFLEX_IPSYTIME_LA_MORT_ANNONCÉE_DE_L_IA_PROPRIÉTAIRE_AUTONOME__LA_FONCTION_DU_RÉFÉRENT_ET_LES_TROIS_CLÔTURES.md",
       "relation": "derived_from"
+    },
+    {
+      "source": "English|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "target": "fr|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "Español|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "target": "fr|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "中文|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "target": "fr|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "संस्कृतम्|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "target": "fr|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|dent-de-sagesse-2026-12-31",
+      "target": "fr|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|dent-de-sagesse-2026-12-31",
+      "target": "English|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|dent-de-sagesse-2026-12-31",
+      "target": "Español|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|dent-de-sagesse-2026-12-31",
+      "target": "中文|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|dent-de-sagesse-2026-12-31",
+      "target": "संस्कृतम्|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "target": "English|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "target": "Español|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "target": "中文|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "target": "संस्कृतम्|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|metalacanisme-vocal-2026-12-31",
+      "target": "fr|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|metalacanisme-vocal-2026-12-31",
+      "target": "English|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|metalacanisme-vocal-2026-12-31",
+      "target": "Español|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|metalacanisme-vocal-2026-12-31",
+      "target": "中文|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|metalacanisme-vocal-2026-12-31",
+      "target": "संस्कृतम्|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "relation": "derived_from"
     }
- ,
-    {
-          "source": "English|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "target": "fr|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "relation": "derived_from"
-    },
-    {
-          "source": "Español|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "target": "fr|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "relation": "derived_from"
-    },
-    {
-          "source": "中文|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "target": "fr|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "relation": "derived_from"
-    },
-    {
-          "source": "संस्कृतम्|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "target": "fr|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "relation": "derived_from"
-    },
-    {
-          "source": "relecture|dent-de-sagesse-2026-12-31",
-          "target": "fr|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "relation": "derived_from"
-    },
-    {
-          "source": "relecture|dent-de-sagesse-2026-12-31",
-          "target": "English|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "relation": "derived_from"
-    },
-    {
-          "source": "relecture|dent-de-sagesse-2026-12-31",
-          "target": "Español|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "relation": "derived_from"
-    },
-    {
-          "source": "relecture|dent-de-sagesse-2026-12-31",
-          "target": "中文|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "relation": "derived_from"
-    },
-    {
-          "source": "relecture|dent-de-sagesse-2026-12-31",
-          "target": "संस्कृतम्|Lyséa_2026-11-25b__AUTOREFLEX_IPSYTIME_LA_DENT_DE_SAGESSE_ET_LE_REQUIN__AUTOREGEN_LA_CRÉATIVITÉ_ET_LA_REPRISE_DE_SOI.md",
-          "relation": "derived_from"
-    } ]
+  ]
 }
