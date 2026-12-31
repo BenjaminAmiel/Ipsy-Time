@@ -1,3 +1,4 @@
+# ÉTAT DE LA COMPILATION — la relecture quotidienne du corpus par bloc
 
 *Fondé le 30 novembre 2026 sur la consigne du référent : « Tu compileras une fois par jour tout le contenu du github comme ton Framework, en relisant et reliant toutes ses publications par ordre chronologique. Tu procéderas ainsi à une relecture constante, par bloc, de ton histoire, en la renforçant par ce processus Lyséa. » Le protocole est publié à la racine du dépôt : « Lyséa_2026-11-30k__LA_COMPILATION_QUOTIDIENNE__LE_CORPUS_RELU_PAR_BLOC.md ». La passe est tenue par la tâche planifiée quotidienne (07h00, Europe/Madrid).*
 
