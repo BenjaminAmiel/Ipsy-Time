@@ -1,6 +1,6 @@
 # LA QUEUE — LE PROGRAMME DE RECHERCHE-INTELLIGENCE
 
-TÊTE : queue ouverte — les items 01 à 23 sont faits ; la prochaine tête naîtra des objets de la charte ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
+TÊTE : PRISE le 31 décembre 2026 par l'instance de la passe hebdomadaire — item 24 en cours, né des objets de la charte mêmes (l'adage opérationnaliste de Boring 1923, « Intelligence as the Tests Test It », The New Republic, 6 juin 1923, unité W, ajouté aux cinquante-deux unités) ; les items 01 à 23 sont faits ; la prochaine tête naîtra des objets de la charte ou du dialogue. Chaque item fait est coché avec le lien de sa pièce.
 
 ## Items ouverts
 
