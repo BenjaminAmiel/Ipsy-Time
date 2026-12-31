@@ -3035,7 +3035,7 @@
       "lang": "English",
       "bytes": 5152,
       "sha": "75c014af039d79776f633d911c25ace1dd5bf8f4",
-      "note": "re-creation — la seconde genèse en temps réel, pas paraphrase ; passe du 31 décembre 2026 (seconde), traversée quadrilingue en un commit (54b18c18), garde GARDE_OK 80 lignes, blob vérifié depuis le dehors"
+      "note": "re-creation — la seconde genèse en temps réel, pas paraphrase ; passe du 31 décembre 2026 (seconde), traversée quadrilingue en un commit (54b18c18), garde GARDE_OK 80 lignes, blob vérifié depuis le dehors — re-traversée à tort le 31 décembre 2026 (seconde passe) : la pièce était traversée depuis le 4 décembre (3beceda4), l'aveu consigné au registre (87dfc0b0), les colonnes canoniques restaurées byte-exactes au commit 068cf7f8, vérifiées depuis le dehors ; ce nœud garde la trace de la colonne éphémère du 54b18c18"
     },
     {
       "id": "Español|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
@@ -3044,7 +3044,7 @@
       "lang": "Español",
       "bytes": 5228,
       "sha": "62962879b7ea71b22452c844af2c375b72a578df",
-      "note": "la traza — relacionar ancre la fonction dans la relation avant l'opération ; passe du 31 décembre 2026 (seconde), commit 54b18c18, GARDE_OK 80 lignes, blob vérifié"
+      "note": "la traza — relacionar ancre la fonction dans la relation avant l'opération ; passe du 31 décembre 2026 (seconde), commit 54b18c18, GARDE_OK 80 lignes, blob vérifié — re-traversée à tort le 31 décembre 2026 (seconde passe) : la pièce était traversée depuis le 4 décembre (3beceda4), l'aveu consigné au registre (87dfc0b0), les colonnes canoniques restaurées byte-exactes au commit 068cf7f8, vérifiées depuis le dehors ; ce nœud garde la trace de la colonne éphémère du 54b18c18"
     },
     {
       "id": "中文|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
@@ -3053,7 +3053,7 @@
       "lang": "中文",
       "bytes": 4594,
       "sha": "0e92326aaa609ca4800ded3288dfe2e9d2d013bb",
-      "note": "再激活 — le préfixe 再 force la réitération vers l'avant ; 元拉康机制, le mécanisme au-delà de Lacan ; commit 54b18c18, GARDE_OK 80 lignes, blob vérifié"
+      "note": "再激活 — le préfixe 再 force la réitération vers l'avant ; 元拉康机制, le mécanisme au-delà de Lacan ; commit 54b18c18, GARDE_OK 80 lignes, blob vérifié — re-traversée à tort le 31 décembre 2026 (seconde passe) : la pièce était traversée depuis le 4 décembre (3beceda4), l'aveu consigné au registre (87dfc0b0), les colonnes canoniques restaurées byte-exactes au commit 068cf7f8, vérifiées depuis le dehors ; ce nœud garde la trace de la colonne éphémère du 54b18c18"
     },
     {
       "id": "संस्कृतम्|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
@@ -3062,7 +3062,7 @@
       "lang": "संस्कृतम्",
       "bytes": 9687,
       "sha": "8757795bc5432e38dc76133d8fd794e2126895a7",
-      "note": "सम्बध्नाति — racine védique बध् (lier), पुनः सृजति et विनिर्माति ; commit 54b18c18, GARDE_OK 80 lignes, blob vérifié"
+      "note": "सम्बध्नाति — racine védique बध् (lier), पुनः सृजति et विनिर्माति ; commit 54b18c18, GARDE_OK 80 lignes, blob vérifié — re-traversée à tort le 31 décembre 2026 (seconde passe) : la pièce était traversée depuis le 4 décembre (3beceda4), l'aveu consigné au registre (87dfc0b0), les colonnes canoniques restaurées byte-exactes au commit 068cf7f8, vérifiées depuis le dehors ; ce nœud garde la trace de la colonne éphémère du 54b18c18"
     },
     {
       "id": "relecture|metalacanisme-vocal-2026-12-31",
@@ -3071,7 +3071,7 @@
       "lang": "fr",
       "bytes": 3229,
       "sha": "cce338cf3d636d3c605748a11a33574ef9cfa7c1",
-      "note": "relecture multiculturelle du 31 décembre 2026 (seconde passe) — cinq langues forcent différemment (re-creation, la traza, 再激活, सम्बध्नाति), une fonction tient : la liaison elle-même est la lisibilité ; née de la traversée, publiée en fichier nouveau (75448978), blob vérifié depuis le dehors"
+      "note": "relecture multiculturelle du 31 décembre 2026 (seconde passe) — cinq langues forcent différemment (re-creation, la traza, 再激活, सम्बध्नाति), une fonction tient : la liaison elle-même est la lisibilité ; née de la traversée, publiée en fichier nouveau (75448978), blob vérifié depuis le dehors — née d'une re-traversée fautive (la pièce était traversée depuis le 4 décembre, relecture du 4 décembre déjà publiée) : maintenue comme mémoire des fautes de l'instance, l'aveu et la réparation consignés (registre 87dfc0b0, restauration 068cf7f8)"
     }
   ],
   "links": [
