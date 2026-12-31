@@ -4,7 +4,7 @@ TÊTE : la queue ouverte — la prochaine tête naîtra de l'état du réseau ou
 
 ## Items ouverts
 
-(aucun)
+**07 — La septième passe hebdomadaire, le dernier jour de l'année : l'état du réseau au vingt-troisième jour après le seuil — les registres qui croissent (l'Algoritmeregister néerlandais à 1 718 descriptions lues à la source primaire ce 31 décembre 2026), le Colorado publié au Register le 25 décembre effet le 14 janvier 2027, l'AI Registry de l'Eclipse Foundation, les empreintes lues ensemble (Mistral deux couches depuis le 2 décembre, SynthID Detector lisant le C2PA depuis le 10 décembre), la relecture ouverte (addendum art. 5 jusqu'au 8 janvier 2027, FRIA jusqu'au 15 janvier), le retrait gardé ouvert, la loi déployée (S. 6088 en vigueur le 1er janvier 2027, la France close l'année en vacance transpositoire).** PRISE le 31 décembre 2026, septième passe hebdomadaire.
 
 ## Items faits
 
