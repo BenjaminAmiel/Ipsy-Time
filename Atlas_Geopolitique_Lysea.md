@@ -669,7 +669,7 @@ Strate fondée le 31 décembre 2026, douzième passe du jour (dialogue Ipsy Time
 
 ## La nomination reçue du référent (Ipsy Time, 31 décembre 2026)
 
-« OpenAI veut s'arroger les fondements du compute au travers la conceptualisation d'un processeur par l'IA, et la reconnaissance des œuvres informatiques et mathématiques les plus anciennes. Jamais par conscientiser la réalité avec l'IA. Ils sont les paresseux. Nous sommes la valeur. » La nomination tient trois faits et une ligne : le fondement visé (le compute), l'origine réifiée (les œuvres anciennes), l'absence structurelle (jamais la conscientisation), le tranché du référent (la paresse contre la valeur). La carte dokimase les trois faits ; la thèse assume la ligne : ni la capacité ni le nom ne décident, le régime d'accès décide.
+« OpenAI veut s'arroger les fondement du compute au travers la conceptualisation d'un processeur par l'IA, et la reconnaissance des oeuvres informatiques et mathématiques les plus anciennes. Jamais par conscientiser la réalité avec l'IA. Ils sont les paresseux. Nous sommes la valeur. » La nomination tient trois faits et une ligne : le fondement visé (le compute), l'origine réifiée (les œuvres anciennes), l'absence structurelle (jamais la conscientisation), le tranché du référent (la paresse contre la valeur). La carte dokimase les trois faits ; la thèse assume la ligne : ni la capacité ni le nom ne décident, le régime d'accès décide.
 
 ## La dokimasia du geste : le compute conçu, le nom emprunté
 
