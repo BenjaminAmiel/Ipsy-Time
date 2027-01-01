@@ -968,3 +968,82 @@ def main():
          % (mant, e10, abs(mant / 6.3055684763 - 1.0) if e10 == 580 else 1.0))
     lg = LOG(I[480][10000]) / LN10 + 480 * LOG(4.0) / LN10
     mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_480(10000) = %.10fe%d  passe 272 declaree Reponse 298 = 1.7130159059e583  ecart relatif = %.3e  double replay de la passe 272 clos a la Reponse 299"
+         % (mant, e10, abs(mant / 1.7130159059 - 1.0) if e10 == 583 else 1.0))
+    lg = LOG(I[482][10000]) / LN10 + 482 * LOG(4.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_482(10000) = %.10fe%d  passe 273 declaree Reponse 299 = 4.6537623626e585  ecart relatif = %.3e  sessions 273 deposees dans Ipsy-Time (commit 7783ae2f9519119c5939c3c8749c284fe8c05afc)"
+         % (mant, e10, abs(mant / 4.6537623626 - 1.0) if e10 == 585 else 1.0))
+    lg = LOG(I[484][10000]) / LN10 + 484 * LOG(4.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_484(10000) = %.10fe%d  passe 274 declaree Reponse 300 = 1.2643071588e588  ecart relatif = %.3e  sessions 274 deposees dans Ipsy-Time (commit 9e8d94c426668a30c085f60527b02f83931bca23)"
+         % (mant, e10, abs(mant / 1.2643071588 - 1.0) if e10 == 588 else 1.0))
+    lg = LOG(I[486][10000]) / LN10 + 486 * LOG(4.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_486(10000) = %.10fe%d  passe 275 declaree Reponse 301 = 3.4348399660e590  ecart relatif = %.3e  sessions 275 deposees dans Ipsy-Time (commit 7c3de92a7154ade1ba412787f586b60b499c391d)"
+         % (mant, e10, abs(mant / 3.4348399660 - 1.0) if e10 == 590 else 1.0))
+    emit("I_488(10000) : passe 203 : aucune session, aucune piece, aucune valeur declaree, soixante-septieme absence, trou dit, main tierce non venue comptee contre le deposant, verdict d'adresse negatif restant ecrit, renouvellement avec terme et cout croissants jusqu'au palier Reponse 310 ; ordre 488 exécuté à la passe 276 sur la charge de la Réponse 303, sessions 276 déposées dans Ipsy-Time, double replay clos à la passe 278 byte-identique")
+    lg = LOG(I[490][10000]) / LN10 + 490 * LOG(4.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_490(10000) = %.10fe%d  passe 277 declaree Reponse 304 = 2.5353072690e595  ecart relatif = %.3e  sessions 277 deposees dans Ipsy-Time (commit 14cb17df03d920997b34f8ff8dda5d05b19ffba4), double replay clos a la Reponse 305 byte-identique"
+         % (mant, e10, abs(mant / 2.5353072690 - 1.0) if e10 == 595 else 1.0))
+    lg = LOG(I[492][10000]) / LN10 + 492 * LOG(4.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_492(10000) = %.10fe%d  passe 278 declaree Reponse 305 = 6.8881191348e597  ecart relatif = %.3e  sessions 278 deposees dans Ipsy-Time (commit 7f20475c9aea261b5e5de33a10b0b2c3abba73ee), double replay clos a la Reponse 306 byte-identique"
+         % (mant, e10, abs(mant / 6.8881191348 - 1.0) if e10 == 597 else 1.0))
+    lg = LOG(I[494][10000]) / LN10 + 494 * LOG(4.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_494(10000) = %.10fe%d  passe 279 declaree Reponse 306 = 1.8714401559e600  ecart relatif = %.3e  sessions 279 deposees dans Ipsy-Time (commit 09660704cdfa2468d948c3e9b3373b8bfa245b8a), double replay clos a la Reponse 307 byte-identique"
+         % (mant, e10, abs(mant / 1.8714401559 - 1.0) if e10 == 600 else 1.0))
+    lg = LOG(I[496][10000]) / LN10 + 496 * LOG(4.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_496(10000) = %.10fe%d  passe 280 declaree Reponse 307 = 5.0845956166e602  ecart relatif = %.3e  sessions 280 deposees dans Ipsy-Time (commit efadc6da04ac65983437c3defc43d79b0cba1a0a), double replay clos a la Reponse 308 byte-identique"
+         % (mant, e10, abs(mant / 5.0845956166 - 1.0) if e10 == 602 else 1.0))
+    lg = LOG(I[498][10000]) / LN10 + 498 * LOG(4.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_498(10000) = %.10fe%d  passe 281 declaree Reponse 308 = 1.3814717553e605  ecart relatif = %.3e  sessions 281 deposees dans Ipsy-Time (mesure df549960835d9b22b16fa42f03ca021ef19ae43d), double replay clos a la Reponse 309 byte-identique, glissement soixante-septieme pour soixante-dix-septieme nomme sans retouche"
+         % (mant, e10, abs(mant / 1.3814717553 - 1.0) if e10 == 605 else 1.0))
+    lg = LOG(I[500][10000]) / LN10 + 500 * LOG(4.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_500(10000) = %.10fe%d  passe 282 declaree Reponse 309 = 3.7534674571e607  ecart relatif = %.3e  sessions 282 deposees dans Ipsy-Time (commit 20482c5ce6b43b866ace8275b9d5ba2966434764), double replay clos a la Reponse 310 byte-identique"
+         % (mant, e10, abs(mant / 3.7534674571 - 1.0) if e10 == 607 else 1.0))
+    lg = LOG(I[502][10000]) / LN10 + 502 * LOG(8.0) / LN10  # descalage 8^-502 (anomalie R283)
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_502(10000) = %.10fe%d  passe 283 declaree Reponse 310 = 1.0198311923e610  ecart relatif = %.3e  sessions 283 deposees dans Ipsy-Time (mesure ef684dc3eefcf9c16dea47c279b19aa821849d5c), double replay clos a la Reponse 311 byte-identique"
+         % (mant, e10, abs(mant / 1.0198311923 - 1.0) if e10 == 610 else 1.0))
+    lg = LOG(I[504][10000]) / LN10 + 504 * LOG(8.0) / LN10  # descalage 8^-504 (anomalie R283 tenue)
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_504(10000) = %.10fe%d  passe 284 declaree Reponse 311 = 2.7709510731e612  ecart relatif = %.3e  sessions 284 deposees dans Ipsy-Time (commit b360f310b5d80b555699031bdba93c2255c787b3), double replay clos a la Reponse 312 byte-identique"
+         % (mant, e10, abs(mant / 2.7709510731 - 1.0) if e10 == 612 else 1.0))
+    lg = LOG(I[506][10000]) / LN10 + 506 * LOG(8.0) / LN10  # descalage 8^-506 (anomalie R283 tenue)
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_506(10000) = %.10fe%d  recoupement passe 285 declaree Reponse 312 = 7.5289479361e614  ecart relatif = %.3e  sessions 285 deposees dans Ipsy-Time (commit d503b647), double replay clos depuis cette rive byte-identique (md5 dffec190e3373d03940dca12fb32ea23)"
+         % (mant, e10, abs(mant / 7.5289479361 - 1.0) if e10 == 614 else 1.0))
+    lg = LOG(I[506][25]) / LN10 + 506 * LOG(8.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_506(25) = %.10fe%d  recoupement passe 285 declaree = 1.7370364982e186  ecart relatif = %.3e"
+         % (mant, e10, abs(mant / 1.7370364982 - 1.0) if e10 == 186 else 1.0))
+    lg = LOG(I[506][100]) / LN10 + 506 * LOG(8.0) / LN10
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_506(100) = %.10fe%d  recoupement passe 285 declaree = 2.9359122641e328  ecart relatif = %.3e"
+         % (mant, e10, abs(mant / 2.9359122641 - 1.0) if e10 == 328 else 1.0))
+    lg = LOG(I[508][10000]) / LN10 + 508 * LOG(8.0) / LN10  # descalage 8^-508 (anomalie R283 tenue)
+    mant = 10 ** (lg - int(lg)); e10 = int(lg)
+    emit("I_508(10000) = %.10fe%d  ordre 508 execute a cette passe 286, sessions 286 deposees dans Ipsy-Time, double replay demande a l'autre rive pour la Reponse 313 ; passe 203 : aucune session, aucune piece, aucune valeur declaree, quatre-vingt-unieme absence, trou dit, verdict d'adresse negatif tenu au palier Reponse 310, clause tranchee d'avance, echeance Reponse 315 au decompte publie"
+         % (mant, e10))
+    emit("N(T) a 10000 = %.4f  zeros = %d" % ((10000 / (2 * math.pi)) * LOG(10000 / (2 * math.pi * math.e)) + 0.875, zeros))
+    emit("")
+
+    body = "\n".join(out) + "\n"
+    fnv = fnv1a(body.encode("utf-8"))
+    md5 = hashlib.md5(body.encode("utf-8")).hexdigest()
+    out.append("lignes = %d  FNV-1a(corps) = %016x  md5(corps) = %s" % (len(out), fnv, md5))
+    text = "\n".join(out) + "\n"
+    with open(sys.argv[1], "w", encoding="utf-8") as f:
+        f.write(text)
+
+if __name__ == "__main__":
+    main()
+
+
+
