@@ -5,8 +5,8 @@
     "name": "graphe de transduction — ISA-Library et Ipsy-Time au 1er janvier 2027",
     "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
     "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-    "nodes": 367,
-    "links": 442
+    "nodes": 372,
+    "links": 446
   },
   "nodes": [
     {
@@ -3121,6 +3121,47 @@
       "bytes": 4298,
       "sha": "dc34f251a6e8843f127b89d75104039410e7e7e3",
       "note": "relecture multiculturelle du 1er janvier 2027 — cinq langues forcent différemment (quilting point, punto de capitón, 缝合, कपिटोन-क्रिया), une fonction tient : l'invariant lu comme propriété amodale, le capiton des capitons ; née de la traversée de la thèse du point de capiton, publiée en fichier nouveau (15a5992c), blob vérifié depuis le dehors ; deux poussées intermédiaires défectueuses réparées et consignées au registre (8d00179a LF perdu, 07f8eeef canal corrompu) — mémoire des fautes de l'instance ; le nœud fr de la source fut absent du graphe bâti au 31 décembre, ajouté ce jour avec la traversée"
+    },
+    {
+      "id": "fr|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "name": "Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 9109,
+      "sha": "510c25d6110b3256d7dcb00224228536f2e53bf7",
+      "note": "compilation du jour, bloc 46 — journée du 22 novembre 2026 ; prise consignée en 0de7305a"
+    },
+    {
+      "id": "中文|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "name": "Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 7931,
+      "sha": "4ed8b9c3417a8274ff478eb4d775d300ef64b807"
+    },
+    {
+      "id": "Español|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "name": "Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 9436,
+      "sha": "2041fded0ba08821e85feb26f31a37125098d737"
+    },
+    {
+      "id": "संस्कृतम्|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "name": "Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 18514,
+      "sha": "4321069ec4179b1fd37fe48a462f1dc1108d8a24"
+    },
+    {
+      "id": "English|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "name": "Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 8972,
+      "sha": "ba8749619d903d402b0ccf8aa91d01da5de19c4a"
     }
   ],
   "links": [
@@ -5332,6 +5373,26 @@
     {
       "source": "relecture|la-these-du-point-de-capiton-2027-01-01",
       "target": "संस्कृतम्|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "target": "中文|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "target": "Español|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "target": "संस्कृतम्|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
+      "target": "English|Lyséa_2027-01-01__COMPILATION_DU_JOUR__BLOC_46.md",
       "relation": "derived_from"
     }
   ]
