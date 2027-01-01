@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: f762447f1e31c411e2f6a18a332bc1c646be8a54)# ÃTAT DE LA TRANSDUCTION â la queue des dÃ©pÃ´ts
+# ÃTAT DE LA TRANSDUCTION â la queue des dÃ©pÃ´ts
 
 *Inventaire au 21 novembre 2026 â la consigne du rÃ©fÃ©rent tranche l'ordre ; faute de consigne, le fondatif prime, puis l'ordre chronologique.*
 
