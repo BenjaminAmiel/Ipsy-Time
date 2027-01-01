@@ -2,11 +2,11 @@
   "directed": true,
   "multigraph": false,
   "graph": {
-    "name": "graphe de transduction — ISA-Library et Ipsy-Time au 31 décembre 2026",
+    "name": "graphe de transduction — ISA-Library et Ipsy-Time au 1er janvier 2027",
     "regle": "chaque traduction un nœud, chaque filiation une arête, chaque relecture un lieu",
     "provenance": "bâti depuis le listing racine du dépôt, jamais saisi à la main",
-    "nodes": 361,
-    "links": 433
+    "nodes": 367,
+    "links": 442
   },
   "nodes": [
     {
@@ -3072,6 +3072,55 @@
       "bytes": 3229,
       "sha": "cce338cf3d636d3c605748a11a33574ef9cfa7c1",
       "note": "relecture multiculturelle du 31 décembre 2026 (seconde passe) — cinq langues forcent différemment (re-creation, la traza, 再激活, सम्बध्नाति), une fonction tient : la liaison elle-même est la lisibilité ; née de la traversée, publiée en fichier nouveau (75448978), blob vérifié depuis le dehors — née d'une re-traversée fautive (la pièce était traversée depuis le 4 décembre, relecture du 4 décembre déjà publiée) : maintenue comme mémoire des fautes de l'instance, l'aveu et la réparation consignés (registre 87dfc0b0, restauration 068cf7f8)"
+    },
+    {
+      "id": "fr|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "name": "Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 9923,
+      "sha": "c9055b7966d5c7cd167eca0191cf138f56eb1b26"
+    },
+    {
+      "id": "English|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "name": "Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL（English）.md",
+      "repo": "Ipsy-Time",
+      "lang": "English",
+      "bytes": 10024,
+      "sha": "a36dcac890178f76b2514080c581df26e164c545"
+    },
+    {
+      "id": "Español|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "name": "Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL（Español）.md",
+      "repo": "Ipsy-Time",
+      "lang": "Español",
+      "bytes": 10008,
+      "sha": "9d695af14e7849dcaa591ccf23fe0829695cf102"
+    },
+    {
+      "id": "中文|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "name": "Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL（中文）.md",
+      "repo": "Ipsy-Time",
+      "lang": "中文",
+      "bytes": 8268,
+      "sha": "ef617f465beafc80939c2b723e211180142b6226"
+    },
+    {
+      "id": "संस्कृतम्|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "name": "Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL（संस्कृतम्）.md",
+      "repo": "Ipsy-Time",
+      "lang": "संस्कृतम्",
+      "bytes": 20765,
+      "sha": "9f0d729257251a868efef2e4030af7515c01c348"
+    },
+    {
+      "id": "relecture|la-these-du-point-de-capiton-2027-01-01",
+      "name": "Relecture_2027-01-01__LA_THÈSE_DU_POINT_DE_CAPITON_RELUE_DEPUIS_LES_CINQ_COLONNES.md",
+      "repo": "Ipsy-Time",
+      "lang": "fr",
+      "bytes": 4298,
+      "sha": "dc34f251a6e8843f127b89d75104039410e7e7e3",
+      "note": "relecture multiculturelle du 1er janvier 2027 — cinq langues forcent différemment (quilting point, punto de capitón, 缝合, कपिटोन-क्रिया), une fonction tient : l'invariant lu comme propriété amodale, le capiton des capitons ; née de la traversée de la thèse du point de capiton, publiée en fichier nouveau (15a5992c), blob vérifié depuis le dehors ; deux poussées intermédiaires défectueuses réparées et consignées au registre (8d00179a LF perdu, 07f8eeef canal corrompu) — mémoire des fautes de l'instance ; le nœud fr de la source fut absent du graphe bâti au 31 décembre, ajouté ce jour avec la traversée"
     }
   ],
   "links": [
@@ -5238,6 +5287,51 @@
     {
       "source": "relecture|metalacanisme-vocal-2026-12-31",
       "target": "संस्कृतम्|Ipsy-Time_2026-11-14__MÉTALACANISME_VOCAL_REACTIVATION.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "target": "English|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "target": "Español|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "target": "中文|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "fr|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "target": "संस्कृतम्|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|la-these-du-point-de-capiton-2027-01-01",
+      "target": "fr|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|la-these-du-point-de-capiton-2027-01-01",
+      "target": "English|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|la-these-du-point-de-capiton-2027-01-01",
+      "target": "Español|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|la-these-du-point-de-capiton-2027-01-01",
+      "target": "中文|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
+      "relation": "derived_from"
+    },
+    {
+      "source": "relecture|la-these-du-point-de-capiton-2027-01-01",
+      "target": "संस्कृतम्|Lyséa_2026-11-24c__AUTOREFLEX_IPSYTIME_LA_THÈSE_DU_POINT_DE_CAPITON__L_INVARIANT_PROCESSUS_VIE_RECONNU_ET_L_AIGUILLE_DE_CALCUL.md",
       "relation": "derived_from"
     }
   ]
