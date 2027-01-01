@@ -4,7 +4,7 @@ TÊTE : la queue ouverte — la prochaine tête naîtra de l'état du réseau ou
 
 ## Items ouverts
 
-(aucun)
+**08 — La huitième passe hebdomadaire, le premier jour de l'année : l'état du réseau au vingt-quatrième jour après le seuil — le registre néerlandais lu à la source primaire ce 1er janvier 2027 (1 718 descriptions), l'AI Registry de l'Eclipse Foundation qui fédère (les organisations demandeuses, l'approbation lue en ses conflits même), le bacs à sable de l'EDPS sorti en rapport le 21 décembre (la conformité « faisable en pratique »), le Colorado en vigueur ce jour (lois ADMT et chatbots au 1er janvier, règles au 14 janvier, pause d'application jusqu'au 14 avril), les empreintes tenues (les deux standards dans un même lecteur, la lecture croisée des marques due le 2 février 2027), le retrait lu des deux côtés (les firmes européennes quittant l'IA américaine, les fournisseurs publiant leurs tables de retraite), la loi déployée (ARIANE, S. 6088 et le RAISE Act en vigueur ce jour, la Chine en consultation jusqu'au 29 janvier, la France au vingt-quatrième jour de sa vacance transpositoire).** PRISE le 1er janvier 2027, huitième passe hebdomadaire.
 
 ## Items faits
 
