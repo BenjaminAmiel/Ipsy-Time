@@ -1,0 +1,38 @@
+crible : 664579 premiers sous 10^7
+decoupe : 78498 premiers sous 10^6
+
+== etage 536 (k = 268) ==
+g_268 = entier de 146755 chiffres commençant 90821413893616065261
+ln g_268 voie entière = 337915.7790472488268  voie lgamma = 337915.7790472487686  ecart = 5.821e-11
+multiple ulp = 2.00 (ulp = 2.910e-11)
+ln(71824!) = lgamma(71825) = 731316.6077030975139
+Q_268 palindrome degré 267, coefficient de x = 71289
+c_268 = -1280065284
+ln a_268 brut = -192783.767103967810
+t = 7.941789847387  2t = 15.883579694775  corr = 0.000355569493
+voie instrument = -192791.708893815201  voie additive = -192775.825314120419
+a_268 = 10^-83728.375329
+recoupement 10^6 : ln a brut = -192705.888359671750, correction = 0.000000000000, ln a = -192798.542574557941
+facteur local p^2 sur p > 10^6 : min = -1276009405.706819  max = -1240801958.575133
+ln(g_268 a_268 / 71824!) = -586192.5375496639172
+k^2 + 1 = 71825
+
+== etage 538 (k = 269) ==
+g_269 = entier de 147970 chiffres commençant 16323411505880286137
+ln g_269 voie entière = 340711.7036405089893  voie lgamma = 340711.7036405089311  ecart = 5.821e-11
+multiple ulp = 2.00 (ulp = 2.910e-11)
+ln(72361!) = lgamma(72362) = 737323.3339298017090
+Q_269 palindrome degré 268, coefficient de x = 71824
+c_269 = -1299314116
+ln a_269 brut = -194295.255683322961
+t = 8.061213583397  2t = 16.122427166794  corr = 0.000315543634
+voie instrument = -194303.316896906355  voie additive = -194287.194469739567
+a_269 = 10^-84384.858344
+recoupement 10^6 : ln a brut = -194216.216063218453, correction = 0.000000000000, ln a = -194310.263555024751
+facteur local p^2 sur p > 10^6 : min = -1295166523.231834  max = -1259172480.245328
+ln(g_269 a_269 / 72361!) = -590914.9471861990169
+pente 268->269 = 2795.924593260163
+k^2 + 1 = 72362
+
+== rangs c_r, 2t = 2 c_r / (10^7 ln 10^7) ==
+rang 298 : c_298 = -1958328009  2t = 24.299744230437
