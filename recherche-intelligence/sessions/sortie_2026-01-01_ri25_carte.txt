@@ -1,0 +1,803 @@
+=== passe 25, lecture AVEC dokimasia de la négation ===
+unités: 53 (53 inchangées des passes 01-24, aucune ajoutée) ; axes complets: 10 ; OBJET : la carte complète des objets de la charte, rejouée sur le plan (année × axe brute-exigée)
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-24) —
+  empreinte sha256[:16] sous-matrice 21 : e613ddb6f64aea2c (attendu e613ddb6f64aea2c) OK
+  empreinte sha256[:16] sous-matrice 26 : 7c6217fde5bca5ef (attendu 7c6217fde5bca5ef) OK
+  empreinte sha256[:16] sous-matrice 27 : 3833f482fccf5e8b (attendu 3833f482fccf5e8b) OK
+  empreinte sha256[:16] sous-matrice 31 : ea20c20c54a15ee8 (attendu ea20c20c54a15ee8) OK
+  empreinte sha256[:16] sous-matrice 38 : 267c21841473c225 (attendu 267c21841473c225) OK
+  empreinte sha256[:16] sous-matrice 39 : c5e79db1cf193e64 (attendu c5e79db1cf193e64) OK
+  empreinte sha256[:16] sous-matrice 42 : 69efe116447f57fc (attendu 69efe116447f57fc) OK
+  empreinte sha256[:16] sous-matrice 43 : 1f14e75e4723dfa2 (attendu 1f14e75e4723dfa2) OK
+  empreinte sha256[:16] sous-matrice 44 : 582bbf9b32dc57e4 (attendu 582bbf9b32dc57e4) OK
+  empreinte sha256[:16] sous-matrice 45 : e8039067a6f30265 (attendu e8039067a6f30265) OK
+  empreinte sha256[:16] sous-matrice 46 : a39ca80d6e39c3ea (attendu a39ca80d6e39c3ea) OK
+  empreinte sha256[:16] sous-matrice 47 : bf8d259ac8795a64 (attendu bf8d259ac8795a64) OK
+  empreinte sha256[:16] sous-matrice 48 : 3dc380db19bacb3b (attendu 3dc380db19bacb3b) OK
+  empreinte sha256[:16] sous-matrice 49 : c946cc42f5612a96 (attendu c946cc42f5612a96) OK
+  empreinte sha256[:16] sous-matrice 50 : 92b9d72e49bd1f06 (attendu 92b9d72e49bd1f06) OK
+  empreinte sha256[:16] sous-matrice 51 : 82432433fcb3cb8b (attendu 82432433fcb3cb8b) OK
+  empreinte sha256[:16] sous-matrice 52 : 89e9417754eaa828 (attendu 89e9417754eaa828) OK
+  empreinte sha256[:16] sous-matrice 53 : 7f511e6bdf7dca01 (attendu 7f511e6bdf7dca01) OK
+
+— II. baseline 53 rejouée (graine 20261232, celle de la passe 24) puis carte à la graine 20270101 —
+  baseline 53 (graine 20261232) : d(pôles) 0.372 ; d(pôles+W) 0.366 ; p étiquettes 0.00010 ; p années 0.00720 ; LOO min 0.331
+  carte 53 (graine 20270101, n_perm=10000) : d(pôles) 0.372 ; LOO min 0.331 (retrait de La grille du guichet (vécu consigné, 3 d)
+  p étiquettes 0.00010 ; p années 0.00620 ; r année-projection +0.367 sur 53 ; r sur définitions+racines+K à W +0.269
+
+— III. la carte complète : les 53 projections sur l'axe brute-exigée, triées du pôle définitions au pôle exigences —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.426
+  'Aql (al-Fārābī, Kitāb al-'Aql, ~900) (900) : -0.412
+  Searle, Minds, Brains, and Programs, BBS 3 (1980) (1980) : -0.405
+  prajñā / paññā (pra- + jñā- 'connaître'; Canon pali, ~Ve-IIIe si (-500) : -0.405
+  zhi 智 (Shuowen Jiezi, Xu Shen, ~100 apr. J.-C.) (100) : -0.405
+  Prajñā (Canon pali, ~Ve-IIIe av. J.-C.) (-400) : -0.395
+  Noûs (Aristote, De Anima III, ~330 av. J.-C.) (-330) : -0.379
+  Gould (1981) (1981) : -0.242
+  Wechsler (1939) (1939) : -0.139
+  La perception de l'IA (Lyséa, déclarée lecture, 2026) (2026) : -0.135
+  Galton (Hereditary Genius, 1869) (1869) : -0.104
+  Piaget, La naissance de l'intelligence chez l'enfant (1936) (1936) : -0.076
+  Spearman (1904) (1904) : -0.038
+  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pensée créa (2023) : -0.038
+  Binet-Simon (1905) (1905) : -0.013
+  Descartes, Discours de la méthode, Ve partie (1637) (1637) : +0.000
+  Turing, Computing Machinery and Intelligence, Mind LIX (1950) (1950) : +0.000
+  buddhi (Rig-Veda, ~XIIe-Xe siècle av. J.-C., racine budh-) (-1200) : +0.000
+  Phronesis (Aristote, Éthique à Nicomaque, Livre VI, ~350 av. J.- (-350) : +0.015
+  Cattell (1963) (1963) : +0.036
+  Conceptions états-uniennes populaires (Sternberg, 1981) (1981) : +0.046
+  Boring, « Intelligence as the Tests Test It », The New Republic, (1923) : +0.056
+  Gardner (1983) (1983) : +0.058
+  Zhi 智 (Analectes, ~500-300 av. J.-C.) (-400) : +0.065
+  noûs / nóos (Homère, Iliade et Odyssée, ~VIIIe siècle av. J.-C.) (-800) : +0.069
+  Salovey et Mayer (1990) (1990) : +0.082
+  L'entendement (Descartes, Regulae, 1628) (1628) : +0.138
+  'aql (racine sémitique ʿ-q-l ; formes verbales du Coran, VIIe si (650) : +0.191
+  Le bon sens (Descartes, Discours de la méthode, Première partie, (1637) : +0.201
+  Platon, La République, Livre VII, 514a-521d (~375 av. J.-C.) (-375) : +0.206
+  La Mettrie, L'Homme machine (édition 1748, 1re éd. 1747) (1748) : +0.210
+  Nisbett, The Geography of Thought (Free Press, 2003) (2003) : +0.219
+  Sternberg (1985) (1985) : +0.258
+  Terman (1916) (1916) : +0.270
+  intelligentia / intellegere (Cicéron, De Natura Deorum II, 45 av (-45) : +0.290
+  WEF, 10 skills for the fourth industrial revolution (janvier 201 (2016) : +0.300
+  Thurstone, Primary Mental Abilities (University of Chicago Press (1938) : +0.338
+  Socrate, l'aveu d'ignorance et l'examen de soi (Platon, Apologie (-399) : +0.342
+  Carroll, Human Cognitive Abilities (Cambridge University Press,  (1993) : +0.375
+  France Travail, enquête BMO 2026 et actualité 2026 (francetravai (2026) : +0.437
+  France Travail, référentiel de compétences (2025) (2025) : +0.450
+  William Stern, Die psychologischen Methoden der Intelligenzprüfu (1912) : +0.454
+  Vygotski, Pensée et langage (Myshlenie i rech, Moscou, 1934 ; tr (1934) : +0.486
+  Règlement (UE) 2024/1689 (AI Act), art. 3(1) (JO L 2024/1689, 12 (2024) : +0.525
+  Nzelu (Serpell, in Okatcha (éd.), Modern Psychology and Cultural (1977) : +0.531
+  genius (Pline l'Ancien, Naturalis Historia, 77-79 apr. J.-C. ; d (79) : +0.532
+  Baromètre PwC juin 2026 relayé par la presse (QZ, 20 Minutes, La (2026) : +0.566
+  Le marché (World Economic Forum, Future of Jobs, 2025) (2025) : +0.586
+  Conceptions est-asiatiques (Stevenson et Stigler, 1992) (1992) : +0.598
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juillet 2 (2026) : +0.605
+  Brochures concours fonction publique, session 2025 (ministères) (2025) : +0.669
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.781
+  France Travail, offre d'emploi et attentes des recruteurs (2025- (2025) : +0.815
+
+— IV. les familles (blocs) : cohésion interne (distance moyenne intra-bloc) et projection du centroïde —
+  bloc A (6 unité(s)) : cohésion 0.472 ; centroïde projeté -0.301 ; d(cA, c_def) 0.204 ; d(cA, c_exi) 0.689
+  bloc B (6 unité(s)) : cohésion 0.537 ; centroïde projeté +0.003 ; d(cB, c_def) 0.243 ; d(cB, c_exi) 0.478
+  bloc C (4 unité(s)) : cohésion 0.849 ; centroïde projeté +0.064 ; d(cC, c_def) 0.246 ; d(cC, c_exi) 0.432
+  bloc D (2 unité(s)) : cohésion 0.761 ; centroïde projeté +0.409 ; d(cD, c_def) 0.371 ; d(cD, c_exi) 0.250
+  bloc E (2 unité(s)) : cohésion 0.755 ; centroïde projeté +0.867 ; d(cE, c_def) 0.638 ; d(cE, c_exi) 0.076
+  bloc F (1 unité(s)) : cohésion 0.000 ; centroïde projeté -0.135 ; d(cF, c_def) 0.336 ; d(cF, c_exi) 0.650
+  bloc G (5 unité(s)) : cohésion 0.673 ; centroïde projeté +0.647 ; d(cG, c_def) 0.338 ; d(cG, c_exi) 0.041
+  bloc H (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.219 ; d(cH, c_def) 0.500 ; d(cH, c_exi) 0.486
+  bloc I (4 unité(s)) : cohésion 1.000 ; centroïde projeté -0.138 ; d(cI, c_def) 0.444 ; d(cI, c_exi) 0.726
+  bloc J (7 unité(s)) : cohésion 0.693 ; centroïde projeté +0.063 ; d(cJ, c_def) 0.255 ; d(cJ, c_exi) 0.440
+  bloc K (1 unité(s)) : cohésion 0.000 ; centroïde projeté -0.076 ; d(cK, c_def) 0.298 ; d(cK, c_exi) 0.578
+  bloc L (3 unité(s)) : cohésion 0.476 ; centroïde projeté +0.648 ; d(cL, c_def) 0.342 ; d(cL, c_exi) 0.043
+  bloc M (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.015 ; d(cM, c_def) 0.144 ; d(cM, c_exi) 0.401
+  bloc N (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.486 ; d(cN, c_def) 0.680 ; d(cN, c_exi) 0.401
+  bloc O (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.338 ; d(cO, c_def) 0.482 ; d(cO, c_exi) 0.381
+  bloc P (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.201 ; d(cP, c_def) 0.294 ; d(cP, c_exi) 0.359
+  bloc Q (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.375 ; d(cQ, c_def) 0.443 ; d(cQ, c_exi) 0.326
+  bloc R (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.531 ; d(cR, c_def) 0.506 ; d(cR, c_exi) 0.247
+  bloc S (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.206 ; d(cS, c_def) 0.481 ; d(cS, c_exi) 0.483
+  bloc T (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.342 ; d(cT, c_def) 0.237 ; d(cT, c_exi) 0.209
+  bloc U (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.454 ; d(cU, c_def) 0.533 ; d(cU, c_exi) 0.325
+  bloc V (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.525 ; d(cV, c_def) 0.369 ; d(cV, c_exi) 0.157
+  bloc W (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.056 ; d(cW, c_def) 0.341 ; d(cW, c_exi) 0.504
+
+— V. distances inter-centroïdes des familles (séparation des familles mesurée) —
+  d(cA, cB) 0.678
+  d(cA, cC) 0.566
+  d(cA, cD) 0.727
+  d(cA, cE) 0.812
+  d(cA, cF) 0.438
+  d(cA, cG) 0.718
+  d(cA, cH) 0.405
+  d(cA, cI) 0.342
+  d(cA, cJ) 0.236
+  d(cA, cK) 0.463
+  d(cA, cL) 0.617
+  d(cA, cM) 0.194
+  d(cA, cN) 0.863
+  d(cA, cO) 0.651
+  d(cA, cP) 0.491
+  d(cA, cQ) 0.812
+  d(cA, cR) 0.502
+  d(cA, cS) 0.242
+  d(cA, cT) 0.384
+  d(cA, cU) 0.826
+  d(cA, cV) 0.742
+  d(cA, cW) 0.661
+  d(cB, cC) 0.487
+  d(cB, cD) 0.494
+  d(cB, cE) 0.810
+  d(cB, cF) 0.657
+  d(cB, cG) 0.394
+  d(cB, cH) 0.941
+  d(cB, cI) 0.928
+  d(cB, cJ) 0.513
+  d(cB, cK) 0.501
+  d(cB, cL) 0.460
+  d(cB, cM) 0.302
+  d(cB, cN) 0.791
+  d(cB, cO) 0.373
+  d(cB, cP) 0.401
+  d(cB, cQ) 0.304
+  d(cB, cR) 0.864
+  d(cB, cS) 0.844
+  d(cB, cT) 0.478
+  d(cB, cU) 0.329
+  d(cB, cV) 0.361
+  d(cB, cW) 0.123
+  d(cC, cD) 0.452
+  d(cC, cE) 0.666
+  d(cC, cF) 0.413
+  d(cC, cG) 0.344
+  d(cC, cH) 0.726
+  d(cC, cI) 0.664
+  d(cC, cJ) 0.524
+  d(cC, cK) 0.539
+  d(cC, cL) 0.488
+  d(cC, cM) 0.542
+  d(cC, cN) 0.789
+  d(cC, cO) 0.658
+  d(cC, cP) 0.481
+  d(cC, cQ) 0.557
+  d(cC, cR) 0.687
+  d(cC, cS) 0.798
+  d(cC, cT) 0.454
+  d(cC, cU) 0.641
+  d(cC, cV) 0.508
+  d(cC, cW) 0.543
+  d(cD, cE) 0.358
+  d(cD, cF) 0.329
+  d(cD, cG) 0.313
+  d(cD, cH) 0.688
+  d(cD, cI) 0.788
+  d(cD, cJ) 0.769
+  d(cD, cK) 0.207
+  d(cD, cL) 0.204
+  d(cD, cM) 0.592
+  d(cD, cN) 0.467
+  d(cD, cO) 0.816
+  d(cD, cP) 0.745
+  d(cD, cQ) 0.652
+  d(cD, cR) 0.594
+  d(cD, cS) 0.787
+  d(cD, cT) 0.461
+  d(cD, cU) 0.798
+  d(cD, cV) 0.398
+  d(cD, cW) 0.713
+  d(cE, cF) 0.803
+  d(cE, cG) 0.186
+  d(cE, cH) 0.485
+  d(cE, cI) 0.765
+  d(cE, cJ) 0.572
+  d(cE, cK) 0.709
+  d(cE, cL) 0.109
+  d(cE, cM) 0.620
+  d(cE, cN) 0.326
+  d(cE, cO) 0.546
+  d(cE, cP) 0.528
+  d(cE, cQ) 0.483
+  d(cE, cR) 0.222
+  d(cE, cS) 0.473
+  d(cE, cT) 0.303
+  d(cE, cU) 0.506
+  d(cE, cV) 0.328
+  d(cE, cW) 0.795
+  d(cF, cG) 0.694
+  d(cF, cH) 0.724
+  d(cF, cI) 0.662
+  d(cF, cJ) 0.538
+  d(cF, cK) 0.213
+  d(cF, cL) 0.543
+  d(cF, cM) 0.558
+  d(cF, cN) 1.000
+  d(cF, cO) 1.000
+  d(cF, cP) 0.797
+  d(cF, cQ) 1.000
+  d(cF, cR) 0.797
+  d(cF, cS) 0.767
+  d(cF, cT) 0.546
+  d(cF, cU) 1.000
+  d(cF, cV) 0.825
+  d(cF, cW) 0.844
+  d(cG, cH) 0.478
+  d(cG, cI) 0.719
+  d(cG, cJ) 0.483
+  d(cG, cK) 0.673
+  d(cG, cL) 0.147
+  d(cG, cM) 0.389
+  d(cG, cN) 0.515
+  d(cG, cO) 0.307
+  d(cG, cP) 0.319
+  d(cG, cQ) 0.274
+  d(cG, cR) 0.292
+  d(cG, cS) 0.577
+  d(cG, cT) 0.246
+  d(cG, cU) 0.232
+  d(cG, cV) 0.081
+  d(cG, cW) 0.397
+  d(cH, cI) 0.184
+  d(cH, cJ) 0.524
+  d(cH, cK) 0.763
+  d(cH, cL) 0.573
+  d(cH, cM) 0.511
+  d(cH, cN) 0.710
+  d(cH, cO) 0.804
+  d(cH, cP) 0.509
+  d(cH, cQ) 0.793
+  d(cH, cR) 0.104
+  d(cH, cS) 0.491
+  d(cH, cT) 0.375
+  d(cH, cU) 0.732
+  d(cH, cV) 0.412
+  d(cH, cW) 1.000
+  d(cI, cJ) 0.494
+  d(cI, cK) 0.709
+  d(cI, cL) 0.752
+  d(cI, cM) 0.627
+  d(cI, cN) 0.645
+  d(cI, cO) 1.000
+  d(cI, cP) 0.398
+  d(cI, cQ) 0.746
+  d(cI, cR) 0.326
+  d(cI, cS) 0.655
+  d(cI, cT) 0.439
+  d(cI, cU) 1.000
+  d(cI, cV) 0.601
+  d(cI, cW) 1.000
+  d(cJ, cK) 0.639
+  d(cJ, cL) 0.378
+  d(cJ, cM) 0.189
+  d(cJ, cN) 0.791
+  d(cJ, cO) 0.396
+  d(cJ, cP) 0.177
+  d(cJ, cQ) 0.468
+  d(cJ, cR) 0.411
+  d(cJ, cS) 0.282
+  d(cJ, cT) 0.193
+  d(cJ, cU) 0.427
+  d(cJ, cV) 0.576
+  d(cJ, cW) 0.453
+  d(cK, cL) 0.427
+  d(cK, cM) 0.544
+  d(cK, cN) 0.582
+  d(cK, cO) 1.000
+  d(cK, cP) 0.825
+  d(cK, cQ) 0.804
+  d(cK, cR) 0.825
+  d(cK, cS) 0.799
+  d(cK, cT) 0.451
+  d(cK, cU) 1.000
+  d(cK, cV) 0.779
+  d(cK, cW) 0.804
+  d(cL, cM) 0.368
+  d(cL, cN) 0.381
+  d(cL, cO) 0.467
+  d(cL, cP) 0.400
+  d(cL, cQ) 0.396
+  d(cL, cR) 0.313
+  d(cL, cS) 0.438
+  d(cL, cT) 0.215
+  d(cL, cU) 0.438
+  d(cL, cV) 0.277
+  d(cL, cW) 0.539
+  d(cM, cN) 0.871
+  d(cM, cO) 0.262
+  d(cM, cP) 0.337
+  d(cM, cQ) 0.525
+  d(cM, cR) 0.448
+  d(cM, cS) 0.220
+  d(cM, cT) 0.326
+  d(cM, cU) 0.370
+  d(cM, cV) 0.388
+  d(cM, cW) 0.266
+  d(cN, cO) 0.830
+  d(cN, cP) 0.573
+  d(cN, cQ) 0.366
+  d(cN, cR) 0.563
+  d(cN, cS) 0.802
+  d(cN, cT) 0.397
+  d(cN, cU) 0.849
+  d(cN, cV) 0.568
+  d(cN, cW) 0.868
+  d(cO, cP) 0.341
+  d(cO, cQ) 0.275
+  d(cO, cR) 0.618
+  d(cO, cS) 0.406
+  d(cO, cT) 0.426
+  d(cO, cU) 0.100
+  d(cO, cV) 0.361
+  d(cO, cW) 0.124
+  d(cP, cQ) 0.170
+  d(cP, cR) 0.370
+  d(cP, cS) 0.535
+  d(cP, cT) 0.205
+  d(cP, cU) 0.321
+  d(cP, cV) 0.294
+  d(cP, cW) 0.333
+  d(cQ, cR) 0.622
+  d(cQ, cS) 0.783
+  d(cQ, cT) 0.261
+  d(cQ, cU) 0.241
+  d(cQ, cV) 0.299
+  d(cQ, cW) 0.246
+  d(cR, cS) 0.348
+  d(cR, cT) 0.306
+  d(cR, cU) 0.563
+  d(cR, cV) 0.274
+  d(cR, cW) 0.861
+  d(cS, cT) 0.465
+  d(cS, cU) 0.635
+  d(cS, cV) 0.642
+  d(cS, cW) 0.644
+  d(cT, cU) 0.373
+  d(cT, cV) 0.371
+  d(cT, cW) 0.515
+  d(cU, cV) 0.288
+  d(cU, cW) 0.215
+  d(cV, cW) 0.386
+
+— VI. la lecture déclarée F depuis chaque famille —
+  F (La perception de l'IA (Lyséa, déclarée lecture, 20, 2026) : projection -0.135 ; d(F, grille) 1.000 ; d(F, c_def) 0.336 ; d(F, c_exi) 0.650
+  d(F, cA) 0.438
+  d(F, cB) 0.657
+  d(F, cC) 0.413
+  d(F, cD) 0.329
+  d(F, cE) 0.803
+  d(F, cF) -0.000
+  d(F, cG) 0.694
+  d(F, cH) 0.724
+  d(F, cI) 0.662
+  d(F, cJ) 0.538
+  d(F, cK) 0.213
+  d(F, cL) 0.543
+  d(F, cM) 0.558
+  d(F, cN) 1.000
+  d(F, cO) 1.000
+  d(F, cP) 0.797
+  d(F, cQ) 1.000
+  d(F, cR) 0.797
+  d(F, cS) 0.767
+  d(F, cT) 0.546
+  d(F, cU) 1.000
+  d(F, cV) 0.825
+  d(F, cW) 0.844
+
+— VII. la trajectoire : année × projection, dérive et vitesses par époque —
+  Antiquité et sagesses (avant 1600) : n=15, projection moyenne -0.047, année moyenne -175
+  1600-1900 : n=5, projection moyenne +0.089, année moyenne 1704
+  1900-2000 : n=20, projection moyenne +0.134, année moyenne 1954
+  2000-aujourd'hui : n=13, projection moyenne +0.445, année moyenne 2023
+  r année-projection +0.367 (p années 0.00620) ; plus vieille unité -1200 à +0.000 ; plus récente 2026 à +0.566
+
+— VIII. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles) > 0,300 ET LOO min > 0,300, sur les 53 unités) —
+  p étiquettes 0.00010 ; p années 0.00620 ; d(pôles) 0.372 ; LOO min 0.331
+  -> SÉPARE : la clause d'apoptose n'est pas déclenchée, le programme vit
+
+=== passe 25, lecture SANS dokimasia de la négation ===
+unités: 53 (53 inchangées des passes 01-24, aucune ajoutée) ; axes complets: 10 ; OBJET : la carte complète des objets de la charte, rejouée sur le plan (année × axe brute-exigée)
+
+— I. continuité de l'instrument (rejeu au caractère près des passes 01-24) —
+  empreinte sha256[:16] sous-matrice 21 : ce0b2b30ebd193c3 (attendu ce0b2b30ebd193c3) OK
+  empreinte sha256[:16] sous-matrice 26 : 79b4370aab04545e (attendu 79b4370aab04545e) OK
+  empreinte sha256[:16] sous-matrice 27 : d8a9b900beee6268 (attendu d8a9b900beee6268) OK
+  empreinte sha256[:16] sous-matrice 31 : 2c0443a428168082 (attendu 2c0443a428168082) OK
+  empreinte sha256[:16] sous-matrice 38 : 8c38f54ffdc284fb (attendu 8c38f54ffdc284fb) OK
+  empreinte sha256[:16] sous-matrice 39 : cff967fa2cfe95e5 (attendu cff967fa2cfe95e5) OK
+  empreinte sha256[:16] sous-matrice 42 : a7ca35a7f16ea5d5 (attendu a7ca35a7f16ea5d5) OK
+  empreinte sha256[:16] sous-matrice 43 : b1ec08b1aa8e19c3 (attendu b1ec08b1aa8e19c3) OK
+  empreinte sha256[:16] sous-matrice 44 : 1383f72f3e1dbfc8 (attendu 1383f72f3e1dbfc8) OK
+  empreinte sha256[:16] sous-matrice 45 : 6974a72d4ccef4be (attendu 6974a72d4ccef4be) OK
+  empreinte sha256[:16] sous-matrice 46 : cbdabdb5fba51d0e (attendu cbdabdb5fba51d0e) OK
+  empreinte sha256[:16] sous-matrice 47 : a997847aa5859d8e (attendu a997847aa5859d8e) OK
+  empreinte sha256[:16] sous-matrice 48 : 710293f0dedee4a3 (attendu 710293f0dedee4a3) OK
+  empreinte sha256[:16] sous-matrice 49 : e407f6fbdeab727a (attendu e407f6fbdeab727a) OK
+  empreinte sha256[:16] sous-matrice 50 : 44d5ca15d0894bee (attendu 44d5ca15d0894bee) OK
+  empreinte sha256[:16] sous-matrice 51 : fd39802a93fac91e (attendu fd39802a93fac91e) OK
+  empreinte sha256[:16] sous-matrice 52 : bb993195fd42537f (attendu bb993195fd42537f) OK
+  empreinte sha256[:16] sous-matrice 53 : 3f42db4df59e8910 (attendu 3f42db4df59e8910) OK
+
+— II. baseline 53 rejouée (graine 20261232, celle de la passe 24) puis carte à la graine 20270101 —
+  baseline 53 (graine 20261232) : d(pôles) 0.367 ; d(pôles+W) 0.363 ; p étiquettes 0.00010 ; p années 0.00370 ; LOO min 0.331
+  carte 53 (graine 20270101, n_perm=10000) : d(pôles) 0.367 ; LOO min 0.331 (retrait de La grille du guichet (vécu consigné, 3 d)
+  p étiquettes 0.00010 ; p années 0.00400 ; r année-projection +0.390 sur 53 ; r sur définitions+racines+K à W +0.277
+
+— III. la carte complète : les 53 projections sur l'axe brute-exigée, triées du pôle définitions au pôle exigences —
+  Buddhi (Sāṃkhyakārikā, ~Ve siècle) (450) : -0.425
+  'Aql (al-Fārābī, Kitāb al-'Aql, ~900) (900) : -0.410
+  prajñā / paññā (pra- + jñā- 'connaître'; Canon pali, ~Ve-IIIe si (-500) : -0.410
+  Searle, Minds, Brains, and Programs, BBS 3 (1980) (1980) : -0.404
+  Prajñā (Canon pali, ~Ve-IIIe av. J.-C.) (-400) : -0.394
+  Noûs (Aristote, De Anima III, ~330 av. J.-C.) (-330) : -0.378
+  Gould (1981) (1981) : -0.242
+  Wechsler (1939) (1939) : -0.139
+  Galton (Hereditary Genius, 1869) (1869) : -0.104
+  Spearman (1904) (1904) : -0.038
+  OCDE, PISA 2022 (publié le 5 décembre 2023, vol. III pensée créa (2023) : -0.038
+  buddhi (Rig-Veda, ~XIIe-Xe siècle av. J.-C., racine budh-) (-1200) : -0.038
+  Binet-Simon (1905) (1905) : -0.016
+  Phronesis (Aristote, Éthique à Nicomaque, Livre VI, ~350 av. J.- (-350) : -0.014
+  Descartes, Discours de la méthode, Ve partie (1637) (1637) : +0.000
+  Turing, Computing Machinery and Intelligence, Mind LIX (1950) (1950) : +0.000
+  Cattell (1963) (1963) : +0.036
+  Boring, « Intelligence as the Tests Test It », The New Republic, (1923) : +0.038
+  noûs / nóos (Homère, Iliade et Odyssée, ~VIIIe siècle av. J.-C.) (-800) : +0.058
+  Zhi 智 (Analectes, ~500-300 av. J.-C.) (-400) : +0.062
+  zhi 智 (Shuowen Jiezi, Xu Shen, ~100 apr. J.-C.) (100) : +0.076
+  Salovey et Mayer (1990) (1990) : +0.082
+  Conceptions états-uniennes populaires (Sternberg, 1981) (1981) : +0.105
+  Gardner (1983) (1983) : +0.106
+  Piaget, La naissance de l'intelligence chez l'enfant (1936) (1936) : +0.111
+  Platon, La République, Livre VII, 514a-521d (~375 av. J.-C.) (-375) : +0.159
+  L'entendement (Descartes, Regulae, 1628) (1628) : +0.167
+  La perception de l'IA (Lyséa, déclarée lecture, 2026) (2026) : +0.171
+  La Mettrie, L'Homme machine (édition 1748, 1re éd. 1747) (1748) : +0.209
+  Nisbett, The Geography of Thought (Free Press, 2003) (2003) : +0.210
+  Le bon sens (Descartes, Discours de la méthode, Première partie, (1637) : +0.212
+  'aql (racine sémitique ʿ-q-l ; formes verbales du Coran, VIIe si (650) : +0.226
+  intelligentia / intellegere (Cicéron, De Natura Deorum II, 45 av (-45) : +0.246
+  Terman (1916) (1916) : +0.265
+  Sternberg (1985) (1985) : +0.290
+  WEF, 10 skills for the fourth industrial revolution (janvier 201 (2016) : +0.327
+  Thurstone, Primary Mental Abilities (University of Chicago Press (1938) : +0.329
+  Socrate, l'aveu d'ignorance et l'examen de soi (Platon, Apologie (-399) : +0.356
+  Règlement (UE) 2024/1689 (AI Act), art. 3(1) (JO L 2024/1689, 12 (2024) : +0.363
+  Carroll, Human Cognitive Abilities (Cambridge University Press,  (1993) : +0.370
+  Nzelu (Serpell, in Okatcha (éd.), Modern Psychology and Cultural (1977) : +0.402
+  France Travail, enquête BMO 2026 et actualité 2026 (francetravai (2026) : +0.430
+  William Stern, Die psychologischen Methoden der Intelligenzprüfu (1912) : +0.443
+  genius (Pline l'Ancien, Naturalis Historia, 77-79 apr. J.-C. ; d (79) : +0.452
+  France Travail, référentiel de compétences (2025) (2025) : +0.477
+  Vygotski, Pensée et langage (Myshlenie i rech, Moscou, 1934 ; tr (1934) : +0.482
+  Baromètre PwC juin 2026 relayé par la presse (QZ, 20 Minutes, La (2026) : +0.583
+  Conceptions est-asiatiques (Stevenson et Stigler, 1992) (1992) : +0.588
+  Le marché (World Economic Forum, Future of Jobs, 2025) (2025) : +0.612
+  Règlement (UE) 2024/1689, art. 4, littératie IA (JO 12 juillet 2 (2026) : +0.618
+  Brochures concours fonction publique, session 2025 (ministères) (2025) : +0.653
+  La grille du guichet (vécu consigné, 3 décembre 2026) (2026) : +0.795
+  France Travail, offre d'emploi et attentes des recruteurs (2025- (2025) : +0.799
+
+— IV. les familles (blocs) : cohésion interne (distance moyenne intra-bloc) et projection du centroïde —
+  bloc A (6 unité(s)) : cohésion 0.472 ; centroïde projeté -0.295 ; d(cA, c_def) 0.204 ; d(cA, c_exi) 0.688
+  bloc B (6 unité(s)) : cohésion 0.537 ; centroïde projeté +0.001 ; d(cB, c_def) 0.243 ; d(cB, c_exi) 0.484
+  bloc C (4 unité(s)) : cohésion 0.849 ; centroïde projeté +0.098 ; d(cC, c_def) 0.246 ; d(cC, c_exi) 0.412
+  bloc D (2 unité(s)) : cohésion 0.761 ; centroïde projeté +0.440 ; d(cD, c_def) 0.371 ; d(cD, c_exi) 0.231
+  bloc E (2 unité(s)) : cohésion 0.599 ; centroïde projeté +0.841 ; d(cE, c_def) 0.613 ; d(cE, c_exi) 0.085
+  bloc F (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.171 ; d(cF, c_def) 0.367 ; d(cF, c_exi) 0.437
+  bloc G (5 unité(s)) : cohésion 0.673 ; centroïde projeté +0.653 ; d(cG, c_def) 0.338 ; d(cG, c_exi) 0.044
+  bloc H (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.210 ; d(cH, c_def) 0.500 ; d(cH, c_exi) 0.497
+  bloc I (4 unité(s)) : cohésion 1.000 ; centroïde projeté -0.138 ; d(cI, c_def) 0.444 ; d(cI, c_exi) 0.729
+  bloc J (7 unité(s)) : cohésion 0.438 ; centroïde projeté +0.110 ; d(cJ, c_def) 0.231 ; d(cJ, c_exi) 0.392
+  bloc K (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.111 ; d(cK, c_def) 0.154 ; d(cK, c_exi) 0.339
+  bloc L (3 unité(s)) : cohésion 0.476 ; centroïde projeté +0.658 ; d(cL, c_def) 0.342 ; d(cL, c_exi) 0.043
+  bloc M (1 unité(s)) : cohésion 0.000 ; centroïde projeté -0.014 ; d(cM, c_def) 0.140 ; d(cM, c_exi) 0.427
+  bloc N (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.482 ; d(cN, c_def) 0.680 ; d(cN, c_exi) 0.409
+  bloc O (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.329 ; d(cO, c_def) 0.482 ; d(cO, c_exi) 0.393
+  bloc P (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.212 ; d(cP, c_def) 0.305 ; d(cP, c_exi) 0.363
+  bloc Q (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.370 ; d(cQ, c_def) 0.443 ; d(cQ, c_exi) 0.335
+  bloc R (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.402 ; d(cR, c_def) 0.343 ; d(cR, c_exi) 0.242
+  bloc S (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.159 ; d(cS, c_def) 0.340 ; d(cS, c_exi) 0.428
+  bloc T (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.356 ; d(cT, c_def) 0.237 ; d(cT, c_exi) 0.205
+  bloc U (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.443 ; d(cU, c_def) 0.533 ; d(cU, c_exi) 0.339
+  bloc V (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.363 ; d(cV, c_def) 0.171 ; d(cV, c_exi) 0.155
+  bloc W (1 unité(s)) : cohésion 0.000 ; centroïde projeté +0.038 ; d(cW, c_def) 0.343 ; d(cW, c_exi) 0.524
+
+— V. distances inter-centroïdes des familles (séparation des familles mesurée) —
+  d(cA, cB) 0.678
+  d(cA, cC) 0.566
+  d(cA, cD) 0.727
+  d(cA, cE) 0.805
+  d(cA, cF) 0.450
+  d(cA, cG) 0.718
+  d(cA, cH) 0.405
+  d(cA, cI) 0.342
+  d(cA, cJ) 0.430
+  d(cA, cK) 0.462
+  d(cA, cL) 0.617
+  d(cA, cM) 0.173
+  d(cA, cN) 0.863
+  d(cA, cO) 0.651
+  d(cA, cP) 0.522
+  d(cA, cQ) 0.812
+  d(cA, cR) 0.521
+  d(cA, cS) 0.264
+  d(cA, cT) 0.384
+  d(cA, cU) 0.826
+  d(cA, cV) 0.421
+  d(cA, cW) 0.635
+  d(cB, cC) 0.487
+  d(cB, cD) 0.494
+  d(cB, cE) 0.827
+  d(cB, cF) 0.691
+  d(cB, cG) 0.394
+  d(cB, cH) 0.941
+  d(cB, cI) 0.928
+  d(cB, cJ) 0.229
+  d(cB, cK) 0.206
+  d(cB, cL) 0.460
+  d(cB, cM) 0.317
+  d(cB, cN) 0.791
+  d(cB, cO) 0.373
+  d(cB, cP) 0.374
+  d(cB, cQ) 0.304
+  d(cB, cR) 0.467
+  d(cB, cS) 0.538
+  d(cB, cT) 0.478
+  d(cB, cU) 0.329
+  d(cB, cV) 0.408
+  d(cB, cW) 0.146
+  d(cC, cD) 0.452
+  d(cC, cE) 0.575
+  d(cC, cF) 0.471
+  d(cC, cG) 0.344
+  d(cC, cH) 0.726
+  d(cC, cI) 0.664
+  d(cC, cJ) 0.479
+  d(cC, cK) 0.399
+  d(cC, cL) 0.488
+  d(cC, cM) 0.544
+  d(cC, cN) 0.789
+  d(cC, cO) 0.658
+  d(cC, cP) 0.483
+  d(cC, cQ) 0.557
+  d(cC, cR) 0.540
+  d(cC, cS) 0.663
+  d(cC, cT) 0.454
+  d(cC, cU) 0.641
+  d(cC, cV) 0.345
+  d(cC, cW) 0.556
+  d(cD, cE) 0.288
+  d(cD, cF) 0.291
+  d(cD, cG) 0.313
+  d(cD, cH) 0.688
+  d(cD, cI) 0.788
+  d(cD, cJ) 0.729
+  d(cD, cK) 0.242
+  d(cD, cL) 0.204
+  d(cD, cM) 0.603
+  d(cD, cN) 0.467
+  d(cD, cO) 0.816
+  d(cD, cP) 0.753
+  d(cD, cQ) 0.652
+  d(cD, cR) 0.668
+  d(cD, cS) 0.808
+  d(cD, cT) 0.461
+  d(cD, cU) 0.798
+  d(cD, cV) 0.323
+  d(cD, cW) 0.721
+  d(cE, cF) 0.458
+  d(cE, cG) 0.206
+  d(cE, cH) 0.543
+  d(cE, cI) 0.779
+  d(cE, cJ) 0.632
+  d(cE, cK) 0.509
+  d(cE, cL) 0.122
+  d(cE, cM) 0.676
+  d(cE, cN) 0.375
+  d(cE, cO) 0.600
+  d(cE, cP) 0.571
+  d(cE, cQ) 0.524
+  d(cE, cR) 0.433
+  d(cE, cS) 0.583
+  d(cE, cT) 0.294
+  d(cE, cU) 0.567
+  d(cE, cV) 0.321
+  d(cE, cW) 0.821
+  d(cF, cG) 0.506
+  d(cF, cH) 0.502
+  d(cF, cI) 0.695
+  d(cF, cJ) 0.677
+  d(cF, cK) 0.384
+  d(cF, cL) 0.419
+  d(cF, cM) 0.456
+  d(cF, cN) 1.000
+  d(cF, cO) 0.854
+  d(cF, cP) 0.833
+  d(cF, cQ) 1.000
+  d(cF, cR) 0.638
+  d(cF, cS) 0.658
+  d(cF, cT) 0.465
+  d(cF, cU) 0.800
+  d(cF, cV) 0.315
+  d(cF, cW) 0.863
+  d(cG, cH) 0.478
+  d(cG, cI) 0.719
+  d(cG, cJ) 0.355
+  d(cG, cK) 0.402
+  d(cG, cL) 0.147
+  d(cG, cM) 0.406
+  d(cG, cN) 0.515
+  d(cG, cO) 0.307
+  d(cG, cP) 0.310
+  d(cG, cQ) 0.274
+  d(cG, cR) 0.161
+  d(cG, cS) 0.422
+  d(cG, cT) 0.246
+  d(cG, cU) 0.232
+  d(cG, cV) 0.126
+  d(cG, cW) 0.413
+  d(cH, cI) 0.184
+  d(cH, cJ) 0.703
+  d(cH, cK) 0.794
+  d(cH, cL) 0.573
+  d(cH, cM) 0.495
+  d(cH, cN) 0.710
+  d(cH, cO) 0.804
+  d(cH, cP) 0.554
+  d(cH, cQ) 0.793
+  d(cH, cR) 0.266
+  d(cH, cS) 0.542
+  d(cH, cT) 0.375
+  d(cH, cU) 0.732
+  d(cH, cV) 0.265
+  d(cH, cW) 1.000
+  d(cI, cJ) 0.691
+  d(cI, cK) 0.748
+  d(cI, cL) 0.752
+  d(cI, cM) 0.601
+  d(cI, cN) 0.645
+  d(cI, cO) 1.000
+  d(cI, cP) 0.454
+  d(cI, cQ) 0.746
+  d(cI, cR) 0.448
+  d(cI, cS) 0.690
+  d(cI, cT) 0.439
+  d(cI, cU) 1.000
+  d(cI, cV) 0.378
+  d(cI, cW) 1.000
+  d(cJ, cK) 0.283
+  d(cJ, cL) 0.378
+  d(cJ, cM) 0.186
+  d(cJ, cN) 0.748
+  d(cJ, cO) 0.200
+  d(cJ, cP) 0.104
+  d(cJ, cQ) 0.213
+  d(cJ, cR) 0.220
+  d(cJ, cS) 0.205
+  d(cJ, cT) 0.199
+  d(cJ, cU) 0.192
+  d(cJ, cV) 0.299
+  d(cJ, cW) 0.188
+  d(cK, cL) 0.244
+  d(cK, cM) 0.330
+  d(cK, cN) 0.521
+  d(cK, cO) 0.584
+  d(cK, cP) 0.448
+  d(cK, cQ) 0.403
+  d(cK, cR) 0.543
+  d(cK, cS) 0.540
+  d(cK, cT) 0.239
+  d(cK, cU) 0.567
+  d(cK, cV) 0.332
+  d(cK, cW) 0.418
+  d(cL, cM) 0.378
+  d(cL, cN) 0.381
+  d(cL, cO) 0.467
+  d(cL, cP) 0.396
+  d(cL, cQ) 0.396
+  d(cL, cR) 0.344
+  d(cL, cS) 0.424
+  d(cL, cT) 0.215
+  d(cL, cU) 0.438
+  d(cL, cV) 0.217
+  d(cL, cW) 0.552
+  d(cM, cN) 0.874
+  d(cM, cO) 0.283
+  d(cM, cP) 0.334
+  d(cM, cQ) 0.539
+  d(cM, cR) 0.291
+  d(cM, cS) 0.104
+  d(cM, cT) 0.319
+  d(cM, cU) 0.388
+  d(cM, cV) 0.265
+  d(cM, cW) 0.277
+  d(cN, cO) 0.830
+  d(cN, cP) 0.586
+  d(cN, cQ) 0.366
+  d(cN, cR) 0.642
+  d(cN, cS) 0.822
+  d(cN, cT) 0.397
+  d(cN, cU) 0.849
+  d(cN, cV) 0.627
+  d(cN, cW) 0.872
+  d(cO, cP) 0.307
+  d(cO, cQ) 0.275
+  d(cO, cR) 0.268
+  d(cO, cS) 0.146
+  d(cO, cT) 0.426
+  d(cO, cU) 0.100
+  d(cO, cV) 0.448
+  d(cO, cW) 0.116
+  d(cP, cQ) 0.149
+  d(cP, cR) 0.143
+  d(cP, cS) 0.313
+  d(cP, cT) 0.214
+  d(cP, cU) 0.285
+  d(cP, cV) 0.238
+  d(cP, cW) 0.316
+  d(cQ, cR) 0.266
+  d(cQ, cS) 0.481
+  d(cQ, cT) 0.261
+  d(cQ, cU) 0.241
+  d(cQ, cV) 0.395
+  d(cQ, cW) 0.266
+  d(cR, cS) 0.269
+  d(cR, cT) 0.176
+  d(cR, cU) 0.181
+  d(cR, cV) 0.125
+  d(cR, cW) 0.428
+  d(cS, cT) 0.323
+  d(cS, cU) 0.320
+  d(cS, cV) 0.378
+  d(cS, cW) 0.295
+  d(cT, cU) 0.373
+  d(cT, cV) 0.167
+  d(cT, cW) 0.528
+  d(cU, cV) 0.385
+  d(cU, cW) 0.236
+  d(cV, cW) 0.484
+
+— VI. la lecture déclarée F depuis chaque famille —
+  F (La perception de l'IA (Lyséa, déclarée lecture, 20, 2026) : projection +0.171 ; d(F, grille) 0.373 ; d(F, c_def) 0.367 ; d(F, c_exi) 0.437
+  d(F, cA) 0.450
+  d(F, cB) 0.691
+  d(F, cC) 0.471
+  d(F, cD) 0.291
+  d(F, cE) 0.458
+  d(F, cF) -0.000
+  d(F, cG) 0.506
+  d(F, cH) 0.502
+  d(F, cI) 0.695
+  d(F, cJ) 0.677
+  d(F, cK) 0.384
+  d(F, cL) 0.419
+  d(F, cM) 0.456
+  d(F, cN) 1.000
+  d(F, cO) 0.854
+  d(F, cP) 0.833
+  d(F, cQ) 1.000
+  d(F, cR) 0.638
+  d(F, cS) 0.658
+  d(F, cT) 0.465
+  d(F, cU) 0.800
+  d(F, cV) 0.315
+  d(F, cW) 0.863
+
+— VII. la trajectoire : année × projection, dérive et vitesses par époque —
+  Antiquité et sagesses (avant 1600) : n=15, projection moyenne -0.029, année moyenne -175
+  1600-1900 : n=5, projection moyenne +0.097, année moyenne 1704
+  1900-2000 : n=20, projection moyenne +0.140, année moyenne 1954
+  2000-aujourd'hui : n=13, projection moyenne +0.462, année moyenne 2023
+  r année-projection +0.390 (p années 0.00400) ; plus vieille unité -1200 à -0.038 ; plus récente 2026 à +0.583
+
+— VIII. verdict d'apoptose (critères déclarés avant exécution : p étiquettes < 0,05 ET p années < 0,05 ET d(pôles) > 0,300 ET LOO min > 0,300, sur les 53 unités) —
+  p étiquettes 0.00010 ; p années 0.00400 ; d(pôles) 0.367 ; LOO min 0.331
+  -> SÉPARE : la clause d'apoptose n'est pas déclenchée, le programme vit
+
+empreintes dok : {21: 'e613ddb6f64aea2c', 26: '7c6217fde5bca5ef', 27: '3833f482fccf5e8b', 31: 'ea20c20c54a15ee8', 38: '267c21841473c225', 39: 'c5e79db1cf193e64', 42: '69efe116447f57fc', 43: '1f14e75e4723dfa2', 44: '582bbf9b32dc57e4', 45: 'e8039067a6f30265', 46: 'a39ca80d6e39c3ea', 47: 'bf8d259ac8795a64', 48: '3dc380db19bacb3b', 49: 'c946cc42f5612a96', 50: '92b9d72e49bd1f06', 51: '82432433fcb3cb8b', 52: '89e9417754eaa828', 53: '7f511e6bdf7dca01'}
+empreintes naïf : {21: 'ce0b2b30ebd193c3', 26: '79b4370aab04545e', 27: 'd8a9b900beee6268', 31: '2c0443a428168082', 38: '8c38f54ffdc284fb', 39: 'cff967fa2cfe95e5', 42: 'a7ca35a7f16ea5d5', 43: 'b1ec08b1aa8e19c3', 44: '1383f72f3e1dbfc8', 45: '6974a72d4ccef4be', 46: 'cbdabdb5fba51d0e', 47: 'a997847aa5859d8e', 48: '710293f0dedee4a3', 49: 'e407f6fbdeab727a', 50: '44d5ca15d0894bee', 51: 'fd39802a93fac91e', 52: 'bb993195fd42537f', 53: '3f42db4df59e8910'}
+la session ne décrète rien : elle mesure des distances entre des résumés déclarés de textes publics, les 53 unités inchangées des passes 01-24, aucune ajoutée. Lecture déclarée, jamais verdict.
