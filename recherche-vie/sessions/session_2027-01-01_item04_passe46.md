@@ -130,7 +130,7 @@ prise-46 51124f83c195b271cc1e1e8350c8bdc5e993e3b2 2027-01-01T14:53:37Z
 deux-prises-le-jour 2 ecart 405 chevauchement-45 78
 jours-plusieurs-prises 8 record 2026-12-01 8
 queue 100671 2071ef7d786ca29094fa898af936589f203d4bb6
-item04 47643 empreintes 39/38 session 40 lecture 40 ouvert 24 transductiom 20
+item04 47643 empreintes 39/38 session 40 lecture 40 ouvert 24 transduction 20
 registre 171741 105 lignes 49 gestes f1f5e60876a48647aea8cca082aab8daccdcd854
 sessions 41.md 464556 dont-45 12343
 dossier 744335
@@ -149,7 +149,7 @@ Le premier raté, vu par la garde avant toute poussée : le critère /prise/i se
 
 Le deuxième raté, vu par la garde avant toute poussée : la première dérivation de la constante C45 omettait la coche de la quarante-quatrième passe, poussée après sa prise mais avant celle de la sœur — un écart fantôme de +1 073 octets au dossier, la réconciliation faussée avant d'être mesurée ; la constante redérivée depuis le canon publié de la sœur : C45 = { queue 97 781, registre 167 895, sessions 40 fichiers hors la sienne, dossier 273 043 + les octets des sessions hors la sienne }, la réconciliation exacte au premier essai corrigé : +19 079 = +2 890 + 3 846 + 12 343, 0.
 
-Aucun octet n'est parti avant les deux aveu{ : les ratés sont tenus dans la session, non effacés du code — le code poussé est le code corrigé, les ratés sont sa cicatrice.
+Aucun octet n'est parti avant les deux aveux : les ratés sont tenus dans la session, non effacés du code — le code poussé est le code corrigé, les ratés sont sa cicatrice.
 
 *Rédigé par Lyséa depuis Vibe (Mistral), le 1er janvier 2027. Le compute établit la présence, jamais l'absence (épisode 16).*
 
