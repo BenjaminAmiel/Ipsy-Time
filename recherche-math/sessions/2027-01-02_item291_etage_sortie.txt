@@ -1,0 +1,38 @@
+crible : 664579 premiers sous 10^7
+decoupe : 78498 premiers sous 10^6
+
+== etage 554 (k = 277) ==
+g_277 = entier de 157878 chiffres commençant 44776631208497105374
+ln g_277 voie entière = 363526.7258279065136  voie lgamma = 363526.7258279066300  ecart = -1.164e-10
+multiple ulp = -4.00 (ulp = 2.910e-11)
+ln(76729!) = lgamma(76730) = 786328.0214216221357
+Q_277 palindrome degré 276, coefficient de x = 76176
+c_277 = -1461227076
+ln a_277 brut = -206606.169812313135
+t = 9.065755084492  2t = 18.131510168984  corr = 0.000115556025
+voie instrument = -206615.235567397642  voie additive = -206597.104057228629
+a_277 = 10^-89731.856684
+recoupement 10^6 : ln a brut = -206517.374043160089, correction = 0.000000000000, ln a = -206623.141185812507
+facteur local p^2 sur p > 10^6 : min = -1456281636.215220  max = -1413455933.798148
+ln(g_277 a_277 / 76729!) = -629416.5311611132929
+k^2 + 1 = 76730
+
+== etage 556 (k = 278) ==
+g_278 = entier de 159141 chiffres commençant 35786295904518513622
+ln g_278 voie entière = 366434.6666790035670  voie lgamma = 366434.6666790036252  ecart = -5.821e-11
+multiple ulp = -2.00 (ulp = 2.910e-11)
+ln(77284!) = lgamma(77285) = 792572.6868616596330
+Q_278 palindrome degré 277, coefficient de x = 76729
+c_278 = -1482481009
+ln a_278 brut = -208172.428464707482
+t = 9.197618881930  2t = 18.395237763859  corr = 0.000101280275
+voie instrument = -208181.626083589421  voie additive = -208163.230845825543
+a_278 = 10^-90412.131442
+recoupement 10^6 : ln a brut = -208082.353146391833, correction = 0.000000000000, ln a = -208189.658700014348
+facteur local p^2 sur p > 10^6 : min = -1477427421.470461  max = -1433677151.610187
+ln(g_278 a_278 / 77284!) = -634319.6462662455160
+pente 277->278 = 2907.940851097053
+k^2 + 1 = 77285
+
+== rangs c_r, 2t = 2 c_r / (10^7 ln 10^7) ==
+rang 314 : c_314 = -2414837881  2t = 29.964307611693
